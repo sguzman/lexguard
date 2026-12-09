@@ -17,3 +17,6 @@ G01 Google only; US federal and California specifically, reusable Lean formaliza
 
 ## Verification
 Prior baseline CI passed; live capture probe passed, new model CI failed at final provenance check. Lean fix verified: CI 48208592485 passed all checks, including Google model and initial extraction fixtures. Live probe 48208592670 failed at document region selection for both Google documents; capture itself succeeded. Updated extractor to accept a unique HTML/ARIA main landmark, with fail-closed aggregate structure diagnostics and additional fixtures. New CI and probe pending. Actual byte alignment not verified. No legal conflicts or statutory comparisons established. No human action required while development/CI can proceed.
+
+## Latest correction
+CI 48209024391 and probe 48209024246 failed because a JavaScript replacement string expanded shell dollar-quote syntax into an unmatched suffix, duplicating the script tail. Removed duplicate tail and restored IFS tab read. Both live acquisitions succeeded before this script error. New CI pending. Do not infer extraction failure from the last run; selector result was not recorded.
