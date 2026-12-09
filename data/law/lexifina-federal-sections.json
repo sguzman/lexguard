@@ -1,0 +1,38 @@
+{
+  "repository": "lexifina/lean-us-law",
+  "revision": "715f0c4dc28b577fc60adf6a6a27e456bdeb356d",
+  "status": "structure_declarations_verified_not_semantic_rules",
+  "sections": [
+    {
+      "path": "UsLaw/Usc/T15/S5.lean",
+      "sha": "66fcb0d09cf82fe3fe118abbfb05c38ca79b1bd4",
+      "sections": [
+        "45"
+      ],
+      "prefix": "/us/usc/t15/s"
+    },
+    {
+      "path": "UsLaw/Usc/T15/S6.lean",
+      "sha": "84ec11788f0403b299ba046071fbbefc4201e56d",
+      "sections": [
+        "6501",
+        "6502"
+      ],
+      "prefix": "/us/usc/t15/s"
+    },
+    {
+      "path": "UsLaw/Cfr/T16/S5.lean",
+      "sha": "b16e80a976c5aefd341478fc0268fb2ec59e810b",
+      "sections": [
+        "312.2",
+        "312.3",
+        "312.4",
+        "312.5",
+        "312.6",
+        "312.10",
+        "312.11"
+      ],
+      "prefix": "/us/cfr/t16/s"
+    }
+  ]
+}
