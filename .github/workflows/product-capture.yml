@@ -6,6 +6,9 @@ on:
     paths:
       - '.github/workflows/product-capture.yml'
       - 'scripts/probe-product.sh'
+      - 'scripts/extract.sh'
+      - 'scripts/segment.sh'
+      - 'data/google/product-region-selectors.json'
 permissions:
   contents: read
 jobs:

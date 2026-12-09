@@ -46,7 +46,10 @@
       "country": "US",
       "entity": "Google LLC",
       "effective_date": "2026-11-17",
-      "status": "rendered_text_reviewed_capture_pending"
+      "status": "rendered_text_reviewed_capture_pending",
+      "capture_evidence": "data/google/product-capture-evidence-20261209.json",
+      "capture_status": "byte_integrity_verified",
+      "extraction_status": "unresolved_no_main_landmark"
     },
     {
       "id": "youtube-us-tos",
@@ -58,7 +61,10 @@
       "status": "official_us_pdf_located_partial_visual_review",
       "notes": "Explicit US HTML query inaccessible; official en_us PDF corroborates current canonical English text. PDF pages 9 and 12 visually checked.",
       "country": "US",
-      "version_pdf": "https://yt-terms.static.usercontent.goog/pdf/terms/20231215/en_us_20231215.pdf"
+      "version_pdf": "https://yt-terms.static.usercontent.goog/pdf/terms/20231215/en_us_20231215.pdf",
+      "capture_evidence": "data/google/product-capture-evidence-20261209.json",
+      "capture_status": "byte_integrity_verified",
+      "extraction_status": "unresolved_no_main_landmark"
     },
     {
       "id": "youtube-paid-us",
@@ -66,7 +72,10 @@
       "kind": "service_terms",
       "country": "US",
       "effective_date": "2026-02-11",
-      "status": "rendered_general_paid_sections_reviewed_capture_pending"
+      "status": "rendered_general_paid_sections_reviewed_capture_pending",
+      "capture_evidence": "data/google/product-capture-evidence-20261209.json",
+      "capture_status": "byte_integrity_verified",
+      "extraction_status": "unresolved_no_main_landmark"
     },
     {
       "id": "chrome-terms",
@@ -74,7 +83,10 @@
       "kind": "service_terms",
       "version_date": "2025-09-30",
       "status": "canonical_english_reviewed_us_locale_unverified",
-      "locale": "en"
+      "locale": "en",
+      "capture_evidence": "data/google/product-capture-evidence-20261209.json",
+      "capture_status": "byte_integrity_verified",
+      "extraction_status": "unresolved_no_main_landmark"
     },
     {
       "id": "drive-terms",
@@ -82,7 +94,10 @@
       "kind": "service_terms",
       "version_date": "2025-10-22",
       "status": "canonical_english_reviewed_capture_pending",
-      "locale": "en"
+      "locale": "en",
+      "capture_evidence": "data/google/product-capture-evidence-20261209.json",
+      "capture_status": "byte_integrity_verified",
+      "extraction_status": "unresolved_no_main_landmark"
     },
     {
       "id": "gemini-agentic-calling",
@@ -90,7 +105,10 @@
       "kind": "service_terms",
       "version_date": "2026-09-24",
       "status": "official_us_rendered_reviewed_capture_pending",
-      "locale": "en-US"
+      "locale": "en-US",
+      "capture_evidence": "data/google/product-capture-evidence-20261209.json",
+      "capture_status": "byte_integrity_verified",
+      "extraction_status": "candidate"
     },
     {
       "id": "gemini-privacy",
@@ -99,7 +117,10 @@
       "version_date": "2026-11-16",
       "status": "notice_and_2026_12_02_FAQ_reviewed_capture_pending",
       "locale": "en",
-      "faq_updated": "2026-12-02"
+      "faq_updated": "2026-12-02",
+      "capture_evidence": "data/google/product-capture-evidence-20261209.json",
+      "capture_status": "byte_integrity_verified",
+      "extraction_status": "candidate"
     },
     {
       "id": "maps-terms",
@@ -108,7 +129,10 @@
       "version_date": "2026-01-27",
       "locale": "en",
       "status": "selected_rendered_text_reviewed_capture_pending",
-      "notes": "US applicability and full passage capture not independently verified; observed English source."
+      "notes": "US applicability and full passage capture not independently verified; observed English source.",
+      "capture_evidence": "data/google/product-capture-evidence-20261209.json",
+      "capture_status": "byte_integrity_verified",
+      "extraction_status": "candidate"
     },
     {
       "id": "one-terms",
@@ -117,7 +141,10 @@
       "version_date": "2026-10-01",
       "locale": "en",
       "status": "selected_rendered_text_reviewed_capture_pending",
-      "notes": "US applicability and full passage capture not independently verified; observed English source."
+      "notes": "US applicability and full passage capture not independently verified; observed English source.",
+      "capture_evidence": "data/google/product-capture-evidence-20261209.json",
+      "capture_status": "byte_integrity_verified",
+      "extraction_status": "candidate"
     },
     {
       "id": "gmail-policies",
@@ -126,7 +153,10 @@
       "version_date": "2026-10-20",
       "locale": "en",
       "status": "selected_rendered_text_reviewed_capture_pending",
-      "notes": "US applicability and full passage capture not independently verified; observed English source."
+      "notes": "US applicability and full passage capture not independently verified; observed English source.",
+      "capture_evidence": "data/google/product-capture-evidence-20261209.json",
+      "capture_status": "byte_integrity_verified",
+      "extraction_status": "candidate"
     },
     {
       "id": "photos-policies",
@@ -136,7 +166,10 @@
       "version_date": null,
       "locale": "en",
       "status": "selected_rendered_text_reviewed_capture_pending",
-      "notes": "US applicability and full passage capture not independently verified; observed English source."
+      "notes": "US applicability and full passage capture not independently verified; observed English source.",
+      "capture_evidence": "data/google/product-capture-evidence-20261209.json",
+      "capture_status": "byte_integrity_verified",
+      "extraction_status": "candidate"
     },
     {
       "id": "storage-policy",
@@ -146,7 +179,10 @@
       "version_date": null,
       "locale": "en",
       "status": "selected_rendered_text_reviewed_capture_pending",
-      "notes": "US applicability and full passage capture not independently verified; observed English source."
+      "notes": "US applicability and full passage capture not independently verified; observed English source.",
+      "capture_evidence": "data/google/product-capture-evidence-20261209.json",
+      "capture_status": "byte_integrity_verified",
+      "extraction_status": "candidate"
     },
     {
       "id": "ai-credit-purchase-help",
@@ -154,7 +190,10 @@
       "kind": "help_policy",
       "version_date": null,
       "observed_on": "2026-12-09",
-      "status": "rendered_text_reviewed_capture_pending"
+      "status": "rendered_text_reviewed_capture_pending",
+      "capture_evidence": "data/google/product-capture-evidence-20261209.json",
+      "capture_status": "byte_integrity_verified",
+      "extraction_status": "candidate"
     },
     {
       "id": "ai-credit-management-help",
@@ -162,7 +201,10 @@
       "kind": "help_policy",
       "version_date": null,
       "observed_on": "2026-12-09",
-      "status": "rendered_text_reviewed_capture_pending"
+      "status": "rendered_text_reviewed_capture_pending",
+      "capture_evidence": "data/google/product-capture-evidence-20261209.json",
+      "capture_status": "byte_integrity_verified",
+      "extraction_status": "candidate"
     },
     {
       "id": "ai-prohibited-use",
@@ -170,7 +212,10 @@
       "kind": "program_policy",
       "version_date": "2024-12-17",
       "observed_on": "2026-12-09",
-      "status": "rendered_text_reviewed_capture_pending"
+      "status": "rendered_text_reviewed_capture_pending",
+      "capture_evidence": "data/google/product-capture-evidence-20261209.json",
+      "capture_status": "byte_integrity_verified",
+      "extraction_status": "candidate"
     },
     {
       "id": "ai-prohibited-use-preview",

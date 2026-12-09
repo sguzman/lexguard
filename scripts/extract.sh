@@ -11,12 +11,20 @@ trap 'rm -rf -- "$tmp"' EXIT
 selector='//main | //*[@role="main"]'
 xpath() { xmllint --html --recover --nonet --xpath "$1" "$dir/body.html" 2>>"$tmp/parser.log"; }
 count=$(xpath "count($selector)")
+if [[ "$count" == 0 ]]; then
+  source_id=$(jq -er .source.id "$dir/metadata.json")
+  candidate=$(jq -r --arg id "$source_id" '.[$id] // empty' data/google/product-region-selectors.json)
+  if [[ -n "$candidate" ]]; then
+    selector=$candidate
+    count=$(xpath "count($selector)")
+  fi
+fi
 if [[ "$count" != 1 ]]; then
   # Publish only aggregate structure, not page text or attribute values.
   for candidate in '//main' '//*[@role="main"]' '//article' '//*[@id="content"]' '//*[@id="main"]' '//*[@id="main-content"]' '//h1' '//h2' '//p' '//*[@role="article"]'; do
     printf 'structure count(%s)=%s\n' "$candidate" "$(xpath "count($candidate)")" >&2
   done
-  echo 'Expected exactly one semantic main region; inspect structure before expanding selectors' >&2
+  echo 'Expected exactly one approved region; inspect structure before expanding selectors' >&2
   exit 1
 fi
 xpath "$selector" > "$tmp/main.html"

@@ -3,13 +3,13 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48431773018 passed at 00c6872; 276 groups, 294 norms, 138 named theorems, 27 authorities, 27 links.
-- General capture 48431773141 passed; 37 mechanical anchors not full review.
+- CI 48432227969 passed at 445d20d; 291 groups, 309 norms, 146 named theorems, 27 authorities, 27 validated links.
+- General capture 48432227609 passed; 37 unique mechanical anchors.
+- Product capture 48432227771: 15/15 byte integrity verified, 10/15 candidate segmentations, 919 candidate leaf blocks. Five extraction failures, not access failures. Metadata persisted.
 
 ## New
-- 15 new AI policy and credit help groups, eight named theorems pending CI. Expected 291 groups, 309 norms.
-- AI credit reload, expiration and classification audit. Jan 5 2027 AI use policy preview tracked separately. No current violation.
-- Product capture matrix of 15 HTML sources pending execution; strict extraction and per-stage evidence. PDF not covered.
+- Source-specific candidate selectors for five failed pages; segmentation uses recorded region and checks serialized identity. Regression tests and re-probe pending CI.
+- No new legal conclusions or violation established.
 
 ## Next
-Check CI and product capture logs; persist verified source metadata, resolve extraction failures individually, complete general semantic review and map recording/TCPA authorities. No human action required.
+Check CI and re-probe results; resolve remaining failures individually, then align and triage general/product passages. Map outstanding recording/TCPA authorities and review AI credit statutory classification in parallel with coverage, not repeated identical retries. No human action required.

@@ -25,3 +25,27 @@ fixture "$tmp/union" '<html><body><main role="main"><p>One region.</p></main></b
 bash scripts/extract.sh "$tmp/union"
 fixture "$tmp/ambiguous" '<html><body><main>A</main><div role="main">B</div></body></html>'
 if bash scripts/extract.sh "$tmp/ambiguous"; then echo 'Ambiguous semantic main accepted' >&2; exit 1; fi
+
+# Known product without a semantic main: source-specific candidate only.
+paras=''
+for i in {1..10}; do paras="$paras<p>Clause $i</p>"; done
+fixture "$tmp/play" "<html><body><nav>Outside</nav><div id='content'><h1>Google Play</h1><h2>Subscriptions</h2>$paras</div></body></html>"
+jq '.source.id="google-play-us"' "$tmp/play/metadata.json" > "$tmp/play/meta.tmp"
+mv "$tmp/play/meta.tmp" "$tmp/play/metadata.json"
+bash scripts/extract.sh "$tmp/play"
+bash scripts/segment.sh "$tmp/play"
+grep -Fx "Subscriptions" "$tmp/play/segmented/text.txt"
+! grep -F "Outside" "$tmp/play/segmented/text.txt"
+fixture "$tmp/invalidplay" "<html><body><div id='content'><h1>Wrong page</h1>$paras</div></body></html>"
+jq '.source.id="google-play-us"' "$tmp/invalidplay/metadata.json" > "$tmp/invalidplay/meta.tmp"
+mv "$tmp/invalidplay/meta.tmp" "$tmp/invalidplay/metadata.json"
+if bash scripts/extract.sh "$tmp/invalidplay"; then echo 'Unmatched product accepted' >&2; exit 1; fi
+fixture "$tmp/chrome" '<html><body><div><nav>Outside</nav><section><h1>Chrome Terms</h1><p>AVC</p><p>Second.</p><p>Third.</p></section></div></body></html>'
+jq '.source.id="chrome-terms"' "$tmp/chrome/metadata.json" > "$tmp/chrome/meta.tmp"
+mv "$tmp/chrome/meta.tmp" "$tmp/chrome/metadata.json"
+bash scripts/extract.sh "$tmp/chrome"
+! grep -F "Outside" "$tmp/chrome/extracted/main.html"
+fixture "$tmp/duplicateplay" "<html><body><div id='content'><h1>Google Play Subscriptions</h1>$paras</div><div id='content'><h1>Google Play Subscriptions</h1>$paras</div></body></html>"
+jq '.source.id="google-play-us"' "$tmp/duplicateplay/metadata.json" > "$tmp/duplicateplay/meta.tmp"
+mv "$tmp/duplicateplay/meta.tmp" "$tmp/duplicateplay/metadata.json"
+if bash scripts/extract.sh "$tmp/duplicateplay"; then echo 'Duplicate product regions accepted' >&2; exit 1; fi

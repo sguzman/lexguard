@@ -13,11 +13,15 @@ tmp=$(mktemp -d "$dir/.segment.XXXXXXXX")
 trap 'rm -rf -- "$tmp"' EXIT
 # Candidate leaf blocks, not a claim of complete contractual coverage.
 kinds='self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or self::p or self::li or self::td or self::th or self::blockquote'
-main_selector='//main | //*[@role="main"]'
+main_selector=$(jq -er '.selector | select(type == "string" and length > 0)' "$meta")
 # Parse original full HTML, preserving encoding metadata.
 selector="($main_selector)//*[($kinds) and not(descendant::*[$kinds]) and not(ancestor::script or ancestor::style or ancestor::nav)]"
 xp() { xmllint --html --recover --nonet --xpath "$1" "$dir/body.html" 2>>"$tmp/parser.log"; }
 [[ $(xp "count($main_selector)") == 1 ]]
+# Confirm the selector resolves to the same serialized region, not just any node.
+xp "$main_selector" > "$tmp/reselected.html"
+cmp "$region" "$tmp/reselected.html"
+rm "$tmp/reselected.html"
 count=$(xp "count($selector)")
 [[ "$count" =~ ^[0-9]+$ ]] && (( count > 0 && count <= 5000 ))
 : > "$tmp/text.txt"
