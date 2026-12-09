@@ -1,0 +1,9 @@
+# Google enforcement evidence — 2026-12-09
+
+Primary agency records retrieved on 2026-12-09:
+- California AG enforcement index https://oag.ca.gov/privacy/privacy-enforcement-actions : 2023 stipulated judgment resolving location-privacy allegations, $93 million; prospective relief includes clearer location-setting disclosures and internal review of material privacy-related disclosure changes.
+- FTC case 172-3083 https://www.ftc.gov/legal-library/browse/cases-proceedings/172-3083-google-llc-youtube-llc : 2019 $170 million settlement of COPPA allegations involving children on YouTube. FTC release https://www.ftc.gov/news-events/news/press-releases/2019/09/google-youtube-will-pay-record-170-million-alleged-violations-childrens-privacy-law describes notice and parental consent obligations.
+
+These are verified historical settlements, not findings of present CCPA-defined sharing. COPPA identifiers and behavioral advertising are relevant to investigation but do not establish the third-party transfer and cross-context elements of California's current sharing definition. California location-setting allegations concern historical consumer protection conduct, not necessarily statutory sale or sharing. Full orders not yet reviewed; do not assert operative duration, admissions, or current noncompliance. Evidence.lean encodes a deliberately conservative gate for treating evidence as eligible for current predicate review; other forms of corroboration can be separately evaluated.
+
+Next: inspect actual orders and technical product documentation; compare location disclosure changes with the 2026 policy, verify federal rule version and specific legal duties, and identify concrete recipient/purpose/exclusion predicates. Continue anchor alignment and Lexifina mapping. No current violation established.

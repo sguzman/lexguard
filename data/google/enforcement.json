@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-09",
+  "records": [
+    {
+      "id": "CA-LOCATION-2023",
+      "authority": "California Attorney General",
+      "year": 2023,
+      "status": "stipulated_judgment_resolving_allegations",
+      "amount_usd": 93000000,
+      "url": "https://oag.ca.gov/privacy/privacy-enforcement-actions",
+      "subject": "Location privacy disclosures and settings",
+      "relevance": [
+        "privacy-location",
+        "privacy-controls",
+        "privacy-advertising"
+      ],
+      "current_ccpa_sharing_proof": false
+    },
+    {
+      "id": "FTC-YOUTUBE-2019",
+      "authority": "FTC and New York Attorney General",
+      "year": 2019,
+      "status": "settlement_resolving_allegations",
+      "amount_usd": 170000000,
+      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/172-3083-google-llc-youtube-llc",
+      "subject": "Child-directed YouTube content, identifiers and parental consent",
+      "relevance": [
+        "privacy-activity",
+        "privacy-advertising"
+      ],
+      "current_ccpa_sharing_proof": false
+    }
+  ]
+}
