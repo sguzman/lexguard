@@ -3,13 +3,13 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48392280705 passed at b0ee062, including authority link validation; 37 provisional groups, 51 norms, 30 named theorems.
-- 23 upstream authority declarations and 13 direct links; 18 unique Google anchor matches, 12 ambiguous, 7 missing.
+- CI 48397866441 passed at 74de397; 37 provisional groups, 51 norms, 36 named theorems.
+- 23 mapped upstream authorities, 13 validated authority links; 18 unique Google anchors, 12 ambiguous, 7 missing.
+- Current Google terms, official 17 USC 101 (2024 edition) and CPPA 2026 statute page 10 inspected.
 
 ## New
-- Direct review of current Google liability and nonwaiver clauses; conditional facial vs applied CLRA comparison and actual-cap §1668 scenario model; six named theorems pending CI.
-- Correct case decision date April 24 2025; official §1751 legislative page inaccessible, secondary reproduction corroborates. Full byte-range alignment pending.
-- No actual Google dispute or violation established.
+- Per-copy public-removal model corrects blanket exception error. Copyright ownership distinction, notice/reasons/opportunity separation, and narrow California retaliation assessment implemented; seven new named theorems pending CI.
+- No actual violation established. Narrow exception interpretation, intervening law amendments, federal Title 17 mapping and source alignment pending.
 
 ## Next
-Check CI; review content license and account enforcement clauses (fix overly broad removal exception model), compare with statutory protections and resolve anchors. Continue privacy comparison and service-specific expansion. No human action required.
+Check CI; align content/enforcement passages, map copyright authority, test specific privacy representations against legal requirements. Continue Google service-specific expansion. No human action required.

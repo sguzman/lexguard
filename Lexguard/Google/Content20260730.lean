@@ -25,14 +25,22 @@ def corpus : List ClauseEntry :=
       (.permission, "Google", "Promote services with public user content", ["Public sharing"], [])]
   , entry "provisional-license-duration" "License / Duration" [
       (.effect, "Google", "License lasts while intellectual property protection subsists", [], []),
-      (.duty, "Google", "Stop public availability within reasonable time following removal", ["Covered content removed"], ["Prior sharing with others", "Availability through other companies' services and search results"])] ]
+      (.duty, "Google", "Stop public availability within reasonable time following removal", ["Covered content removed"], ["Qualifying previously shared content", "Qualifying external-service search result"])] ]
 
--- Fully specified scenario; not a general privacy or deletion rule.
-def publicRemovalDuty (removed previouslyShared externalAvailability : Bool) : Bool :=
-  removed && !previouslyShared && !externalAvailability
+-- Evaluate a particular surviving copy or display, not the whole account.
+-- The contract's prior-sharing exception is interpreted narrowly for this
+-- audit: the relevant copy must actually fall within that exception.
+inductive PublicAvailability where
+  | removedOriginal | qualifyingSharedCopy | qualifyingExternalSearchResult
+  deriving Repr, DecidableEq
 
-example : publicRemovalDuty true false false = true := by decide
-example : publicRemovalDuty true true false = false := by decide
-example : publicRemovalDuty true false true = false := by decide
+def publicRemovalDuty (coveredAndRemoved : Bool) (target : PublicAvailability) : Bool :=
+  coveredAndRemoved && (target == .removedOriginal)
+
+theorem originalRemovalUnaffectedByOtherCopies :
+    publicRemovalDuty true .removedOriginal = true := by decide
+example : publicRemovalDuty true .qualifyingSharedCopy = false := by decide
+example : publicRemovalDuty true .qualifyingExternalSearchResult = false := by decide
+example : publicRemovalDuty false .removedOriginal = false := by decide
 
 end Lexguard.Google.Content20260730
