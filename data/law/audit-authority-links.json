@@ -130,6 +130,46 @@
       "coverage_symbol": "UsLaw.Rules.Cfr.T16.N14.c_s312_5",
       "role": "related regulatory authority, historical version equivalence unverified",
       "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.Google.DeadlineAudit.assess",
+      "jurisdiction": "ca",
+      "section": "1783",
+      "subdivision": "",
+      "locator": "/us/ca/code/tciv/s1783",
+      "coverage_symbol": "States.CA.Rules.Code.Tciv.N14.c_s1783",
+      "role": "statutory limitations period",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.DigitalGoods.assess",
+      "jurisdiction": "ca",
+      "section": "17500.6",
+      "subdivision": "b/1/A",
+      "locator": "/us/ca/code/tbpc-1/s17500.6",
+      "coverage_symbol": "States.CA.Rules.Code.Tbpc_1.N14.c_s17500_6",
+      "role": "transaction disclosure or exemption",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.DigitalGoods.assess",
+      "jurisdiction": "ca",
+      "section": "17500.6",
+      "subdivision": "b/1/B",
+      "locator": "/us/ca/code/tbpc-1/s17500.6",
+      "coverage_symbol": "States.CA.Rules.Code.Tbpc_1.N14.c_s17500_6",
+      "role": "transaction disclosure or exemption",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.DigitalGoods.assess",
+      "jurisdiction": "ca",
+      "section": "17500.6",
+      "subdivision": "b/4",
+      "locator": "/us/ca/code/tbpc-1/s17500.6",
+      "coverage_symbol": "States.CA.Rules.Code.Tbpc_1.N14.c_s17500_6",
+      "role": "transaction disclosure or exemption",
+      "status": "structurally_resolved_not_semantically_validated"
     }
   ]
 }

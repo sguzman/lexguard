@@ -3,12 +3,13 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48409584385 passed at 0955bbe; prior syntax failures resolved. 101 modeled groups, 119 norms (combined compiler inventory added this round), 69 named theorems compiled.
-- 37/37 general candidate anchors; 23 upstream authorities, 13 validated links.
+- CI 48412187829 passed at e284d06; combined 101 groups, 119 norms, 77 named theorems.
+- 37/37 general candidate anchors, not full semantic coverage.
+- Three actual YouTube deadline litigation records identified. November 2026 Jehramyus order pages 5–6 visually reviewed; no CLRA holding.
 
 ## New
-- YT-01 official US PDF page 15 visually verified; nominal one-year vs three-year CLRA deadline. Corrected Ting appellate history; Gostev and Lyon considered. Conditional Lean model with eight named theorems and combined corpus inventory pending CI.
-- No actual Google dispute or legal violation established. Official current statutory version and subsequent case history require review.
+- 25 upstream mapped authorities, 17 model links (new CI pending); exact §1783 and §17500.6 source symbols and hashes persisted.
+- Four new named theorems and three case-specific regression witnesses pending CI. No current legal violation established.
 
 ## Next
-Check CI; map §1783 and BPC §17500.6, investigate actual YouTube deadline enforcement and digital purchase evidence, expand Play remaining provisions. No human action required.
+Check CI, expand remaining Play terms and paid purchase evidence; investigate automatic renewal rules and checkout disclosure. Product full source capture and historical version review remain unfinished. No human action required.

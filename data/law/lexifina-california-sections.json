@@ -445,6 +445,46 @@
         "aj",
         "ak"
       ]
+    },
+    {
+      "section": "1783",
+      "path": "States/CA/Code/Tciv/S2.lean",
+      "locator": "/us/ca/code/tciv/s1783",
+      "blob_sha": "dbdea50d92c0e87e5f15ee2664b5d755c0dbcfd0",
+      "symbol": "States.CA.Code.Tciv.«s1783»",
+      "subdivisions": []
+    },
+    {
+      "section": "17500.6",
+      "path": "States/CA/Code/Tbpc_1/S2.lean",
+      "locator": "/us/ca/code/tbpc-1/s17500.6",
+      "blob_sha": "436d5810042441a1fc68fbb1dc03fbf37481b4f5",
+      "symbol": "States.CA.Code.Tbpc_1.«s17500.6»",
+      "subdivisions": [
+        "a",
+        "a/1",
+        "a/2",
+        "a/3",
+        "a/4",
+        "a/5",
+        "a/6",
+        "a/7",
+        "b",
+        "b/1",
+        "b/1/A",
+        "b/1/A/i",
+        "b/1/A/ii",
+        "b/1/A/iii",
+        "b/1/B",
+        "b/1/B/i",
+        "b/1/B/ii",
+        "b/2",
+        "b/3",
+        "b/4",
+        "b/4/A",
+        "b/4/B",
+        "b/4/C"
+      ]
     }
   ]
 }

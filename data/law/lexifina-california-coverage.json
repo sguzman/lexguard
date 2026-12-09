@@ -106,6 +106,22 @@
       "blob_sha": "38ba02aa024d2830d7463dcef442ae400d3da57e",
       "norm_constructor_count": 116,
       "unread_item_markers": 0
+    },
+    {
+      "section": "1783",
+      "path": "States/CA/Rules/Code/Tciv/N14.lean",
+      "symbol": "States.CA.Rules.Code.Tciv.N14.c_s1783",
+      "blob_sha": "d0a1170244e49a9eae200799e43259ac88edd2ae",
+      "norm_constructor_count": 1,
+      "unread_item_markers": 0
+    },
+    {
+      "section": "17500.6",
+      "path": "States/CA/Rules/Code/Tbpc_1/N14.lean",
+      "symbol": "States.CA.Rules.Code.Tbpc_1.N14.c_s17500_6",
+      "blob_sha": "30fe51b82857d9d239a99f04c7a7497d21b0e016",
+      "norm_constructor_count": 13,
+      "unread_item_markers": 0
     }
   ]
 }

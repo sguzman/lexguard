@@ -1,0 +1,49 @@
+{
+  "checked_on": "2026-12-09",
+  "status": "historical_case_evidence_not_current_CLRA_violation",
+  "cases": [
+    {
+      "id": "YT-LIT-01",
+      "case": "Schneider v. YouTube, LLC",
+      "court": "N.D. Cal.",
+      "date": "2023-01-05",
+      "citation": "649 F. Supp. 3d 872",
+      "source": "https://docs.justia.com/cases/federal/district-courts/california/candce/3:2020cv04423/361906/222",
+      "locator": "order pp. 15–20",
+      "version": "2012 accepted agreement (as described in order)",
+      "claim": "copyright infringement",
+      "outcome": "deadline_enforced_for_subset",
+      "finding": "121 alleged infringements barred; unconscionability rejected on record",
+      "clra_ruling": false,
+      "limitation": "copyright-specific; subsequent case history not checked"
+    },
+    {
+      "id": "YT-LIT-02",
+      "case": "Ray v. Google North America Inc.",
+      "court": "N.D. Cal.",
+      "citation": "No. 3:23-cv-04222 (2023)",
+      "source": "https://hallapproved.com/ca/cases/federal/district/2023/9610382/",
+      "locator": "Whether Ray's Claim Is Time-Barred",
+      "claim": "creator payment contract",
+      "outcome": "complete_deadline_bar_not_established",
+      "finding": "ongoing alleged violations prevented complete time-bar determination at pleading stage",
+      "clra_ruling": false,
+      "limitation": "reproduced order; not a holding that the clause is invalid"
+    },
+    {
+      "id": "YT-LIT-03",
+      "case": "Jehramyus v. Google LLC",
+      "court": "N.D. Cal.",
+      "date": "2026-11-12",
+      "citation": "No. 5:26-cv-02332-PCP, Dkt. 42",
+      "source": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-5_26-cv-02332/pdf/USCOURTS-cand-5_26-cv-02332-1.pdf",
+      "locator": "pp. 5–6 (visually checked)",
+      "claim": "monetization of older uploads",
+      "version": "December 2023 agreement offered; earlier assent not established",
+      "outcome": "historical_deadline_defense_not_established",
+      "finding": "court declined futility conclusion based on circular limitations defense; dismissal with leave to amend",
+      "clra_ruling": false,
+      "limitation": "not final merits ruling; subsequent docket not checked"
+    }
+  ]
+}
