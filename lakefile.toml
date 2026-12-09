@@ -1,0 +1,6 @@
+name = "lexguard"
+version = "0.1.0"
+defaultTargets = ["Lexguard"]
+
+[[lean_lib]]
+name = "Lexguard"

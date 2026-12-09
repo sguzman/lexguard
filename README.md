@@ -13,4 +13,8 @@ Lexguard is an independent research project, not affiliated with Google or Lexif
 
 Upstream: [Lexifina Global Law](https://github.com/lexifina/global-law) and [Lean US Law](https://github.com/lexifina/lean-us-law). Planned stack: Rust, Lean 4, SQLite and pinned stable Nix; no paid datasets or services required. Verify upstream corpus coverage and licenses before ingestion.
 
-Status: bootstrap only; no audit results or proofs yet.
+The Google agreements will also be published as a reusable, independently buildable Lean corpus with source references, typed norms, and explicit unresolved interpretations. See [formal corpus design](docs/FORMAL-CORPUS.md).
+
+Status: infrastructure implementation started; no audit results or checked proofs yet.
+
+Local development: `nix develop -c bash scripts/check.sh`. Source capture: `nix develop -c bash scripts/capture.sh google-us-tos` (writes ignored local data).

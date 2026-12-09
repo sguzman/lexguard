@@ -41,12 +41,14 @@
     {
       "url": "https://github.com/lexifina/global-law",
       "role": "dated law corpus",
-      "status": "documentation_reviewed_not_pinned"
+      "status": "revision_recorded_not_ingested",
+      "revision": "f2c98dd20ed447881b3e22f94c51c840faf89025"
     },
     {
       "url": "https://github.com/lexifina/lean-us-law",
       "role": "formal norms and evidence",
-      "status": "documentation_reviewed_not_pinned"
+      "status": "revision_recorded_not_ingested",
+      "revision": "715f0c4dc28b577fc60adf6a6a27e456bdeb356d"
     }
   ]
 }

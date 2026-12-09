@@ -9,3 +9,7 @@
 7. Publish balanced findings with supporting and contrary authorities, reproducibility, correction mechanism and no unsupported accusations. No legal advice or automated enforcement.
 
 Initial issue taxonomy: waiver of statutory rights; liability limitations; modification and notice; termination and appeals; refund and renewal; data collection/use/retention/deletion; content licenses; arbitration and forum; governing law; misleading or inconsistent representations.
+
+## Reusable contractual formalization
+
+Each clause must have a source locator and coverage status. Keep the contract representation separate from applicability analysis and statutory comparison. Preserve both operative norms and non-normative text classifications; do not silently skip difficult clauses. Interpretations must be explicitly reviewed and alternatives retained when material. The formal corpus must build independently of any company-specific audit results. See FORMAL-CORPUS.md.

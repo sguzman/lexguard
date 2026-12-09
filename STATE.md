@@ -1,19 +1,21 @@
 # Project state — 2026-12-08
 
 ## Authorization
-Owner approved Lexguard and Google-only first campaign. See docs/CAMPAIGN-G01.md. No company expansion without approval.
+Google-only G01. Owner explicitly confirmed US generally, California specifically, and reusable Lean formalization of actual Google agreements. No other company until G01 complete and expansion authorized.
 
 ## Completed
-- Repository bootstrap documentation, research protocol and initial source registry.
-- Official Google US terms (effective 2026-07-30), privacy policy (effective 2026-11-30), archive and service index discovered by direct page inspection; not downloaded or hashed.
-- Lexifina documentation reviewed in initial planning; integration not implemented.
+- Bootstrap docs, evidence protocol and registry persisted at previous commit.
+- Official current terms and privacy effective dates rechecked; archive/service index confirmed.
+- C01 partial implementation: dependency-free Rust source ID and SHA-256 inspection CLI, local acquisition wrapper, stable Nix 26.11 flake and lock copied from nix-pilot, Lean 4.35.0 standalone package with contract data types. Upstream head revisions recorded; data not imported.
+- Formal corpus specification added, including coverage and distinction between contract interpretation and law.
 
 ## Pending
-- C01: inspect stable Nix pin conventions (nix-pilot); implement minimal Rust source registry/provenance pipeline, deterministic snapshots and tests. Pin and verify relevant Lexifina upstream data and licenses.
-- C02 onward: see campaign plan.
+- Verify code with Nix/Cargo/Lean in CI; no execution of those compilers in current tool environment. Add CI and address any failures.
+- Exercise capture, verify actual locale, document effective date, final URL, raw hash and extraction. Registry metadata is discovery only, not proof of captured version. Capture currently uses local ignored storage; publish provenance metadata after review, not raw corporate text.
+- Implement deterministic extraction, clause IDs, Lexifina adapter and real clause formalizations. No actual Google clauses modeled yet. C02 narrow vertical slice next after minimum acquisition verification.
 
 ## Verification
-No code, CI, contract snapshots, legal findings, or Lean proofs exist yet. Do not claim otherwise. Bootstrap files are the only new deliverables. Next turn should confirm repository head and read this file, then implement C01; do not re-bootstrap or re-plan.
+Repository write must be verified by reading HEAD after commit. No capture, compiler run, Lean theorem or legal finding verified in this iteration. No human action required while CI and development can proceed.
 
-## Decisions and constraints
-US federal + California consumer pilot first, EU comparison later; selected as initial bounded jurisdictions, not exhaustive legal coverage. Rust/Lean/SQLite/stable Nix planned. Public/free sources only. Use minimal quotations for public reports. No human action required at bootstrap.
+## Constraints
+Stable Nix pin aligned with nix-pilot; Rust 1.99.1, Lean 4.35.0. Free public sources only. US federal + CA first, EU comparison later. No automatic declarations of illegality.
