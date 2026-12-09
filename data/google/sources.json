@@ -37,6 +37,26 @@
       "kind": "service_index",
       "status": "official_page_verified_not_ingested",
       "notes": "Does not enumerate every separate agreement; YouTube and many enterprise/developer products have separate terms."
+    },
+    {
+      "id": "google-play-us",
+      "url": "https://play.google.com/intl/en-us/about/play-terms/index.html",
+      "kind": "service_terms",
+      "locale": "en-US",
+      "country": "US",
+      "entity": "Google LLC",
+      "effective_date": "2026-11-17",
+      "status": "rendered_text_reviewed_capture_pending"
+    },
+    {
+      "id": "youtube-us-tos",
+      "url": "https://www.youtube.com/t/terms",
+      "kind": "service_terms",
+      "locale": "en-US",
+      "entity": "Google LLC",
+      "effective_date": "2023-12-15",
+      "status": "rendered_text_reviewed_us_query_failed",
+      "notes": "Canonical English page retrieved; explicit US query failed; country-specific applicability remains unverified."
     }
   ],
   "upstream": [

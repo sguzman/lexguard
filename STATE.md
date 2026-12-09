@@ -3,13 +3,12 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48401384190 passed at aa87726; 37 provisional groups, 55 compiler-counted norms, 52 named theorems.
-- Refined probe 48400906746: 37/37 unique mechanical anchors; full passage review pending.
-- 23 upstream authorities, 13 validated links.
+- CI 48402520096 passed at 84edb87; 37 general provisional groups, 55 general norms, 60 named theorems.
+- 37/37 general candidate anchors; 23 upstream authorities, 13 validated links.
 
 ## New
-- Official Google Ads, RDP and My Ad Center guidance inspected; four evidence targets registered. California cross-context RDP exceptions and consumer master-control scope modeled, eight named theorems pending CI.
-- Addendum landing page located; full contractual text review pending. No actual runtime observation or current violation established.
+- Play 2026-11-17 US and YouTube 2023-12-15 canonical English rendered terms reviewed; 19 selected new provisional groups/norms, six named theorems pending CI. YouTube country applicability unverified.
+- Digital goods BPC 17500.6 model checks both transaction disclosure routes and exemptions. Secondary statute reproduction, official page inaccessible; current version verification pending. Actual checkout evidence not obtained.
 
 ## Next
-Check CI; review exact partner addendum provisions where accessible, investigate concrete evidence of GPC and personalization behavior; expand consumer corpus to YouTube and Play without letting ad research monopolize G01. No human action required.
+Check CI, capture and expand full product agreements, paid YouTube terms and product-specific purchase interfaces, map BPC 17500.6. No established violation. No human action required.

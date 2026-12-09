@@ -18,3 +18,6 @@ import Lexguard.Google.ContentEnforcementAudit
 import Lexguard.Google.AdvertisingAudit
 import Lexguard.Google.CorpusInventory
 import Lexguard.Google.PartnerControls
+import Lexguard.Google.Play20261117
+import Lexguard.Google.YouTube20231215
+import Lexguard.California.DigitalGoods
