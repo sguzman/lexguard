@@ -147,6 +147,37 @@
       "locale": "en",
       "status": "selected_rendered_text_reviewed_capture_pending",
       "notes": "US applicability and full passage capture not independently verified; observed English source."
+    },
+    {
+      "id": "ai-credit-purchase-help",
+      "url": "https://support.google.com/googleone/answer/17103110?hl=en",
+      "kind": "help_policy",
+      "version_date": null,
+      "observed_on": "2026-12-09",
+      "status": "rendered_text_reviewed_capture_pending"
+    },
+    {
+      "id": "ai-credit-management-help",
+      "url": "https://support.google.com/googleone/answer/16287445?hl=en",
+      "kind": "help_policy",
+      "version_date": null,
+      "observed_on": "2026-12-09",
+      "status": "rendered_text_reviewed_capture_pending"
+    },
+    {
+      "id": "ai-prohibited-use",
+      "url": "https://policies.google.com/terms/generative-ai/use-policy?hl=en-US",
+      "kind": "program_policy",
+      "version_date": "2024-12-17",
+      "observed_on": "2026-12-09",
+      "status": "rendered_text_reviewed_capture_pending"
+    },
+    {
+      "id": "ai-prohibited-use-preview",
+      "url": "https://policies.google.com/terms/generative-ai/use-policy/update?hl=en-US",
+      "kind": "future_policy",
+      "effective_date": "2027-01-05",
+      "status": "preview_located_not_current_not_modeled"
     }
   ],
   "upstream": [

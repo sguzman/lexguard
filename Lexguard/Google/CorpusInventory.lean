@@ -19,6 +19,10 @@ import Lexguard.Google.GmailPolicies20261020
 import Lexguard.Google.PhotosPolicies20261209
 import Lexguard.Google.StoragePolicy20261209
 
+import Lexguard.Google.AICreditHelp20261209
+import Lexguard.Google.AICreditManagement20261209
+import Lexguard.Google.AIUse20241217
+
 namespace Lexguard.Google.CorpusInventory
 
 def grouped : List ClauseEntry :=
@@ -43,15 +47,18 @@ def products : List ClauseEntry :=
     One20261001.corpus ++
     GmailPolicies20261020.corpus ++
     PhotosPolicies20261209.corpus ++
-    StoragePolicy20261209.corpus
+    StoragePolicy20261209.corpus ++
+    AICreditHelp20261209.corpus ++
+    AICreditManagement20261209.corpus ++
+    AIUse20241217.corpus
 
 def totalGroups : Nat := groupCount + products.length
 def totalNorms : Nat :=
   normCount + (products.map (fun e => e.norms.length)).foldl (· + ·) 0
 
 set_option maxRecDepth 8192 in
-example : totalGroups = 276 := by decide
+example : totalGroups = 291 := by decide
 set_option maxRecDepth 8192 in
-example : totalNorms = 294 := by decide
+example : totalNorms = 309 := by decide
 
 end Lexguard.Google.CorpusInventory

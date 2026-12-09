@@ -1,0 +1,33 @@
+name: Google product source capture
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/product-capture.yml'
+      - 'scripts/probe-product.sh'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        source: [google-play-us, youtube-us-tos, youtube-paid-us, chrome-terms, drive-terms, gemini-agentic-calling, gemini-privacy, maps-terms, one-terms, gmail-policies, photos-policies, storage-policy, ai-credit-purchase-help, ai-credit-management-help, ai-prohibited-use]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: cachix/install-nix-action@v31
+      - name: Capture, verify and segment
+        env:
+          SOURCE_ID: ${{ matrix.source }}
+        run: nix develop --no-write-lock-file -c bash scripts/probe-product.sh "$SOURCE_ID"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: product-metadata-${{ matrix.source }}
+          path: local-data/product-probe/
+          if-no-files-found: warn
+          retention-days: 30
