@@ -9,6 +9,8 @@ on:
       - 'scripts/extract.sh'
       - 'scripts/segment.sh'
       - 'scripts/align-pilot.sh'
+      - 'scripts/align-expanded.sh'
+      - 'data/google/anchors/**'
       - 'scripts/probe.sh'
       - 'flake.nix'
       - 'scripts/verify-capture.sh'

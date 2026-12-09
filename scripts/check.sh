@@ -12,4 +12,5 @@ bash scripts/test-extract.sh
 bash -n scripts/segment.sh
 bash scripts/test-segment.sh
 bash -n scripts/align-pilot.sh
+bash -n scripts/align-expanded.sh
 lake build
