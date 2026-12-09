@@ -250,6 +250,26 @@
       "coverage_symbol": "UsLaw.Rules.Usc.T15.N19.c_s8403",
       "role": "direct statutory reference",
       "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.Retention.assessRetention",
+      "jurisdiction": "ca",
+      "section": "1798.100",
+      "subdivision": "a/3",
+      "locator": "/us/ca/code/tciv/s1798.100",
+      "coverage_symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_100",
+      "role": "retention necessity and proportionality",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.Retention.assessRetention",
+      "jurisdiction": "ca",
+      "section": "1798.100",
+      "subdivision": "c",
+      "locator": "/us/ca/code/tciv/s1798.100",
+      "coverage_symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_100",
+      "role": "retention necessity and proportionality",
+      "status": "structurally_resolved_not_semantically_validated"
     }
   ]
 }

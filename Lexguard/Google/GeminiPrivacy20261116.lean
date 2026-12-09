@@ -72,8 +72,22 @@ def corpus : List ClauseEntry :=
   , entry "gem-avatar-revoke" "Questions / Avatars" .representation "Google"
       "Revocation stops new avatar generation by recipient but does not delete prior output"
   , entry "gem-canvas-delete" "Questions / Canvas" .representation "Google"
-      "Creator rather than interacting user controls deletion of submitted data" ]
+      "Creator rather than interacting user controls deletion of submitted data"
+  , entry "gem-call-confirm" "Questions / Agentic calling" .representation "Google"
+      "Confirm proposed disclosures before initiating call"
+  , entry "gem-call-sensitive" "Questions / Agentic calling" .representation "Google"
+      "Do not share sensitive personal information during call"
+  , entry "gem-call-training" "Questions / Agentic calling" .representation "Google"
+      "Do not use call audio or transcripts to train AI models"
+  , entry "gem-call-transcript" "Questions / Agentic calling" .representation "Google"
+      "Store call transcripts on Google servers"
+  , entry "gem-call-audio" "Questions / Agentic calling" .representation "Google"
+      "Store audio on Google servers when a Google virtual number is used"
+  , entry "gem-call-local" "Questions / Agentic calling" .representation "Google"
+      "Phone by Google calls retain transcript and recording locally"
+  , entry "gem-call-delete" "Questions / Agentic calling" .representation "Google"
+      "Provide deletion controls in Gemini History and Phone by Google where applicable" ]
 
-example : corpus.length = 32 := by decide
+example : corpus.length = 39 := by decide
 
 end Lexguard.Google.GeminiPrivacy20261116

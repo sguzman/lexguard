@@ -3,13 +3,13 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48424168604 passed at cf4ee45; 144 groups, 162 norms, 107 named theorems, 27 mapped authorities, 25 links.
-- General corpus 37/37 unique mechanical anchors; full semantic coverage pending.
-- Three YouTube deadline cases; no CLRA holding.
+- CI 48424168604 passed at cf4ee45; 144 groups, 162 norms, 107 named theorems, 27 authorities, 25 links.
+- CI 48426649138 failed on combined count proof recursion depth; individual modules not reported failing. Local depth repair pending CI.
 
 ## New
-- Four new document modules: Chrome, Drive, Gemini calling and Gemini privacy. 68 selected groups/norms; expected combined 212 groups and 230 norms. Eight named theorems pending CI.
-- Drive marketing restriction and Gemini retention/training distinctions identified. Chrome explicit US variant inaccessible; canonical English reviewed. Raw capture and full paragraph review pending. No established current violation.
+- Gemini calling privacy 7 additional groups; expected combined 219 groups and 237 norms, not yet verified.
+- CCPA retention page 3 visually verified; TCPA artificial-voice and recording consent comparison. 14 named theorems, 2 authority links pending CI. FCC and court full PDFs inaccessible; indexed excerpts and court opinion reproduction used.
+- No actual call or storage observation, no current violation established.
 
 ## Next
-Check CI; audit Gemini data retention and agentic calling under CCPA/recording laws, review AI policy, expand Maps/Google One/Photos/Gmail; complete product source capture. No human action required.
+Check CI, map recording and federal authorities, expand Maps, Google One, Photos and Gmail. Complete product captures and full clause triage. No human action required.

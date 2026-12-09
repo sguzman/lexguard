@@ -33,3 +33,7 @@ import Lexguard.Google.Drive20251022
 import Lexguard.Google.GeminiCalling20260924
 import Lexguard.Google.GeminiPrivacy20261116
 import Lexguard.Google.DriveGeminiAudit
+import Lexguard.California.Retention
+import Lexguard.Federal.ArtificialVoice
+import Lexguard.California.Recording
+import Lexguard.Google.CallingAudit
