@@ -15,3 +15,5 @@ import Lexguard.Federal.Deception
 import Lexguard.Federal.COPPAHistorical
 import Lexguard.Google.LiabilityAudit
 import Lexguard.Google.ContentEnforcementAudit
+import Lexguard.Google.AdvertisingAudit
+import Lexguard.Google.CorpusInventory
