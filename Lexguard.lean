@@ -6,3 +6,5 @@ import Lexguard.Google.Liability20260730
 import Lexguard.Google.Content20260730
 import Lexguard.Google.Enforcement20260730
 import Lexguard.California.WillfulInjury
+import Lexguard.Google.Privacy20261130
+import Lexguard.California.PrivacyRights

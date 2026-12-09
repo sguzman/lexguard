@@ -1,0 +1,7 @@
+# Privacy pilot
+
+Google US privacy notice, effective 2026-11-30, official source https://policies.google.com/privacy?hl=en-US. Initial paraphrases based on previously reviewed notice; 15 provision groups and 20 representations. Source anchors, exact wording review, completeness and effective date verification against captured bytes pending. A notice representation does not create legal authorization. Settings and actual processing must be examined separately.
+
+California official explanatory source: https://oag.ca.gov/privacy/ccpa. Candidate statutory anchors: Civil Code 1798.100 (collection and notice), 1798.105 (deletion), 1798.106 (correction), 1798.110 and 1798.115 (knowledge/disclosure), 1798.120 (sale/sharing opt-out), 1798.121 (sensitive use), 1798.125 (nondiscrimination). These are research targets, not verified current statutory transcriptions. Applicability, definitions, exemptions, exceptions, deadlines, verification requirements and regulations require rule-specific modeling; the generic request-response scaffold is not applicable unchanged to every right (especially nondiscrimination).
+
+No actual violation established. In particular, Google's statement about personally identifying information shared with advertisers is not equivalent to the statutory definition of sale or sharing. Test those independently. Next: source-anchor the privacy groups, verify primary authorities and Lexifina mapping, specialize deletion and sale/sharing rules, then compare the actual policy with those rules.
