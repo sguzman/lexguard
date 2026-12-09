@@ -1,0 +1,77 @@
+{
+  "repository": "lexifina/lean-us-law",
+  "revision": "715f0c4dc28b577fc60adf6a6a27e456bdeb356d",
+  "status": "declarations_located_not_semantically_validated",
+  "sections": [
+    {
+      "section": "45",
+      "symbol": "UsLaw.Rules.Usc.T15.N10.c_s45",
+      "path": "UsLaw/Rules/Usc/T15/N10.lean",
+      "blob_sha": "3310b37d40d35ad3f8a0f046e7a62088d8100294",
+      "norm_constructor_count": 58
+    },
+    {
+      "section": "6501",
+      "symbol": "UsLaw.Rules.Usc.T15.N12.c_s6501",
+      "path": "UsLaw/Rules/Usc/T15/N12.lean",
+      "blob_sha": "ebaf8f0a79eefdf7d4f48afb19acb80c6d0db8e6",
+      "norm_constructor_count": 16
+    },
+    {
+      "section": "6502",
+      "symbol": "UsLaw.Rules.Usc.T15.N12.c_s6502",
+      "path": "UsLaw/Rules/Usc/T15/N12.lean",
+      "blob_sha": "ebaf8f0a79eefdf7d4f48afb19acb80c6d0db8e6",
+      "norm_constructor_count": 21
+    },
+    {
+      "section": "312.10",
+      "symbol": "UsLaw.Rules.Cfr.T16.N14.c_s312_10",
+      "path": "UsLaw/Rules/Cfr/T16/N14.lean",
+      "blob_sha": "9d3cf8439099309fedf6ee428bc69e3dfb371b95",
+      "norm_constructor_count": 5
+    },
+    {
+      "section": "312.11",
+      "symbol": "UsLaw.Rules.Cfr.T16.N14.c_s312_11",
+      "path": "UsLaw/Rules/Cfr/T16/N14.lean",
+      "blob_sha": "9d3cf8439099309fedf6ee428bc69e3dfb371b95",
+      "norm_constructor_count": 15
+    },
+    {
+      "section": "312.2",
+      "symbol": "UsLaw.Rules.Cfr.T16.N14.c_s312_2",
+      "path": "UsLaw/Rules/Cfr/T16/N14.lean",
+      "blob_sha": "9d3cf8439099309fedf6ee428bc69e3dfb371b95",
+      "norm_constructor_count": 44
+    },
+    {
+      "section": "312.3",
+      "symbol": "UsLaw.Rules.Cfr.T16.N14.c_s312_3",
+      "path": "UsLaw/Rules/Cfr/T16/N14.lean",
+      "blob_sha": "9d3cf8439099309fedf6ee428bc69e3dfb371b95",
+      "norm_constructor_count": 6
+    },
+    {
+      "section": "312.4",
+      "symbol": "UsLaw.Rules.Cfr.T16.N14.c_s312_4",
+      "path": "UsLaw/Rules/Cfr/T16/N14.lean",
+      "blob_sha": "9d3cf8439099309fedf6ee428bc69e3dfb371b95",
+      "norm_constructor_count": 25
+    },
+    {
+      "section": "312.5",
+      "symbol": "UsLaw.Rules.Cfr.T16.N14.c_s312_5",
+      "path": "UsLaw/Rules/Cfr/T16/N14.lean",
+      "blob_sha": "9d3cf8439099309fedf6ee428bc69e3dfb371b95",
+      "norm_constructor_count": 44
+    },
+    {
+      "section": "312.6",
+      "symbol": "UsLaw.Rules.Cfr.T16.N14.c_s312_6",
+      "path": "UsLaw/Rules/Cfr/T16/N14.lean",
+      "blob_sha": "9d3cf8439099309fedf6ee428bc69e3dfb371b95",
+      "norm_constructor_count": 7
+    }
+  ]
+}
