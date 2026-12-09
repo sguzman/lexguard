@@ -10,6 +10,8 @@ on:
       - 'scripts/segment.sh'
       - 'scripts/align-pilot.sh'
       - 'scripts/align-expanded.sh'
+      - 'scripts/align-refined.sh'
+      - 'data/google/refined-anchors.json'
       - 'data/google/anchors/**'
       - 'scripts/probe.sh'
       - 'flake.nix'

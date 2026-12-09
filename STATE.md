@@ -3,13 +3,12 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48397866441 passed at 74de397; 37 provisional groups, 51 norms, 36 named theorems.
-- 23 mapped upstream authorities, 13 validated authority links; 18 unique Google anchors, 12 ambiguous, 7 missing.
-- Current Google terms, official 17 USC 101 (2024 edition) and CPPA 2026 statute page 10 inspected.
+- CI 48399727894 passed at 5cf96bb; 43 named theorems, 37 provisional groups.
+- 23 upstream mapped authorities, 13 validated links. Original probe: 18 unique, 12 ambiguous, 7 missing; unique count not semantic verification.
 
 ## New
-- Per-copy public-removal model corrects blanket exception error. Copyright ownership distinction, notice/reasons/opportunity separation, and narrow California retaliation assessment implemented; seven new named theorems pending CI.
-- No actual violation established. Narrow exception interpretation, intervening law amendments, federal Title 17 mapping and source alignment pending.
+- Re-read official current Google terms and privacy pages. Refined anchor rules for 22 groups, including 19 previously ambiguous/missing and three prior unique candidates. Snapshot hash guard, section/tag matching, fixture and CI integration pending execution.
+- Corrected/expanded advertising representations based on current policy; no additional clause groups; previous norm count needs reconciliation. No actual violation established.
 
 ## Next
-Check CI; align content/enforcement passages, map copyright authority, test specific privacy representations against legal requirements. Continue Google service-specific expansion. No human action required.
+Check CI and refined probe; reconcile corpus counts, resolve residual candidate mismatches and examine cross-service ad personalization and CCPA consent/sharing. Continue Google-only expansion. No human action required.

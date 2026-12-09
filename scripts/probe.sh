@@ -25,3 +25,6 @@ fi
 
 bash scripts/align-expanded.sh "$dir" > local-data/probe/expanded-alignment.jsonl
 cat local-data/probe/expanded-alignment.jsonl
+
+bash scripts/align-refined.sh "$dir" > local-data/probe/refined-alignment.jsonl
+cat local-data/probe/refined-alignment.jsonl

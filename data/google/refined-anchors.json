@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source": "google-us-tos",
+      "text_sha256": "433a2de0baa8bd14120ace54991e573669dc3ce9a32b003220940e3b217615d8",
+      "rules": [
+        {
+          "id": "provisional-license-ownership",
+          "tag": "p",
+          "needle": "your intellectual property rights",
+          "min": 100,
+          "max": 104,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-exclusions",
+          "tag": "h3",
+          "needle": "not covered",
+          "min": 100,
+          "max": 126,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-scope",
+          "tag": "li",
+          "needle": "royalty-free",
+          "min": 100,
+          "max": 126,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-rights",
+          "tag": "h3",
+          "needle": "Rights",
+          "min": 100,
+          "max": 126,
+          "exact": true
+        },
+        {
+          "id": "provisional-license-purpose",
+          "tag": "h3",
+          "needle": "Purpose",
+          "min": 100,
+          "max": 126,
+          "exact": true
+        },
+        {
+          "id": "provisional-license-duration",
+          "tag": "h3",
+          "needle": "Duration",
+          "min": 100,
+          "max": 145,
+          "exact": true
+        },
+        {
+          "id": "provisional-enforcement-procedure",
+          "tag": "p",
+          "needle": "advance notice",
+          "min": 178,
+          "max": 187,
+          "exact": false
+        },
+        {
+          "id": "provisional-content-removal",
+          "tag": "h3",
+          "needle": "Removing your content",
+          "min": 180,
+          "max": 198,
+          "exact": true
+        }
+      ]
+    },
+    {
+      "source": "google-us-privacy",
+      "text_sha256": "b1c6371dbd87a96717543d42c1455b399d36d671505a79dda6a196b57508430b",
+      "rules": [
+        {
+          "id": "privacy-device-data",
+          "tag": "h3",
+          "needle": "Your apps, browsers",
+          "min": 55,
+          "max": 78,
+          "exact": false
+        },
+        {
+          "id": "privacy-activity",
+          "tag": "h3",
+          "needle": "Your activity",
+          "min": 55,
+          "max": 78,
+          "exact": true
+        },
+        {
+          "id": "privacy-service-purpose",
+          "tag": "h1",
+          "needle": "Why Google collects data",
+          "min": 80,
+          "max": 115,
+          "exact": true
+        },
+        {
+          "id": "privacy-advertising",
+          "tag": "h3",
+          "needle": "Provide personalized services",
+          "min": 89,
+          "max": 115,
+          "exact": false
+        },
+        {
+          "id": "privacy-consent-sharing",
+          "tag": "h3",
+          "needle": "With your consent",
+          "min": 165,
+          "max": 183,
+          "exact": true
+        },
+        {
+          "id": "privacy-controls",
+          "tag": "h1",
+          "needle": "Your privacy controls",
+          "min": 105,
+          "max": 160,
+          "exact": true
+        },
+        {
+          "id": "privacy-export-delete",
+          "tag": "h1",
+          "needle": "Exporting",
+          "min": 192,
+          "max": 210,
+          "exact": false
+        },
+        {
+          "id": "privacy-retention",
+          "tag": "h1",
+          "needle": "Retaining your information",
+          "min": 192,
+          "max": 225,
+          "exact": true
+        },
+        {
+          "id": "privacy-security",
+          "tag": "h1",
+          "needle": "Keeping your information secure",
+          "min": 185,
+          "max": 205,
+          "exact": true
+        },
+        {
+          "id": "privacy-ca-no-sale",
+          "tag": "li",
+          "needle": "sell your personal information",
+          "min": 220,
+          "max": 260,
+          "exact": false
+        },
+        {
+          "id": "privacy-ca-no-sharing",
+          "tag": "li",
+          "needle": "California Consumer Privacy Act",
+          "min": 220,
+          "max": 260,
+          "exact": false
+        },
+        {
+          "id": "privacy-ca-sensitive",
+          "tag": "p",
+          "needle": "sensitive",
+          "min": 220,
+          "max": 260,
+          "exact": false
+        },
+        {
+          "id": "privacy-ca-rights",
+          "tag": "p",
+          "needle": "discriminated against",
+          "min": 220,
+          "max": 260,
+          "exact": false
+        },
+        {
+          "id": "privacy-ca-anonymization",
+          "tag": "li",
+          "needle": "anonymiz",
+          "min": 220,
+          "max": 260,
+          "exact": false
+        }
+      ]
+    }
+  ]
+}

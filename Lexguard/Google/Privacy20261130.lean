@@ -23,7 +23,9 @@ def corpus : List ClauseEntry :=
       (.representation, "Personalize services, content and advertising", ["Subject to applicable controls"])]
   , entry "privacy-advertising" "Why Google collects data / Provide personalized services" [
       (.representation, "Do not personalize ads based on sensitive categories", []),
-      (.representation, "Do not share personally identifying information with advertisers without consent", [])]
+      (.representation, "Do not disclose personally identifying information to advertisers unless the user requests it", []),
+      (.representation, "Do not personalize ads using Drive, Gmail or Photos content unless user enables access by another service supporting personalized advertising", []),
+      (.representation, "Personalize content and ads using cross-service data when the user enables access, subject to the accessing service policies and settings", [])]
   , entry "privacy-consent-sharing" "Sharing your information / With your consent" [
       (.representation, "Share personal information outside Google with consent", ["Consent"])]
   , entry "privacy-domain-admin" "Sharing your information / With domain administrators" [
@@ -35,7 +37,7 @@ def corpus : List ClauseEntry :=
   , entry "privacy-controls" "Your privacy controls" [
       (.representation, "Provide account activity, advertising and other privacy controls", ["Availability depends on service and account"]),
       (.representation, "Provide tools to review and update information", [])]
-  , entry "privacy-export-delete" "Exporting, removing & deleting your information" [
+  , entry "privacy-export-delete" "Exporting & deleting your information" [
       (.representation, "Provide tools to export information or request removal and deletion", []),
       (.representation, "Allow deletion of selected content, activity, services or account", ["Relevant controls available"])]
   , entry "privacy-retention" "Retaining your information" [
