@@ -1,0 +1,158 @@
+{
+  "run_id": 48210856982,
+  "ci_run_id": 48210856991,
+  "raw_bytes_retained": false,
+  "records": [
+    {
+      "job_id": 147986403957,
+      "source": {
+        "schema_version": 1,
+        "source": {
+          "id": "google-us-privacy",
+          "url": "https://policies.google.com/privacy?hl=en-US",
+          "kind": "privacy_notice",
+          "locale": "en-US",
+          "effective_date": "2026-11-30",
+          "status": "capture_integrity_verified_content_unreviewed",
+          "capture_evidence": "data/google/capture-evidence-20261209.json"
+        },
+        "started_at": "2026-12-09T02:10:46Z",
+        "retrieved_at": "2026-12-09T02:10:46Z",
+        "sha256": "8e85928534205b4811102bff776c3602780cda3d17508c16362defc44c6d4bea",
+        "bytes": 662587,
+        "status": "captured_unreviewed",
+        "transport": {
+          "http_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "url_effective": "https://policies.google.com/privacy?hl=en-US"
+        }
+      },
+      "extraction": {
+        "schema_version": 1,
+        "raw_sha256": "8e85928534205b4811102bff776c3602780cda3d17508c16362defc44c6d4bea",
+        "main_sha256": "c0f494126ad7dd5fe979a8fa764a87b7ccd616d45fa58aac086b5bab24b835e5",
+        "main_bytes": 127420,
+        "parser": "xmllint: using libxml version 21504",
+        "selector": "//main | //*[@role=\"main\"]",
+        "status": "main_region_unreviewed"
+      },
+      "segmentation": {
+        "schema_version": 1,
+        "algorithm": "leaf-blocks-v2",
+        "raw_sha256": "8e85928534205b4811102bff776c3602780cda3d17508c16362defc44c6d4bea",
+        "main_sha256": "c0f494126ad7dd5fe979a8fa764a87b7ccd616d45fa58aac086b5bab24b835e5",
+        "text_sha256": "b1c6371dbd87a96717543d42c1455b399d36d671505a79dda6a196b57508430b",
+        "text_bytes": 65765,
+        "block_count": 466,
+        "candidate_count": 468,
+        "status": "candidate_segmentation_unreviewed"
+      },
+      "alignment": []
+    },
+    {
+      "job_id": 147986404440,
+      "source": {
+        "schema_version": 1,
+        "source": {
+          "id": "google-us-tos",
+          "url": "https://policies.google.com/terms?hl=en-US",
+          "kind": "terms",
+          "locale": "en-US",
+          "country": "US",
+          "entity": "Google LLC",
+          "effective_date": "2026-07-30",
+          "status": "capture_integrity_verified_content_unreviewed",
+          "capture_evidence": "data/google/capture-evidence-20261209.json"
+        },
+        "started_at": "2026-12-09T02:10:49Z",
+        "retrieved_at": "2026-12-09T02:10:50Z",
+        "sha256": "fad5f299a002d340b01f16c7c312f4615a2eccebad4cd808c493215bddab4e4b",
+        "bytes": 596203,
+        "status": "captured_unreviewed",
+        "transport": {
+          "http_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "url_effective": "https://policies.google.com/terms?hl=en-US"
+        }
+      },
+      "extraction": {
+        "schema_version": 1,
+        "raw_sha256": "fad5f299a002d340b01f16c7c312f4615a2eccebad4cd808c493215bddab4e4b",
+        "main_sha256": "008ca625278aa947021fa3e00f15bc734db34ba387f4cc2a7e7f232cfa089d50",
+        "main_bytes": 62395,
+        "parser": "xmllint: using libxml version 21504",
+        "selector": "//main | //*[@role=\"main\"]",
+        "status": "main_region_unreviewed"
+      },
+      "segmentation": {
+        "schema_version": 1,
+        "algorithm": "leaf-blocks-v2",
+        "raw_sha256": "fad5f299a002d340b01f16c7c312f4615a2eccebad4cd808c493215bddab4e4b",
+        "main_sha256": "008ca625278aa947021fa3e00f15bc734db34ba387f4cc2a7e7f232cfa089d50",
+        "text_sha256": "433a2de0baa8bd14120ace54991e573669dc3ce9a32b003220940e3b217615d8",
+        "text_bytes": 28162,
+        "block_count": 249,
+        "candidate_count": 251,
+        "status": "candidate_segmentation_unreviewed"
+      },
+      "alignment": [
+        {
+          "provisional_id": "provisional-service-change-notice",
+          "text_sha256": "433a2de0baa8bd14120ace54991e573669dc3ce9a32b003220940e3b217615d8",
+          "block": {
+            "id": "block-68-a0852f89d307e13550ca2aca10238ecec6cb1c914aa38f2b6f8f94b4145bf068",
+            "tag": "p",
+            "ordinal": 68,
+            "sha256": "a0852f89d307e13550ca2aca10238ecec6cb1c914aa38f2b6f8f94b4145bf068",
+            "start_byte": 4733,
+            "end_byte_exclusive": 5194,
+            "status": "unreviewed"
+          },
+          "status": "anchor_matched_unreviewed"
+        },
+        {
+          "provisional_id": "provisional-terms-amendment-notice",
+          "text_sha256": "433a2de0baa8bd14120ace54991e573669dc3ce9a32b003220940e3b217615d8",
+          "block": {
+            "id": "block-207-83de83114ea05c04ad9a9ce1ab8be10fab686203491031bdadff17ff53673795",
+            "tag": "p",
+            "ordinal": 207,
+            "sha256": "83de83114ea05c04ad9a9ce1ab8be10fab686203491031bdadff17ff53673795",
+            "start_byte": 24166,
+            "end_byte_exclusive": 24849,
+            "status": "unreviewed"
+          },
+          "status": "anchor_matched_unreviewed"
+        },
+        {
+          "provisional_id": "provisional-governing-law",
+          "text_sha256": "433a2de0baa8bd14120ace54991e573669dc3ce9a32b003220940e3b217615d8",
+          "block": {
+            "id": "block-198-ef25a1db1e105659b9cc42e679e841863ff75a461f0262db0406c8133623312a",
+            "tag": "p",
+            "ordinal": 198,
+            "sha256": "ef25a1db1e105659b9cc42e679e841863ff75a461f0262db0406c8133623312a",
+            "start_byte": 22447,
+            "end_byte_exclusive": 22831,
+            "status": "unreviewed"
+          },
+          "status": "anchor_matched_unreviewed"
+        },
+        {
+          "provisional_id": "provisional-nonwaivable-rights",
+          "text_sha256": "433a2de0baa8bd14120ace54991e573669dc3ce9a32b003220940e3b217615d8",
+          "block": {
+            "id": "block-200-3411d72a3fbf41a70ff9e0eb4b847a3081a95087c84d14dd1c8d9ebcd5f9f571",
+            "tag": "p",
+            "ordinal": 200,
+            "sha256": "3411d72a3fbf41a70ff9e0eb4b847a3081a95087c84d14dd1c8d9ebcd5f9f571",
+            "start_byte": 22850,
+            "end_byte_exclusive": 23014,
+            "status": "unreviewed"
+          },
+          "status": "anchor_matched_unreviewed"
+        }
+      ]
+    }
+  ]
+}
