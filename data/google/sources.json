@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "company": "Google",
+  "checked_on": "2026-12-08",
+  "status": "discovery_only",
+  "sources": [
+    {
+      "id": "google-us-tos",
+      "url": "https://policies.google.com/terms?hl=en-US",
+      "kind": "terms",
+      "locale": "en-US",
+      "country": "US",
+      "entity": "Google LLC",
+      "effective_date": "2026-07-30",
+      "status": "official_page_verified_not_ingested"
+    },
+    {
+      "id": "google-us-privacy",
+      "url": "https://policies.google.com/privacy?hl=en-US",
+      "kind": "privacy_notice",
+      "locale": "en-US",
+      "effective_date": "2026-11-30",
+      "status": "official_page_verified_not_ingested"
+    },
+    {
+      "id": "google-tos-archive",
+      "url": "https://policies.google.com/terms/archive",
+      "kind": "archive_index",
+      "status": "official_page_verified_not_ingested",
+      "notes": "Official index lists versions dating to 1999; individual variants not verified."
+    },
+    {
+      "id": "google-service-index",
+      "url": "https://policies.google.com/terms/service-specific",
+      "kind": "service_index",
+      "status": "official_page_verified_not_ingested",
+      "notes": "Does not enumerate every separate agreement; YouTube and many enterprise/developer products have separate terms."
+    }
+  ],
+  "upstream": [
+    {
+      "url": "https://github.com/lexifina/global-law",
+      "role": "dated law corpus",
+      "status": "documentation_reviewed_not_pinned"
+    },
+    {
+      "url": "https://github.com/lexifina/lean-us-law",
+      "role": "formal norms and evidence",
+      "status": "documentation_reviewed_not_pinned"
+    }
+  ]
+}
