@@ -1,0 +1,29 @@
+{
+  "revision": "715f0c4dc28b577fc60adf6a6a27e456bdeb356d",
+  "repository": "lexifina/lean-us-law",
+  "modules": [
+    {
+      "path": "States/CA/Code/Tciv/Index.lean",
+      "sha": "de29815de951b7ddf5d31541aecd4398355f1be2",
+      "prefix": "/us/ca/code/tciv/s",
+      "parts": 14
+    },
+    {
+      "path": "UsLaw/Usc/T15/Index.lean",
+      "sha": "1c9a10dbf03469be6b206f9bc871d0b506557959",
+      "prefix": "/us/usc/t15/s",
+      "parts": 11
+    },
+    {
+      "path": "UsLaw/Cfr/T16/Index.lean",
+      "sha": "18aeb2e46b0505126968a675f4ba99570754b445",
+      "prefix": "/us/cfr/t16/s",
+      "parts": 8
+    },
+    {
+      "path": "UsLaw/Kernel/Norm.lean",
+      "sha": "ea96651d88b5a36028216b80e4098ea73680fb29"
+    }
+  ],
+  "status": "module_verified_section_mapping_pending"
+}

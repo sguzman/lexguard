@@ -4,10 +4,8 @@ G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
 - CI 48344630783 passed at 78157c3: 37 provisional groups, 51 norms, 30 named theorems.
-- V2 extraction and four unique anchors verified.
-
-## New
-- Proposed literal search keys for all 33 remaining groups. Expanded matcher emits unique/ambiguous/missing metadata, preserves strict pilot, validates normalized text hash and block count. New CI and probe pending. Search keys are not verified quotations. No new legal finding.
+- Four unique anchor matches; expanded 33-anchor workflows 48359452037 and 48359452032 queued at inspection.
+- Pinned Lexifina CA civil code, USC Title 15, CFR Title 16 index modules and Norm schema verified by blob SHA. Exact section mapping incomplete; first CA structure scan yielded no exact matches and connector call budget interrupted scans.
 
 ## Next
-Check expanded probe outcomes, review candidate anchors, resolve missing/ambiguous groups, align exact passage ranges. Inspect amended COPPA and signed orders, map Lexifina authorities and evaluate concrete data flows. No human action required.
+Inspect expanded probe, resolve candidate anchors; scan pinned law rule and structure files in bounded batches with flexible locators; inspect signed orders and current COPPA, compare concrete data flows. No new legal finding. No human action required.
