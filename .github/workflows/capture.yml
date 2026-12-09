@@ -6,6 +6,9 @@ on:
     paths:
       - '.github/workflows/capture.yml'
       - 'scripts/capture.sh'
+      - 'scripts/extract.sh'
+      - 'scripts/probe.sh'
+      - 'flake.nix'
       - 'scripts/verify-capture.sh'
       - 'data/google/sources.json'
 
@@ -31,6 +34,6 @@ jobs:
         if: success()
         with:
           name: metadata-${{ matrix.source }}
-          path: local-data/probe/metadata.json
+          path: local-data/probe/*.json
           if-no-files-found: error
           retention-days: 30

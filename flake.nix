@@ -8,7 +8,7 @@
       rust = pkgs.rustPackages_1_99;
     in {
       devShells.${system}.default = assert rust.rustc.version == "1.99.1"; assert pkgs.lean4.version == "4.35.0"; pkgs.mkShell {
-        packages = [ rust.rustc rust.cargo rust.rustfmt rust.clippy pkgs.lean4 pkgs.git pkgs.curl pkgs.jq pkgs.coreutils pkgs.sqlite pkgs.nix-output-monitor ];
+        packages = [ rust.rustc rust.cargo rust.rustfmt rust.clippy pkgs.lean4 pkgs.git pkgs.curl pkgs.jq pkgs.coreutils pkgs.libxml2 pkgs.sqlite pkgs.nix-output-monitor ];
       };
     };
 }

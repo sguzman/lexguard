@@ -7,4 +7,6 @@ bash -n scripts/capture.sh
 bash -n scripts/verify-capture.sh
 bash -n scripts/probe.sh
 bash scripts/test-capture.sh
+bash -n scripts/extract.sh
+bash scripts/test-extract.sh
 lake build

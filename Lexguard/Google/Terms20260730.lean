@@ -131,8 +131,7 @@ example : modeledServiceNoticeBreach ⟨true, true, false, false⟩ true = false
 example : amendmentNoticeAndReviewRequired ⟨true, false, false⟩ = true := by decide
 example : amendmentNoticeAndReviewRequired ⟨true, true, false⟩ = false := by decide
 
-/-- Check that norm records point to their own clause, and that provisional records
-do not falsely claim byte-level verification. -/
+-- Check source consistency and absence of unverified hashes.
 set_option maxRecDepth 4096 in
 example : provisionalCorpus.all
     (fun c => c.source.contentSha256.isNone &&
