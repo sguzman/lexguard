@@ -17,3 +17,4 @@ import Lexguard.Google.LiabilityAudit
 import Lexguard.Google.ContentEnforcementAudit
 import Lexguard.Google.AdvertisingAudit
 import Lexguard.Google.CorpusInventory
+import Lexguard.Google.PartnerControls

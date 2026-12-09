@@ -1,0 +1,83 @@
+{
+  "checked_on": "2026-12-09",
+  "status": "published_representations_not_runtime_observations",
+  "sources": [
+    {
+      "url": "https://support.google.com/google-ads/answer/9614122?hl=en",
+      "locator": "Updates to restricted data processing and CCPA service provider status; About restricted data processing; Audience list sharing",
+      "findings": [
+        "California cross-context advertising Customer Match excluded from RDP since 2023-07-01",
+        "Applicable GPC reception triggers RDP on supported requests",
+        "Independent tracking vendors not covered by RDP commitments",
+        "Recipient product terms govern integrated data"
+      ]
+    },
+    {
+      "url": "https://business.safety.google/rdp/",
+      "locator": "Updates to restricted data processing and CCPA service provider status (July 2023)",
+      "findings": [
+        "Audience Partner API and cross-context DV360 functions also excluded",
+        "Analytics service-provider role conditional on disabled Google product data sharing"
+      ]
+    },
+    {
+      "url": "https://support.google.com/My-Ad-Center-Help/answer/12155656?hl=en",
+      "locator": "Turn on or off personalized ads; On partner sites and apps; Control data saved from partner sites to your Google Account",
+      "findings": [
+        "Signed-in master off setting covers Google-served personalized ads across applicable services and partner sites",
+        "Independent ad networks excluded",
+        "Partner-only setting can have browser/account-information scope",
+        "Saving partner activity is separate from ad personalization"
+      ]
+    },
+    {
+      "url": "https://business.safety.google/usaprivacyaddendum/",
+      "locator": "Addendum landing page",
+      "findings": [],
+      "status": "located_full_text_review_pending"
+    }
+  ],
+  "candidate_checks": [
+    {
+      "id": "AD-01",
+      "claim": "Google-served personalization after applicable master off",
+      "required_evidence": [
+        "applicable account state",
+        "ad served by Google",
+        "personalization evidence"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "id": "AD-02",
+      "claim": "RDP applied to excluded California cross-context customer match processing",
+      "required_evidence": [
+        "actual function and region",
+        "RDP setting and processing role"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "id": "AD-03",
+      "claim": "GPC suppression failure on applicable supported request",
+      "required_evidence": [
+        "received GPC signal",
+        "scope and timing",
+        "actual targeting or sharing"
+      ],
+      "status": "unresolved"
+    },
+    {
+      "id": "AD-04",
+      "claim": "Third-party vendor transfer contradicts state-law no-sharing representation",
+      "required_evidence": [
+        "outgoing data availability by Google",
+        "personal information",
+        "recipient legal role",
+        "cross-context purpose",
+        "exclusions"
+      ],
+      "status": "unresolved"
+    }
+  ]
+}

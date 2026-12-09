@@ -3,14 +3,13 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48400906647 passed at 73a93b7; 43 named theorems.
-- Refined probe 48400906746 passed; 22/22 refined unique, merged 37/37 unique candidate anchors. Evidence persisted. Semantic review pending.
-- 23 upstream authorities and 13 validated links.
+- CI 48401384190 passed at aa87726; 37 provisional groups, 55 compiler-counted norms, 52 named theorems.
+- Refined probe 48400906746: 37/37 unique mechanical anchors; full passage review pending.
+- 23 upstream authorities, 13 validated links.
 
 ## New
-- Consent definition, directional advertising-flow scenarios and no-sharing comparison; nine named theorems pending CI.
-- Executable corpus inventory expected 55 norms, 37 groups (old count inaccurate); pending compilation.
-- No actual qualifying Google sharing flow or invalid consent UI established.
+- Official Google Ads, RDP and My Ad Center guidance inspected; four evidence targets registered. California cross-context RDP exceptions and consumer master-control scope modeled, eight named theorems pending CI.
+- Addendum landing page located; full contractual text review pending. No actual runtime observation or current violation established.
 
 ## Next
-Check CI, inspect product-specific consent and partner roles, prioritize actual evidence and service expansion. Complete passage-range review. No human action required.
+Check CI; review exact partner addendum provisions where accessible, investigate concrete evidence of GPC and personalization behavior; expand consumer corpus to YouTube and Play without letting ad research monopolize G01. No human action required.
