@@ -133,6 +133,7 @@ example : amendmentNoticeAndReviewRequired ⟨true, true, false⟩ = false := by
 
 /-- Check that norm records point to their own clause, and that provisional records
 do not falsely claim byte-level verification. -/
+set_option maxRecDepth 4096 in
 example : provisionalCorpus.all
     (fun c => c.source.contentSha256.isNone &&
       c.norms.all (fun n => n.source == c.source)) = true := by decide

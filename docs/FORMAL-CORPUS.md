@@ -20,3 +20,5 @@ Approved deliverable: formalize Google's actual US agreements in Lean 4, with Ca
 ## Current state
 
 The base Lean types passed CI at 9db6726. Lexguard/Google/Terms20260730.lean contains four provisional source-located clause entries, six norms and two conditional notice models. Raw hash and offsets are absent; every entry remains unresolved pending capture alignment and review. Compilation of this new module is pending. Upstream revisions are recorded in data/google/sources.json.
+
+CI run 48201181785 reached the final provenance consistency check, which exceeded Lean's default recursion depth. A scoped recursion limit increase is proposed; verification pending. Capture probe 48201181749 succeeded for both documents; durable metadata is in data/google/capture-evidence-20261209.json. Raw CI bytes were not retained, so these hashes must not be attached to provisional clause entries without matching byte-level alignment.

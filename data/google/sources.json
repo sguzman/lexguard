@@ -12,7 +12,8 @@
       "country": "US",
       "entity": "Google LLC",
       "effective_date": "2026-07-30",
-      "status": "official_page_verified_not_ingested"
+      "status": "capture_integrity_verified_content_unreviewed",
+      "capture_evidence": "data/google/capture-evidence-20261209.json"
     },
     {
       "id": "google-us-privacy",
@@ -20,7 +21,8 @@
       "kind": "privacy_notice",
       "locale": "en-US",
       "effective_date": "2026-11-30",
-      "status": "official_page_verified_not_ingested"
+      "status": "capture_integrity_verified_content_unreviewed",
+      "capture_evidence": "data/google/capture-evidence-20261209.json"
     },
     {
       "id": "google-tos-archive",
