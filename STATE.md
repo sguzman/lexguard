@@ -1,16 +1,15 @@
 # State — 2026-12-08
 
-G01 Google only; US federal and California specifically, reusable Lean corpus. No expansion without owner approval.
+G01 Google only; US federal and California specifically, reusable Lean corpus. No expansion without authorization.
 
 ## Verified
-- Stable Nix 26.11, Rust, Lean baseline and initial Google module passed CI.
-- Acquisition and semantic main extraction for both official documents passed.
-- V2 UTF-8 fixture and live probe passed (CI 48210856991, probe 48210856982). 249 terms and 466 privacy candidate blocks; all four provisional anchors matched uniquely. Durable metadata in data/google/segmentation-evidence-v2.json. Raw bytes not retained in public CI. Anchor matching is not reviewed legal alignment, completeness or version proof.
-- Four Google clauses, six norms, three general theorems in previously compiled corpus.
+- CI 48211554761 passed including conditional CLRA module.
+- V2 acquisition/extraction/segmentation and four unique anchors passed (48210856982); 249 terms and 466 privacy candidate blocks. Durable metadata in data/google/segmentation-evidence-v2.json. Raw bytes ephemeral.
 
-## New work
-- Conditional CA CLRA §1751 model and research note. Two secondary sources corroborate statutory wording; official primary page inaccessible, current official status and Lexifina mapping pending. No actual Google violation or compliance conclusion. New Lean checks pending.
-- Source anchor evidence persisted separately from provisional Lean source records, which remain unresolved until interpretation review.
+## New
+- Typed Lean source alignment module uses actual four anchor hashes, byte offsets and text hash. Mechanical match only; not full clause review. New build pending.
+- Google official US terms re-read, warranty/liability/indemnity modeled as three new provisional source entries and five norms; conditional nominal cap model and two general theorems plus four scenarios. New build pending. See docs/LIABILITY-PILOT.md.
+- Official California §§1751 and 1668 pages inaccessible again. §1751 previously corroborated by secondary sources; §1668 not verified in this iteration. Lexifina location mapping still pending. No actual legal finding.
 
 ## Next
-Check CI for this commit; review exact anchor passages and metadata, attach typed provenance to Lean entries; verify official §1751 and applicability (including §1761/1770) and Lexifina upstream location; model specific Google liability/waiver clauses in context. Expand actual corpus rather than rebuilding extraction. Maintain explicit unknowns and do not publish raw corporate text. No human action required.
+Check CI, extend source anchor matching for new liability clauses, verify §1751/1668 using Lexifina pinned corpus and independent authoritative sources, assess actual applicability and legal counterarguments. Continue Google formalization in batches (termination, content license, privacy). No human action needed.
