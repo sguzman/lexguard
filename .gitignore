@@ -11,3 +11,5 @@ result-*
 # Private local capture bytes and build artifacts
 /local-data/
 /.lake/
+
+/target/

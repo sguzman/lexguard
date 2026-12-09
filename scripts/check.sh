@@ -4,4 +4,6 @@ cd "$(dirname "$0")/.."
 cargo test --locked
 cargo clippy --locked --all-targets -- -D warnings
 bash -n scripts/capture.sh
+bash -n scripts/verify-capture.sh
+bash scripts/test-capture.sh
 lake build

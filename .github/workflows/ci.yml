@@ -1,0 +1,26 @@
+name: CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: cachix/install-nix-action@v31
+      - name: Check locked Nix inputs
+        run: nix flake metadata --no-write-lock-file
+      - name: Rust, shell and Lean checks
+        run: nix develop --no-write-lock-file -c bash scripts/check.sh
+      - name: Ensure lockfiles unchanged
+        run: git diff --exit-code -- flake.lock Cargo.lock
