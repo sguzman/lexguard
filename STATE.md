@@ -3,13 +3,13 @@
 G01 Google only; US federal and California specifically; reusable Lean corpus. No expansion without authorization.
 
 ## Verified
-- CI 48214174646 passed at 01a22e5; 32 provisional Google groups, 46 norms, 14 named theorems across Google and CA.
-- Prior v2 source probe: 249 terms and 466 privacy candidate blocks, four unique anchors. Raw CI bytes ephemeral.
-- CPPA official consolidated CCPA effective 2026-01-01 located; parsed relevant provisions and visual pages 4, 5, 8 reviewed.
+- CI 48325966616 passed at 0338810, including six CCPA theorems (20 named theorems total).
+- 32 prior provisional provision groups, 46 norms; v2 extraction and four anchors verified.
 
 ## New
-- Specific partial deletion, third-party notice, statutory sharing, adult opt-out and broad-terms consent models; six named theorems and three scenarios. CI pending.
-- Google advertising and retention comparisons remain unresolved because underlying facts and statutory predicates are not established. No legal finding.
+- Five California-specific Google privacy representations, three conditional contradiction theorems, one example. New CI pending.
+- Explicit statutory no-sharing claim identified from official Google indexed pages; canonical byte alignment and actual flow evidence absent. Annual California report reviewed; metrics are self-reported, not compliance proof.
+- No current violation established.
 
 ## Next
-Check CI; source-align privacy and terms groups, specialize CCPA exceptions and notice/opt-out procedures, map pinned Lexifina authority, inspect Google's California-specific disclosures. Verify intervening statutory amendments. No human action required.
+Check CI; map Lexifina authority and align source anchors; investigate public regulator decisions and technical docs on Google data flows, distinguish current from historical facts. Expand federal authority comparison. No human action needed.
