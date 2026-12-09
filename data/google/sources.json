@@ -100,6 +100,53 @@
       "status": "notice_and_2026_12_02_FAQ_reviewed_capture_pending",
       "locale": "en",
       "faq_updated": "2026-12-02"
+    },
+    {
+      "id": "maps-terms",
+      "url": "https://www.google.com/help/terms_maps/",
+      "kind": "service_terms",
+      "version_date": "2026-01-27",
+      "locale": "en",
+      "status": "selected_rendered_text_reviewed_capture_pending",
+      "notes": "US applicability and full passage capture not independently verified; observed English source."
+    },
+    {
+      "id": "one-terms",
+      "url": "https://one.google.com/terms-of-service",
+      "kind": "service_terms",
+      "version_date": "2026-10-01",
+      "locale": "en",
+      "status": "selected_rendered_text_reviewed_capture_pending",
+      "notes": "US applicability and full passage capture not independently verified; observed English source."
+    },
+    {
+      "id": "gmail-policies",
+      "url": "https://support.google.com/mail/answer/16734397",
+      "kind": "program_policy",
+      "version_date": "2026-10-20",
+      "locale": "en",
+      "status": "selected_rendered_text_reviewed_capture_pending",
+      "notes": "US applicability and full passage capture not independently verified; observed English source."
+    },
+    {
+      "id": "photos-policies",
+      "url": "https://support.google.com/photos/answer/9292998?hl=en",
+      "kind": "program_policy",
+      "observed_on": "2026-12-09",
+      "version_date": null,
+      "locale": "en",
+      "status": "selected_rendered_text_reviewed_capture_pending",
+      "notes": "US applicability and full passage capture not independently verified; observed English source."
+    },
+    {
+      "id": "storage-policy",
+      "url": "https://support.google.com/docs/answer/9312312/how-your-google-storage-works",
+      "kind": "help_policy",
+      "observed_on": "2026-12-09",
+      "version_date": null,
+      "locale": "en",
+      "status": "selected_rendered_text_reviewed_capture_pending",
+      "notes": "US applicability and full passage capture not independently verified; observed English source."
     }
   ],
   "upstream": [

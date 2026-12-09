@@ -37,3 +37,9 @@ import Lexguard.California.Retention
 import Lexguard.Federal.ArtificialVoice
 import Lexguard.California.Recording
 import Lexguard.Google.CallingAudit
+import Lexguard.Google.Maps20260127
+import Lexguard.Google.One20261001
+import Lexguard.Google.GmailPolicies20261020
+import Lexguard.Google.PhotosPolicies20261209
+import Lexguard.Google.StoragePolicy20261209
+import Lexguard.Google.StorageAudit

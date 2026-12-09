@@ -3,13 +3,13 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48424168604 passed at cf4ee45; 144 groups, 162 norms, 107 named theorems, 27 authorities, 25 links.
-- CI 48426649138 failed on combined count proof recursion depth; individual modules not reported failing. Local depth repair pending CI.
+- CI 48430752822 passed at 40d72b6; recursion depth repaired; 219 groups, 237 norms, 129 named theorems, 27 mapped authorities, 27 validated links.
+- Three YouTube deadline cases; no CLRA holding. General mechanical anchors 37/37, semantic review pending.
 
 ## New
-- Gemini calling privacy 7 additional groups; expected combined 219 groups and 237 norms, not yet verified.
-- CCPA retention page 3 visually verified; TCPA artificial-voice and recording consent comparison. 14 named theorems, 2 authority links pending CI. FCC and court full PDFs inaccessible; indexed excerpts and court opinion reproduction used.
-- No actual call or storage observation, no current violation established.
+- Maps, One, Gmail policies, Photos policies and shared storage help: 57 selected groups/norms. Expected combined 276 groups, 294 norms; nine new named theorems pending CI.
+- Cross-service storage deletion and Maps local-license comparison; Google One AI credit forfeiture target. No actual deletion or billing evidence; no established violation.
+- Photos/storage effective dates unverified, country variants and raw captures pending; abuse rule lists incomplete.
 
 ## Next
-Check CI, map recording and federal authorities, expand Maps, Google One, Photos and Gmail. Complete product captures and full clause triage. No human action required.
+Verify CI; capture new product pages and passage anchors, map TCPA/recording authorities, review Gemini AI use policy and One AI credits. No human action required.
