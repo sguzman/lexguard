@@ -1,0 +1,135 @@
+{
+  "revision": "715f0c4dc28b577fc60adf6a6a27e456bdeb356d",
+  "links": [
+    {
+      "model": "Lexguard.California.CLRA",
+      "jurisdiction": "ca",
+      "section": "1751",
+      "subdivision": "",
+      "locator": "/us/ca/code/tciv/s1751",
+      "coverage_symbol": "States.CA.Rules.Code.Tciv.N14.c_s1751",
+      "role": "direct statutory reference",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.WillfulInjury",
+      "jurisdiction": "ca",
+      "section": "1668",
+      "subdivision": "",
+      "locator": "/us/ca/code/tciv/s1668",
+      "coverage_symbol": "States.CA.Rules.Code.Tciv.N3.c_s1668",
+      "role": "statute plus separately interpreted case law",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.CCPA2026.deletionDuty",
+      "jurisdiction": "ca",
+      "section": "1798.105",
+      "subdivision": "a",
+      "locator": "/us/ca/code/tciv/s1798.105",
+      "coverage_symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_105",
+      "role": "right",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.CCPA2026.deletionDuty",
+      "jurisdiction": "ca",
+      "section": "1798.105",
+      "subdivision": "c/1",
+      "locator": "/us/ca/code/tciv/s1798.105",
+      "coverage_symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_105",
+      "role": "local deletion",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.CCPA2026.deletionDuty",
+      "jurisdiction": "ca",
+      "section": "1798.105",
+      "subdivision": "d",
+      "locator": "/us/ca/code/tciv/s1798.105",
+      "coverage_symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_105",
+      "role": "exceptions",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.CCPA2026.thirdPartyNotice",
+      "jurisdiction": "ca",
+      "section": "1798.105",
+      "subdivision": "c/1",
+      "locator": "/us/ca/code/tciv/s1798.105",
+      "coverage_symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_105",
+      "role": "downstream notice",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.CCPA2026.sharing",
+      "jurisdiction": "ca",
+      "section": "1798.140",
+      "subdivision": "ah",
+      "locator": "/us/ca/code/tciv/s1798.140",
+      "coverage_symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_140",
+      "role": "sharing definition",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.CCPA2026.sharing",
+      "jurisdiction": "ca",
+      "section": "1798.140",
+      "subdivision": "k",
+      "locator": "/us/ca/code/tciv/s1798.140",
+      "coverage_symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_140",
+      "role": "cross-context advertising definition",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.CCPA2026.stopSaleSharing",
+      "jurisdiction": "ca",
+      "section": "1798.120",
+      "subdivision": "d",
+      "locator": "/us/ca/code/tciv/s1798.120",
+      "coverage_symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_120",
+      "role": "opt-out restriction",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.CCPA2026.broadTermsOnlyConsent",
+      "jurisdiction": "ca",
+      "section": "1798.140",
+      "subdivision": "h",
+      "locator": "/us/ca/code/tciv/s1798.140",
+      "coverage_symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_140",
+      "role": "consent definition",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.Federal.Deception.assess",
+      "jurisdiction": "federal",
+      "section": "45",
+      "subdivision": "a/1",
+      "locator": "/us/usc/t15/s45",
+      "coverage_symbol": "UsLaw.Rules.Usc.T15.N10.c_s45",
+      "role": "statutory basis only; elements from FTC policy",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.Federal.COPPAHistorical.consentDuty",
+      "jurisdiction": "federal",
+      "section": "6502",
+      "subdivision": "b/1/A",
+      "locator": "/us/usc/t15/s6502",
+      "coverage_symbol": "UsLaw.Rules.Usc.T15.N12.c_s6502",
+      "role": "related statutory authority, historical version equivalence unverified",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.Federal.COPPAHistorical.consentDuty",
+      "jurisdiction": "federal",
+      "section": "312.5",
+      "subdivision": "a/1",
+      "locator": "/us/cfr/t16/s312.5",
+      "coverage_symbol": "UsLaw.Rules.Cfr.T16.N14.c_s312_5",
+      "role": "related regulatory authority, historical version equivalence unverified",
+      "status": "structurally_resolved_not_semantically_validated"
+    }
+  ]
+}

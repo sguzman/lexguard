@@ -13,4 +13,5 @@ bash -n scripts/segment.sh
 bash scripts/test-segment.sh
 bash -n scripts/align-pilot.sh
 bash -n scripts/align-expanded.sh
+bash scripts/check-authority-links.sh
 lake build
