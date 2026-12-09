@@ -17,3 +17,11 @@ fixture "$tmp/missing" '<html><body><p>No main.</p></body></html>'
 if bash scripts/extract.sh "$tmp/missing"; then echo 'Missing main accepted' >&2; exit 1; fi
 fixture "$tmp/duplicate" '<html><body><main>A</main><main>B</main></body></html>'
 if bash scripts/extract.sh "$tmp/duplicate"; then echo 'Duplicate main accepted' >&2; exit 1; fi
+
+fixture "$tmp/aria" '<html><body><nav>Outside</nav><div role="main"><h1>Title</h1><p>ARIA clause.</p></div></body></html>'
+bash scripts/extract.sh "$tmp/aria"
+grep -F 'ARIA clause.' "$tmp/aria/extracted/main.html"
+fixture "$tmp/union" '<html><body><main role="main"><p>One region.</p></main></body></html>'
+bash scripts/extract.sh "$tmp/union"
+fixture "$tmp/ambiguous" '<html><body><main>A</main><div role="main">B</div></body></html>'
+if bash scripts/extract.sh "$tmp/ambiguous"; then echo 'Ambiguous semantic main accepted' >&2; exit 1; fi
