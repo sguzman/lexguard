@@ -15,6 +15,6 @@ Upstream: [Lexifina Global Law](https://github.com/lexifina/global-law) and [Lea
 
 The Google agreements will also be published as a reusable, independently buildable Lean corpus with source references, typed norms, and explicit unresolved interpretations. See [formal corpus design](docs/FORMAL-CORPUS.md).
 
-Status: infrastructure implementation started; no audit results or checked proofs yet.
+Status: baseline infrastructure CI passed; first provisional Google clause formalizations added, new Lean checks pending. No legal conflict findings yet.
 
 Local development: `nix develop -c bash scripts/check.sh`. Source capture: `nix develop -c bash scripts/capture.sh google-us-tos` (writes ignored local data).

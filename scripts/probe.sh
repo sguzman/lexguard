@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+[[ $# == 1 ]]
+dir=$(bash scripts/capture.sh "$1")
+bash scripts/verify-capture.sh "$dir"
+mkdir -p local-data/probe
+jq '{schema_version,source,started_at,retrieved_at,sha256,bytes,status,transport:{http_code:.transport.http_code,content_type:.transport.content_type,url_effective:.transport.url_effective}}' "$dir/metadata.json" > local-data/probe/metadata.json
+jq -c . local-data/probe/metadata.json
+# No raw Google HTML uploaded. Captured bytes are ephemeral on CI.

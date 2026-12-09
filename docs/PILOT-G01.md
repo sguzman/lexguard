@@ -1,6 +1,6 @@
 # First source-reading slice — Google US terms
 
-Status: source text inspected 2026-12-08 using official public pages; no raw capture or stable offsets yet. The following are original paraphrases, not final legal interpretations or findings. They will be replaced or linked to byte-backed clause records after ingestion.
+Status: source text inspected 2026-12-08 using official public pages; no raw capture or stable offsets yet. The following are original paraphrases, not final legal interpretations or findings. They are now represented in a provisional Lean corpus and will be linked to byte-backed clause records after ingestion.
 
 - Source: https://policies.google.com/terms?hl=en-US
 - Version identified on page: effective July 30, 2026; country United States.
@@ -27,3 +27,9 @@ Locator: Content in Google services / License / What’s covered, What’s not c
 ## Next
 
 Capture raw official sources, extract verified text with offsets, assign stable clause IDs, and model pilot A in Lean with explicit assumptions. Record legal authorities only after verifying their scope and official text.
+
+## Additional source-reading slice
+
+The material-amendment notice/review promise is separate from service modification notice; it has distinct exceptions for a new service/feature launch and urgent situations. The governing-law paragraph selects California law and Santa Clara County courts. The introductory paragraph of About these terms expresses intent to preserve nonwaivable rights. These must be read together with service-specific priority and applicable mandatory law. No conclusion about enforceability is made.
+
+Lean module: Lexguard/Google/Terms20260730.lean. Four provisional clause entries and six norms; conditional Boolean models for two notice commitments, three general theorems and eight scenario checks plus provenance consistency. Unknown facts must not be treated as false. Export and legal enforceability remain unresolved. Compilation of this new module is pending.

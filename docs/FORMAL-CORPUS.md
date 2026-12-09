@@ -19,4 +19,4 @@ Approved deliverable: formalize Google's actual US agreements in Lean 4, with Ca
 
 ## Current state
 
-The initial Lean types in Lexguard/Contract.lean are scaffolding, not encoded Google clauses and not yet compiler verified. The upstream revision is recorded in data/google/sources.json. Actual translation begins after capture/segmentation.
+The base Lean types passed CI at 9db6726. Lexguard/Google/Terms20260730.lean contains four provisional source-located clause entries, six norms and two conditional notice models. Raw hash and offsets are absent; every entry remains unresolved pending capture alignment and review. Compilation of this new module is pending. Upstream revisions are recorded in data/google/sources.json.

@@ -1,0 +1,36 @@
+name: Google source capture probe
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/capture.yml'
+      - 'scripts/capture.sh'
+      - 'scripts/verify-capture.sh'
+      - 'data/google/sources.json'
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [google-us-tos, google-us-privacy]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: cachix/install-nix-action@v31
+      - name: Capture and validate bytes; retain metadata only
+        env:
+          SOURCE_ID: ${{ matrix.source }}
+        run: nix develop --no-write-lock-file -c bash scripts/probe.sh "$SOURCE_ID"
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: metadata-${{ matrix.source }}
+          path: local-data/probe/metadata.json
+          if-no-files-found: error
+          retention-days: 30

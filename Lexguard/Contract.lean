@@ -6,7 +6,9 @@ structure ClauseRef where
   versionId : String
   clauseId : String
   sourceUrl : String
-  contentSha256 : String
+  /-- Absent until raw capture and text alignment have been verified. -/
+  contentSha256 : Option String := none
+  locator : String := ""
   deriving Repr, DecidableEq
 
 /-- Shared vocabulary with upstream UsLaw.NKind, with assertions kept distinct. -/
