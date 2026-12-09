@@ -8,6 +8,8 @@ IFS=$'\t' read -r hash size < <(cargo run --quiet --locked -- inspect "$tmp/body
 jq -n --arg hash "$hash" --argjson size "$size" '{schema_version:1,source:{id:"fixture",url:"https://example.invalid/"},retrieved_at:"2026-01-01T00:00:00Z",sha256:$hash,bytes:$size,transport:{http_code:200,content_type:"text/html"},status:"captured_unreviewed"}' > "$tmp/metadata.json"
 bash scripts/extract.sh "$tmp"
 bash scripts/segment.sh "$tmp"
+printf 'Title\nOne two & three.\ncafé\nLeaf.\n' > "$tmp/expected.txt"
+cmp "$tmp/expected.txt" "$tmp/segmented/text.txt"
 jq -es 'length==4 and .[0].start_byte==0 and .[0].end_byte_exclusive==5 and .[1].start_byte==6 and .[2].end_byte_exclusive-.[2].start_byte==5' "$tmp/segmented/blocks.jsonl" >/dev/null
 while IFS= read -r block; do
   start=$(jq -r .start_byte <<<"$block")

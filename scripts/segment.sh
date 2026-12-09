@@ -13,8 +13,11 @@ tmp=$(mktemp -d "$dir/.segment.XXXXXXXX")
 trap 'rm -rf -- "$tmp"' EXIT
 # Candidate leaf blocks, not a claim of complete contractual coverage.
 kinds='self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or self::p or self::li or self::td or self::th or self::blockquote'
-selector="//*[($kinds) and not(descendant::*[$kinds]) and not(ancestor::script or ancestor::style or ancestor::nav)]"
-xp() { xmllint --html --recover --nonet --xpath "$1" "$region" 2>>"$tmp/parser.log"; }
+main_selector='//main | //*[@role="main"]'
+# Parse original full HTML, preserving encoding metadata.
+selector="($main_selector)//*[($kinds) and not(descendant::*[$kinds]) and not(ancestor::script or ancestor::style or ancestor::nav)]"
+xp() { xmllint --html --recover --nonet --xpath "$1" "$dir/body.html" 2>>"$tmp/parser.log"; }
+[[ $(xp "count($main_selector)") == 1 ]]
 count=$(xp "count($selector)")
 [[ "$count" =~ ^[0-9]+$ ]] && (( count > 0 && count <= 5000 ))
 : > "$tmp/text.txt"
@@ -38,7 +41,7 @@ done
 rm -f "$tmp/block"
 [[ -s "$tmp/text.txt" && -s "$tmp/blocks.jsonl" ]]
 IFS=$'\t' read -r text_hash text_bytes < <(cargo run --quiet --locked -- inspect "$tmp/text.txt")
-jq -n --arg raw "$(jq -er .raw_sha256 "$meta")" --arg region "$region_hash" --arg text "$text_hash" --argjson bytes "$text_bytes" --argjson blocks "$(wc -l < "$tmp/blocks.jsonl")" --argjson candidates "$count" '{schema_version:1,algorithm:"leaf-blocks-v1",raw_sha256:$raw,main_sha256:$region,text_sha256:$text,text_bytes:$bytes,block_count:$blocks,candidate_count:$candidates,status:"candidate_segmentation_unreviewed"}' > "$tmp/segmentation.json"
+jq -n --arg raw "$(jq -er .raw_sha256 "$meta")" --arg region "$region_hash" --arg text "$text_hash" --argjson bytes "$text_bytes" --argjson blocks "$(wc -l < "$tmp/blocks.jsonl")" --argjson candidates "$count" '{schema_version:1,algorithm:"leaf-blocks-v2",raw_sha256:$raw,main_sha256:$region,text_sha256:$text,text_bytes:$bytes,block_count:$blocks,candidate_count:$candidates,status:"candidate_segmentation_unreviewed"}' > "$tmp/segmentation.json"
 [[ ! -e "$dir/segmented" ]]
 mv -T --no-clobber "$tmp" "$dir/segmented"
 [[ ! -d "$tmp" && -f "$dir/segmented/segmentation.json" ]]

@@ -16,3 +16,9 @@ cp "$dir/extracted/extraction.json" local-data/probe/extraction.json
 bash scripts/segment.sh "$dir"
 cp "$dir/segmented/segmentation.json" local-data/probe/segmentation.json
 cp "$dir/segmented/blocks.jsonl" local-data/probe/blocks.jsonl
+
+if [[ "$1" == google-us-tos ]]; then
+  bash scripts/align-pilot.sh "$dir" > local-data/probe/pilot-alignment.jsonl
+  [[ $(wc -l < local-data/probe/pilot-alignment.jsonl) == 4 ]]
+  cat local-data/probe/pilot-alignment.jsonl
+fi

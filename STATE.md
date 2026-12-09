@@ -23,3 +23,6 @@ CI 48209024391 and probe 48209024246 failed because a JavaScript replacement str
 
 ## Latest progress
 CI 48209254766 and live extraction 48209254767 both passed. Persisted actual extraction evidence for terms and privacy. Added leaf-block segmentation and byte-offset/hash fixture, integrated into probe. New CI pending. Candidate blocks are not complete legal clauses; review coverage and source alignment before assigning final IDs. Next check segmentation, then align the pilot and start narrow legal comparison; do not rework acquisition unless actual failures require it.
+
+## Latest progress
+Live segmentation v1 produced 249 terms and 466 privacy candidate blocks (run 48210089610); persisted evidence marked unverified for UTF-8. CI 48210089558 failed the non-ASCII offset fixture. V2 queries original full HTML to preserve encoding metadata; exact byte fixture added. Four pilot source anchors added, matching unique normalized text blocks and emitting only metadata. Official Google terms anchor wording rechecked. V2 and alignment pending CI. Next: inspect actual outcomes, review matched offsets, begin statutory comparison with official CA sources (CLRA nonwaiver rule is a candidate, not yet verified against official current text). No findings yet.
