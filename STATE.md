@@ -20,3 +20,6 @@ Prior baseline CI passed; live capture probe passed, new model CI failed at fina
 
 ## Latest correction
 CI 48209024391 and probe 48209024246 failed because a JavaScript replacement string expanded shell dollar-quote syntax into an unmatched suffix, duplicating the script tail. Removed duplicate tail and restored IFS tab read. Both live acquisitions succeeded before this script error. New CI pending. Do not infer extraction failure from the last run; selector result was not recorded.
+
+## Latest progress
+CI 48209254766 and live extraction 48209254767 both passed. Persisted actual extraction evidence for terms and privacy. Added leaf-block segmentation and byte-offset/hash fixture, integrated into probe. New CI pending. Candidate blocks are not complete legal clauses; review coverage and source alignment before assigning final IDs. Next check segmentation, then align the pilot and start narrow legal comparison; do not rework acquisition unless actual failures require it.

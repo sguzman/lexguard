@@ -9,4 +9,6 @@ bash -n scripts/probe.sh
 bash scripts/test-capture.sh
 bash -n scripts/extract.sh
 bash scripts/test-extract.sh
+bash -n scripts/segment.sh
+bash scripts/test-segment.sh
 lake build

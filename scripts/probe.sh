@@ -12,3 +12,7 @@ jq -c . local-data/probe/metadata.json
 # Record structured extraction evidence separately from successful acquisition.
 bash scripts/extract.sh "$dir"
 cp "$dir/extracted/extraction.json" local-data/probe/extraction.json
+
+bash scripts/segment.sh "$dir"
+cp "$dir/segmented/segmentation.json" local-data/probe/segmentation.json
+cp "$dir/segmented/blocks.jsonl" local-data/probe/blocks.jsonl

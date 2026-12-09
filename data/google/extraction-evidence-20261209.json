@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "source": {
+        "schema_version": 1,
+        "source": {
+          "id": "google-us-tos",
+          "url": "https://policies.google.com/terms?hl=en-US",
+          "kind": "terms",
+          "locale": "en-US",
+          "country": "US",
+          "entity": "Google LLC",
+          "effective_date": "2026-07-30",
+          "status": "capture_integrity_verified_content_unreviewed",
+          "capture_evidence": "data/google/capture-evidence-20261209.json"
+        },
+        "started_at": "2026-12-09T01:59:21Z",
+        "retrieved_at": "2026-12-09T01:59:21Z",
+        "sha256": "c48e1bc8d85f8eefcb2ff95d11e5625657e1b49f2db2667b81815fd371a428c4",
+        "bytes": 596203,
+        "status": "captured_unreviewed",
+        "transport": {
+          "http_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "url_effective": "https://policies.google.com/terms?hl=en-US"
+        }
+      },
+      "extraction": {
+        "schema_version": 1,
+        "raw_sha256": "c48e1bc8d85f8eefcb2ff95d11e5625657e1b49f2db2667b81815fd371a428c4",
+        "main_sha256": "008ca625278aa947021fa3e00f15bc734db34ba387f4cc2a7e7f232cfa089d50",
+        "main_bytes": 62395,
+        "parser": "xmllint: using libxml version 21504",
+        "selector": "//main | //*[@role=\"main\"]",
+        "status": "main_region_unreviewed"
+      },
+      "evidence": {
+        "run_id": 48209254767,
+        "job_id": 147980985238,
+        "raw_bytes_retained": false
+      }
+    },
+    {
+      "source": {
+        "schema_version": 1,
+        "source": {
+          "id": "google-us-privacy",
+          "url": "https://policies.google.com/privacy?hl=en-US",
+          "kind": "privacy_notice",
+          "locale": "en-US",
+          "effective_date": "2026-11-30",
+          "status": "capture_integrity_verified_content_unreviewed",
+          "capture_evidence": "data/google/capture-evidence-20261209.json"
+        },
+        "started_at": "2026-12-09T01:59:20Z",
+        "retrieved_at": "2026-12-09T01:59:20Z",
+        "sha256": "08105f61c97a47b7cbc5b58a20e76e50ce34c3f84ac28be1a4f529ffc45f4cf7",
+        "bytes": 662578,
+        "status": "captured_unreviewed",
+        "transport": {
+          "http_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "url_effective": "https://policies.google.com/privacy?hl=en-US"
+        }
+      },
+      "extraction": {
+        "schema_version": 1,
+        "raw_sha256": "08105f61c97a47b7cbc5b58a20e76e50ce34c3f84ac28be1a4f529ffc45f4cf7",
+        "main_sha256": "c0f494126ad7dd5fe979a8fa764a87b7ccd616d45fa58aac086b5bab24b835e5",
+        "main_bytes": 127420,
+        "parser": "xmllint: using libxml version 21504",
+        "selector": "//main | //*[@role=\"main\"]",
+        "status": "main_region_unreviewed"
+      },
+      "evidence": {
+        "run_id": 48209254767,
+        "job_id": 147980985754,
+        "raw_bytes_retained": false
+      }
+    }
+  ]
+}
