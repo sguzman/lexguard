@@ -8,3 +8,4 @@ import Lexguard.Google.Enforcement20260730
 import Lexguard.California.WillfulInjury
 import Lexguard.Google.Privacy20261130
 import Lexguard.California.PrivacyRights
+import Lexguard.California.CCPA2026
