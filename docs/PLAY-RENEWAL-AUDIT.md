@@ -1,0 +1,9 @@
+# Google Play renewal audit — 2026-12-09
+
+Official US terms https://play.google.com/intl/en-us/about/play-terms/index.html, effective 2026-11-17, sections 1–4 reviewed. Added 43 selected clause groups; 54 Play groups total. Paraphrases remain provisional and not complete, e.g. full restriction list and associated policies pending. Product raw capture and passage alignment pending.
+
+California BPC §17602 amended by AB2863, applicable to contracts entered into, amended or extended on/after 2025-07-01. Sources: official AG alert https://oag.ca.gov/node/608083 (2025-09-04); 2025 statute reproduction https://law.justia.com/codes/california/code-bpc/division-7/part-3/chapter-1/article-9/section-17602/; FindLaw updated 2026-01-01 https://codes.findlaw.com/ca/business-and-professions-code/bpc-sect-17602/. Official legislative site inaccessible; later amendments not ruled out. Scope and exemptions external facts.
+
+Play promises at least 30 days before increased charge; statute §17602(g)(2) specifies 7–30 days before fee effective date plus clear notice and retainable cancellation information. Different clocks: https://developer.android.com/google/play/billing/price-changes documents opt-in and opt-out migrations, advance authorization and 30-day notification. Authorization does not establish actual charge. A 30-day notice before charge with fee effective 32 days later is a hypothetical counterexample, not observed Google conduct. A later qualifying notice may satisfy statute; model checks one relevant notice, not full communication history. Distinguish seller/provider/platform obligations. Model annual-initial-term vs long trial reminder priority, online cancellation, consent-record retention (nominal months, not legal calendar). No current violation established.
+
+15 new named theorems pending CI. Next map statute, review checkout and cancellation evidence, and compare federal ROSCA; continue breadth across Google products.
