@@ -1,0 +1,11 @@
+# Direct liability audit — 2026-12-09
+
+Primary Google US terms inspected at https://policies.google.com/terms?hl=en-US, effective 2026-07-30. Reviewed warranty, liability, business indemnity, and about-these-terms passages. Prior capture evidence provides heading-level anchors for warranty (164), liability (169) and business indemnity (177), and a paragraph anchor for preservation of nonwaivable rights (200); full byte-range review is pending.
+
+Google makes the liability restrictions subject to applicable law and excludes gross negligence and willful misconduct. General nonwaiver language, additional-terms priority and severability also qualify the reading. The contract facially preserves mandatory rights; do not infer every specific service term or actual invocation does so. The nominal cap is the greater of $200 and relevant fees in the prior twelve months, not an absolute $200 maximum.
+
+California §1751 corroborated by 2025 Justia statute reproduction and FindLaw updated Jan 1 2026: https://codes.findlaw.com/ca/civil-code/civ-sect-1751/ ; official legislature URL inaccessible in this session. Pinned upstream States.CA.Rules.Code.Tciv.N14.c_s1751 captures the nonwaiver effect; applicability needs separate proof.
+
+California Supreme Court S282968, New England Country Foods v. VanLaw Food Products, decided April 24 2025 (opinion text reproduced at https://law.justia.com/cases/california/supreme-court/2025/s282968.html). The opinion invalidates damages limitations for qualifying willful injury; pure contract breach absent qualifying independent duty is distinct. Pinned upstream N3.c_s1668 is compressed and not adequate for this case-specific distinction. No assertion that gross negligence, willful misconduct and statutory willful injury are coextensive.
+
+Lean scenarios in LiabilityAudit.lean distinguish facial reading from actual waiver assertions and cap invocation. Hypothetical $1,000 otherwise recoverable damages, zero fees, and actual invocation of $200 cap for qualifying willful injury under applicable CA law gives a conditional conflict. No actual Google dispute or claim meeting these predicates has been established. No conflict on this rule is not general legality. Additional service terms, other excluded loss categories, procedural restrictions and remedies need independent review.
