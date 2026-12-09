@@ -67,6 +67,39 @@
       "country": "US",
       "effective_date": "2026-02-11",
       "status": "rendered_general_paid_sections_reviewed_capture_pending"
+    },
+    {
+      "id": "chrome-terms",
+      "url": "https://www.google.com/chrome/terms/",
+      "kind": "service_terms",
+      "version_date": "2025-09-30",
+      "status": "canonical_english_reviewed_us_locale_unverified",
+      "locale": "en"
+    },
+    {
+      "id": "drive-terms",
+      "url": "https://www.google.com/drive/terms-of-service/",
+      "kind": "service_terms",
+      "version_date": "2025-10-22",
+      "status": "canonical_english_reviewed_capture_pending",
+      "locale": "en"
+    },
+    {
+      "id": "gemini-agentic-calling",
+      "url": "https://policies.google.com/terms/generative-ai/gemini-agentic-calling?hl=en-US",
+      "kind": "service_terms",
+      "version_date": "2026-09-24",
+      "status": "official_us_rendered_reviewed_capture_pending",
+      "locale": "en-US"
+    },
+    {
+      "id": "gemini-privacy",
+      "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+      "kind": "privacy_notice",
+      "version_date": "2026-11-16",
+      "status": "notice_and_2026_12_02_FAQ_reviewed_capture_pending",
+      "locale": "en",
+      "faq_updated": "2026-12-02"
     }
   ],
   "upstream": [

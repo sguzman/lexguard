@@ -3,13 +3,13 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48417486453 passed at aeafc76; 144 modeled groups, 162 norms, 96 named theorems.
-- Three actual YouTube deadline litigation records; no CLRA holding.
+- CI 48424168604 passed at cf4ee45; 144 groups, 162 norms, 107 named theorems, 27 mapped authorities, 25 links.
+- General corpus 37/37 unique mechanical anchors; full semantic coverage pending.
+- Three YouTube deadline cases; no CLRA holding.
 
 ## New
-- Official current federal ROSCA text verified. Vacated 2024 FTC rule distinguished from restored rule and new ANPRM.
-- 27 mapped authorities, 25 links (new CI pending); §17602 and §8403 mapped. 11 new named theorems pending CI. Four subscription evidence targets, no actual runtime observations.
-- YouTube paid arbitration caveat recorded. No current violation established.
+- Four new document modules: Chrome, Drive, Gemini calling and Gemini privacy. 68 selected groups/norms; expected combined 212 groups and 230 norms. Eight named theorems pending CI.
+- Drive marketing restriction and Gemini retention/training distinctions identified. Chrome explicit US variant inaccessible; canonical English reviewed. Raw capture and full paragraph review pending. No established current violation.
 
 ## Next
-Check CI; expand consumer corpus to Chrome, Drive and Gemini rather than monopolizing effort with subscriptions. Complete product captures and paid-service addenda in subsequent work. No human action required.
+Check CI; audit Gemini data retention and agentic calling under CCPA/recording laws, review AI policy, expand Maps/Google One/Photos/Gmail; complete product source capture. No human action required.

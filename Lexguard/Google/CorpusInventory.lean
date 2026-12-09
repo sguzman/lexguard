@@ -8,6 +8,11 @@ import Lexguard.Google.Play20261117
 import Lexguard.Google.YouTube20231215
 import Lexguard.Google.YouTubePaid20260211
 
+import Lexguard.Google.Chrome20250930
+import Lexguard.Google.Drive20251022
+import Lexguard.Google.GeminiCalling20260924
+import Lexguard.Google.GeminiPrivacy20261116
+
 namespace Lexguard.Google.CorpusInventory
 
 def grouped : List ClauseEntry :=
@@ -23,13 +28,17 @@ example : groupCount = 37 := by decide
 example : normCount = 55 := by decide
 
 def products : List ClauseEntry :=
-  Play20261117.corpus ++ YouTube20231215.corpus ++ YouTubePaid20260211.corpus
+  Play20261117.corpus ++ YouTube20231215.corpus ++ YouTubePaid20260211.corpus ++
+    Chrome20250930.corpus ++
+    Drive20251022.corpus ++
+    GeminiCalling20260924.corpus ++
+    GeminiPrivacy20261116.corpus
 
 def totalGroups : Nat := groupCount + products.length
 def totalNorms : Nat :=
   normCount + (products.map (fun e => e.norms.length)).foldl (· + ·) 0
 
-example : totalGroups = 144 := by decide
-example : totalNorms = 162 := by decide
+example : totalGroups = 212 := by decide
+example : totalNorms = 230 := by decide
 
 end Lexguard.Google.CorpusInventory

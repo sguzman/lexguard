@@ -1,0 +1,11 @@
+# Product breadth — 2026-12-09
+
+Selected original paraphrases in four modules. Chrome official canonical page (2025-09-30) https://www.google.com/chrome/terms/ reviewed, explicit en_us URL unavailable; title includes GooglebookOS, operative introduction mentions Chrome/ChromeOS only. Do not assume extra platform scope. AVC is a component-specific patent license, not a general commercial-use prohibition.
+
+Drive official terms (2025-10-22) https://www.google.com/drive/terms-of-service/ reviewed §§1–3. No marketing/promotional campaign use of content; license specifically operates/improves Drive. AI training not automatically marketing, and connected-app scope may differ. Account notice exceptions require full normalization.
+
+Gemini agentic calling official US terms (2026-09-24) https://policies.google.com/terms/generative-ai/gemini-agentic-calling?hl=en-US reviewed §§1–6. AI and recording disclosure at call start is a contractual promise, not proof of consent under state recording law. Immediate termination power and AI-error disclaimer warrant comparison with general procedural protections and mandatory liability law. Telecom/recording law not yet verified.
+
+Gemini Privacy Notice (2026-11-16) and FAQ (2026-12-02) https://support.google.com/gemini/answer/13594961?hl=en reviewed notice and selected FAQ. History-disabled chats around two months, human-reviewed material up to three years despite history deletion, distinct other-service and remote data, training settings and feedback exceptions. These are representations, not independent observations. Some collection and retention statements group multiple subcategories. The temporary-chat no-training promise is modeled narrowly and separately from other feedback handling; exact scope needs further review. No assumption that account separation equals statutory deidentification. A UI history deletion is not automatically a verified CCPA request. Existing CCPA model used only for narrow duty branch, not all retention requirements.
+
+68 selected new groups/norms and eight named theorems pending compilation. No current violation established. Additional AI prohibited-use policy, Chrome privacy notice, Drive program policy, Gemini feature-specific data handling and product capture remain pending.

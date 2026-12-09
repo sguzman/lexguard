@@ -28,3 +28,8 @@ import Lexguard.California.AutomaticRenewal
 import Lexguard.Google.PlayRenewalAudit
 import Lexguard.Federal.ROSCA
 import Lexguard.Google.SubscriptionEvidence
+import Lexguard.Google.Chrome20250930
+import Lexguard.Google.Drive20251022
+import Lexguard.Google.GeminiCalling20260924
+import Lexguard.Google.GeminiPrivacy20261116
+import Lexguard.Google.DriveGeminiAudit
