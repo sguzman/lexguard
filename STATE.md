@@ -1,15 +1,15 @@
 # State — 2026-12-08
 
-G01 Google only; US federal and California specifically, reusable Lean corpus. No expansion without authorization.
+G01 Google only; US federal and California specifically; reusable Lean corpus. No expansion without authorization.
 
 ## Verified
-- CI 48211554761 passed including conditional CLRA module.
-- V2 acquisition/extraction/segmentation and four unique anchors passed (48210856982); 249 terms and 466 privacy candidate blocks. Durable metadata in data/google/segmentation-evidence-v2.json. Raw bytes ephemeral.
+- CI 48212485598 passed at 8137e63, including four typed anchors and liability models. Eight named theorems across initial terms, CLRA and liability; source consistency examples also checked.
+- Prior v2 source probe passed: 249 terms and 466 privacy candidate blocks, four unique anchors; raw CI bytes ephemeral.
 
 ## New
-- Typed Lean source alignment module uses actual four anchor hashes, byte offsets and text hash. Mechanical match only; not full clause review. New build pending.
-- Google official US terms re-read, warranty/liability/indemnity modeled as three new provisional source entries and five norms; conditional nominal cap model and two general theorems plus four scenarios. New build pending. See docs/LIABILITY-PILOT.md.
-- Official California §§1751 and 1668 pages inaccessible again. §1751 previously corroborated by secondary sources; §1668 not verified in this iteration. Lexifina location mapping still pending. No actual legal finding.
+- Six content-license provision groups (11 norms) and four enforcement groups (4 norms), with conditional public-removal and listed-ground scenarios. Original Google US terms read; new source groups provisional, not byte aligned.
+- California Supreme Court S282968 primary opinion parsed text supports narrow §1668 willful-injury damages-limit holding and pure contract distinction. Screenshot failed; primary statutory webpage and Lexifina mapping pending. Conditional Lean model added, not a finding.
+- New CI pending. No violations established.
 
 ## Next
-Check CI, extend source anchor matching for new liability clauses, verify §1751/1668 using Lexifina pinned corpus and independent authoritative sources, assess actual applicability and legal counterarguments. Continue Google formalization in batches (termination, content license, privacy). No human action needed.
+Check CI; expand privacy corpus, align new provision groups to source blocks and review coverage, map pinned Lexifina authorities. Do not conflate grouped norms with complete contract coverage. No human action required.
