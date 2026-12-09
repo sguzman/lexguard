@@ -11,3 +11,5 @@ import Lexguard.California.PrivacyRights
 import Lexguard.California.CCPA2026
 import Lexguard.Google.CaliforniaDisclosures
 import Lexguard.Evidence
+import Lexguard.Federal.Deception
+import Lexguard.Federal.COPPAHistorical

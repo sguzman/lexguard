@@ -1,15 +1,13 @@
 # State — 2026-12-09
 
-G01 Google only; US federal and California; reusable Lean corpus. No expansion without authorization.
+G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48331548112 passed at d7c54ce: 37 provision groups, 51 norms, 23 named theorems.
-- Prior v2 extraction and four unique anchors passed.
-- Two primary agency records corroborate historical Google settlements (CA location 2023, FTC YouTube COPPA 2019). No finding of present CCPA sharing.
+- CI 48338949018 passed at fee7feb; 37 provisional groups, 51 norms, 25 named theorems.
+- V2 extraction and four anchors verified. Historical enforcement registry persisted.
 
 ## New
-- Structured historical enforcement registry and typed temporal/evidence gate; two theorems and one example pending CI.
-- Full orders and current practices not yet verified. No current violation established.
+- Federal Section 5 deception conditional model and historical COPPA consent branch, five named theorems pending CI. Official FTC guidance verified; current amended COPPA rule and full signed order not reviewed. No current violation established.
 
 ## Next
-Check CI; inspect actual orders and current Google technical docs for recipient, purpose and exclusion predicates; source-align new terms and privacy groups; map Lexifina authority; formalize federal COPPA and FTC deception rules with version-specific applicability. No human action required.
+Check CI; inspect signed order and amended COPPA rule, source-align remaining Google groups, map Lexifina authorities. Investigate concrete data flows and applicability instead of adding generic frameworks. No human action required.
