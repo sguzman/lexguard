@@ -21,3 +21,4 @@ import Lexguard.Google.PartnerControls
 import Lexguard.Google.Play20261117
 import Lexguard.Google.YouTube20231215
 import Lexguard.California.DigitalGoods
+import Lexguard.Google.YouTubePaid20260211

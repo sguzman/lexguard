@@ -6,8 +6,10 @@ def entry (id locator : String) (k : NormKind) (actor action : String)
     (cond exc : List String := []) : ClauseEntry :=
   let ref : ClauseRef := ⟨"google-play-us", "2026-11-17-us", id,
     "https://play.google.com/intl/en-us/about/play-terms/index.html", none, locator⟩
-  { source := ref, status := .unresolved, norms := [{ source := ref, kind := k,
-    actor := actor, action := action, conditions := cond, exceptions := exc }] }
+  let norm : ContractNorm :=
+    { source := ref, kind := k, actor := actor, action := action,
+      conditions := cond, exceptions := exc }
+  { source := ref, status := .unresolved, norms := [norm] }
 
 def corpus : List ClauseEntry :=
   [ entry "play-priority" "1 / Applicable Terms" .effect "Google and user"

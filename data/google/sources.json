@@ -55,8 +55,18 @@
       "locale": "en-US",
       "entity": "Google LLC",
       "effective_date": "2023-12-15",
-      "status": "rendered_text_reviewed_us_query_failed",
-      "notes": "Canonical English page retrieved; explicit US query failed; country-specific applicability remains unverified."
+      "status": "official_us_pdf_located_partial_visual_review",
+      "notes": "Explicit US HTML query inaccessible; official en_us PDF corroborates current canonical English text. PDF pages 9 and 12 visually checked.",
+      "country": "US",
+      "version_pdf": "https://yt-terms.static.usercontent.goog/pdf/terms/20231215/en_us_20231215.pdf"
+    },
+    {
+      "id": "youtube-paid-us",
+      "url": "https://www.youtube.com/t/terms_paidservice",
+      "kind": "service_terms",
+      "country": "US",
+      "effective_date": "2026-02-11",
+      "status": "rendered_general_paid_sections_reviewed_capture_pending"
     }
   ],
   "upstream": [
