@@ -1,0 +1,111 @@
+{
+  "repository": "lexifina/lean-us-law",
+  "revision": "715f0c4dc28b577fc60adf6a6a27e456bdeb356d",
+  "status": "normative_coverage_declarations_located_not_independently_validated",
+  "sections": [
+    {
+      "section": "1668",
+      "symbol": "States.CA.Rules.Code.Tciv.N3.c_s1668",
+      "path": "States/CA/Rules/Code/Tciv/N3.lean",
+      "blob_sha": "813e1b1d656290d789cf716ceecfb97a21dee4bb",
+      "norm_constructor_count": 1,
+      "unread_item_markers": 0
+    },
+    {
+      "section": "1751",
+      "symbol": "States.CA.Rules.Code.Tciv.N14.c_s1751",
+      "path": "States/CA/Rules/Code/Tciv/N14.lean",
+      "blob_sha": "d0a1170244e49a9eae200799e43259ac88edd2ae",
+      "norm_constructor_count": 1,
+      "unread_item_markers": 0
+    },
+    {
+      "section": "1761",
+      "symbol": "States.CA.Rules.Code.Tciv.N14.c_s1761",
+      "path": "States/CA/Rules/Code/Tciv/N14.lean",
+      "blob_sha": "d0a1170244e49a9eae200799e43259ac88edd2ae",
+      "norm_constructor_count": 11,
+      "unread_item_markers": 0
+    },
+    {
+      "section": "1770",
+      "symbol": "States.CA.Rules.Code.Tciv.N14.c_s1770",
+      "path": "States/CA/Rules/Code/Tciv/N14.lean",
+      "blob_sha": "d0a1170244e49a9eae200799e43259ac88edd2ae",
+      "norm_constructor_count": 54,
+      "unread_item_markers": 0
+    },
+    {
+      "section": "1798.100",
+      "symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_100",
+      "path": "States/CA/Rules/Code/Tciv/N17.lean",
+      "blob_sha": "38ba02aa024d2830d7463dcef442ae400d3da57e",
+      "norm_constructor_count": 16,
+      "unread_item_markers": 0
+    },
+    {
+      "section": "1798.105",
+      "symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_105",
+      "path": "States/CA/Rules/Code/Tciv/N17.lean",
+      "blob_sha": "38ba02aa024d2830d7463dcef442ae400d3da57e",
+      "norm_constructor_count": 15,
+      "unread_item_markers": 0
+    },
+    {
+      "section": "1798.106",
+      "symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_106",
+      "path": "States/CA/Rules/Code/Tciv/N17.lean",
+      "blob_sha": "38ba02aa024d2830d7463dcef442ae400d3da57e",
+      "norm_constructor_count": 3,
+      "unread_item_markers": 0
+    },
+    {
+      "section": "1798.110",
+      "symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_110",
+      "path": "States/CA/Rules/Code/Tciv/N17.lean",
+      "blob_sha": "38ba02aa024d2830d7463dcef442ae400d3da57e",
+      "norm_constructor_count": 11,
+      "unread_item_markers": 0
+    },
+    {
+      "section": "1798.115",
+      "symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_115",
+      "path": "States/CA/Rules/Code/Tciv/N17.lean",
+      "blob_sha": "38ba02aa024d2830d7463dcef442ae400d3da57e",
+      "norm_constructor_count": 7,
+      "unread_item_markers": 0
+    },
+    {
+      "section": "1798.120",
+      "symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_120",
+      "path": "States/CA/Rules/Code/Tciv/N17.lean",
+      "blob_sha": "38ba02aa024d2830d7463dcef442ae400d3da57e",
+      "norm_constructor_count": 6,
+      "unread_item_markers": 0
+    },
+    {
+      "section": "1798.121",
+      "symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_121",
+      "path": "States/CA/Rules/Code/Tciv/N17.lean",
+      "blob_sha": "38ba02aa024d2830d7463dcef442ae400d3da57e",
+      "norm_constructor_count": 7,
+      "unread_item_markers": 0
+    },
+    {
+      "section": "1798.125",
+      "symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_125",
+      "path": "States/CA/Rules/Code/Tciv/N17.lean",
+      "blob_sha": "38ba02aa024d2830d7463dcef442ae400d3da57e",
+      "norm_constructor_count": 12,
+      "unread_item_markers": 0
+    },
+    {
+      "section": "1798.140",
+      "symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_140",
+      "path": "States/CA/Rules/Code/Tciv/N17.lean",
+      "blob_sha": "38ba02aa024d2830d7463dcef442ae400d3da57e",
+      "norm_constructor_count": 116,
+      "unread_item_markers": 0
+    }
+  ]
+}
