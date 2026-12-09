@@ -33,6 +33,14 @@
         "312.11"
       ],
       "prefix": "/us/cfr/t16/s"
+    },
+    {
+      "path": "UsLaw/Usc/T15/S9.lean",
+      "sha": "c0d690a2249ff841c201924d22ffe0ec25b44537",
+      "sections": [
+        "8403"
+      ],
+      "prefix": "/us/usc/t15/s"
     }
   ]
 }

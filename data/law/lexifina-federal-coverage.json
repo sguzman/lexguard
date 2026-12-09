@@ -72,6 +72,14 @@
       "path": "UsLaw/Rules/Cfr/T16/N14.lean",
       "blob_sha": "9d3cf8439099309fedf6ee428bc69e3dfb371b95",
       "norm_constructor_count": 7
+    },
+    {
+      "section": "8403",
+      "path": "UsLaw/Rules/Usc/T15/N19.lean",
+      "symbol": "UsLaw.Rules.Usc.T15.N19.c_s8403",
+      "blob_sha": "7d8cc15dde72a2d26216039a7b42c9daa914c794",
+      "norm_constructor_count": 1,
+      "unread_item_markers": 0
     }
   ]
 }

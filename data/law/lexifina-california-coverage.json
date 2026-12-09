@@ -122,6 +122,14 @@
       "blob_sha": "30fe51b82857d9d239a99f04c7a7497d21b0e016",
       "norm_constructor_count": 13,
       "unread_item_markers": 0
+    },
+    {
+      "section": "17602",
+      "path": "States/CA/Rules/Code/Tbpc_1/N14.lean",
+      "symbol": "States.CA.Rules.Code.Tbpc_1.N14.c_s17602",
+      "blob_sha": "30fe51b82857d9d239a99f04c7a7497d21b0e016",
+      "norm_constructor_count": 46,
+      "unread_item_markers": 0
     }
   ]
 }

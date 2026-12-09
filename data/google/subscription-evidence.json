@@ -1,0 +1,62 @@
+{
+  "checked_on": "2026-12-09",
+  "status": "public_documentation_not_observed_checkout",
+  "sources": [
+    {
+      "url": "https://support.google.com/googleplay/answer/7018481?hl=en&co=GENIE.Platform%3DAndroid",
+      "locator": "Cancel a subscription; What happens after you cancel; What happens after you stop renewal on a payment plan",
+      "observed": [
+        "Help page describes account subscription list, selection, cancel button and subsequent instructions",
+        "Uninstalling does not cancel",
+        "Prepaid plans expire",
+        "Payment plans retain existing installment commitments while stopping renewal"
+      ],
+      "missing": [
+        "Actual checkout disclosure timing",
+        "Consent event",
+        "Final cancellation steps",
+        "Post-cancellation charge record",
+        "Retention offers and direct cancel button visibility"
+      ]
+    },
+    {
+      "url": "https://uscode.house.gov/us/usc/t15/s8403/",
+      "locator": "15 USC 8403(1)-(3)",
+      "status": "official_current_text_through_PL119-154_2026-12-02"
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-02-12/html/2026-02866.htm",
+      "status": "recodification_after_2025_vacatur"
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-03-13/html/2026-04952.htm",
+      "status": "advance_notice_not_binding_new_rule"
+    },
+    {
+      "url": "https://law.justia.com/codes/california/code-bpc/division-7/part-3/chapter-1/article-9/section-17602/",
+      "status": "secondary_2025_statute"
+    }
+  ],
+  "case_targets": [
+    {
+      "id": "SUB-01",
+      "question": "Material renewal disclosures before billing info and affirmative consent before charge",
+      "status": "unresolved"
+    },
+    {
+      "id": "SUB-02",
+      "question": "Successful cancellation without obstruction and subsequent renewal charge suppression",
+      "status": "unresolved"
+    },
+    {
+      "id": "SUB-03",
+      "question": "Retention offer accompanied by continuously visible cancellation control",
+      "status": "unresolved"
+    },
+    {
+      "id": "SUB-04",
+      "question": "Distinguish committed installments from automatic renewals and identify applicable statutory scope",
+      "status": "unresolved"
+    }
+  ]
+}

@@ -170,6 +170,86 @@
       "coverage_symbol": "States.CA.Rules.Code.Tbpc_1.N14.c_s17500_6",
       "role": "transaction disclosure or exemption",
       "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.AutomaticRenewal.retentionMonths",
+      "jurisdiction": "ca",
+      "section": "17602",
+      "subdivision": "a/6",
+      "locator": "/us/ca/code/tbpc-1/s17602",
+      "coverage_symbol": "States.CA.Rules.Code.Tbpc_1.N14.c_s17602",
+      "role": "direct statutory reference",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.AutomaticRenewal.renewalReminder",
+      "jurisdiction": "ca",
+      "section": "17602",
+      "subdivision": "b/1/A",
+      "locator": "/us/ca/code/tbpc-1/s17602",
+      "coverage_symbol": "States.CA.Rules.Code.Tbpc_1.N14.c_s17602",
+      "role": "direct statutory reference",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.AutomaticRenewal.renewalReminder",
+      "jurisdiction": "ca",
+      "section": "17602",
+      "subdivision": "b/2",
+      "locator": "/us/ca/code/tbpc-1/s17602",
+      "coverage_symbol": "States.CA.Rules.Code.Tbpc_1.N14.c_s17602",
+      "role": "direct statutory reference",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.AutomaticRenewal.onlineCancellation",
+      "jurisdiction": "ca",
+      "section": "17602",
+      "subdivision": "d/1",
+      "locator": "/us/ca/code/tbpc-1/s17602",
+      "coverage_symbol": "States.CA.Rules.Code.Tbpc_1.N14.c_s17602",
+      "role": "direct statutory reference",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.AutomaticRenewal.feeNotice",
+      "jurisdiction": "ca",
+      "section": "17602",
+      "subdivision": "g/2",
+      "locator": "/us/ca/code/tbpc-1/s17602",
+      "coverage_symbol": "States.CA.Rules.Code.Tbpc_1.N14.c_s17602",
+      "role": "direct statutory reference",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.Federal.ROSCA.assess",
+      "jurisdiction": "federal",
+      "section": "8403",
+      "subdivision": "1",
+      "locator": "/us/usc/t15/s8403",
+      "coverage_symbol": "UsLaw.Rules.Usc.T15.N19.c_s8403",
+      "role": "direct statutory reference",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.Federal.ROSCA.assess",
+      "jurisdiction": "federal",
+      "section": "8403",
+      "subdivision": "2",
+      "locator": "/us/usc/t15/s8403",
+      "coverage_symbol": "UsLaw.Rules.Usc.T15.N19.c_s8403",
+      "role": "direct statutory reference",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.Federal.ROSCA.assess",
+      "jurisdiction": "federal",
+      "section": "8403",
+      "subdivision": "3",
+      "locator": "/us/usc/t15/s8403",
+      "coverage_symbol": "UsLaw.Rules.Usc.T15.N19.c_s8403",
+      "role": "direct statutory reference",
+      "status": "structurally_resolved_not_semantically_validated"
     }
   ]
 }
