@@ -42,9 +42,9 @@ def normCount : Nat :=
 def groupCount : Nat := grouped.length + 3
 
 set_option maxRecDepth 16384 in
-example : groupCount = 141 := by decide
+example : groupCount = 152 := by decide
 set_option maxRecDepth 16384 in
-example : normCount = 159 := by decide
+example : normCount = 170 := by decide
 
 def products : List ClauseEntry :=
   Play20261117.corpus ++ YouTube20231215.corpus ++ YouTubePaid20260211.corpus ++
@@ -76,8 +76,8 @@ def totalNorms : Nat :=
   normCount + (products.map (fun e => e.norms.length)).foldl (· + ·) 0
 
 set_option maxRecDepth 16384 in
-example : totalGroups = 553 := by decide
+example : totalGroups = 564 := by decide
 set_option maxRecDepth 16384 in
-example : totalNorms = 571 := by decide
+example : totalNorms = 582 := by decide
 
 end Lexguard.Google.CorpusInventory

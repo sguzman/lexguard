@@ -396,6 +396,83 @@
       "web_source_line": 124,
       "status": "initial_text_review_pending_snapshot_alignment",
       "expected_block_ordinal": 88
+    },
+    {
+      "id": "tos-def-business",
+      "locator": "Definitions / business user",
+      "web_source_line": 308,
+      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "expected_block_ordinal": 212
+    },
+    {
+      "id": "tos-def-consumer",
+      "locator": "Definitions / consumer",
+      "web_source_line": 311,
+      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "expected_block_ordinal": 214
+    },
+    {
+      "id": "tos-def-copyright",
+      "locator": "Definitions / copyright",
+      "web_source_line": 315,
+      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "expected_block_ordinal": 216
+    },
+    {
+      "id": "tos-def-disclaimer",
+      "locator": "Definitions / disclaimer",
+      "web_source_line": 325,
+      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "expected_block_ordinal": 223
+    },
+    {
+      "id": "tos-def-indemnity",
+      "locator": "Definitions / indemnify or indemnity",
+      "web_source_line": 329,
+      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "expected_block_ordinal": 225
+    },
+    {
+      "id": "tos-def-ip",
+      "locator": "Definitions / intellectual property rights",
+      "web_source_line": 332,
+      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "expected_block_ordinal": 227
+    },
+    {
+      "id": "tos-def-liability",
+      "locator": "Definitions / liability",
+      "web_source_line": 335,
+      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "expected_block_ordinal": 229
+    },
+    {
+      "id": "tos-def-organization",
+      "locator": "Definitions / organization",
+      "web_source_line": 339,
+      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "expected_block_ordinal": 231
+    },
+    {
+      "id": "tos-def-trademark",
+      "locator": "Definitions / trademark",
+      "web_source_line": 352,
+      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "expected_block_ordinal": 240
+    },
+    {
+      "id": "tos-def-warranty",
+      "locator": "Definitions / warranty",
+      "web_source_line": 356,
+      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "expected_block_ordinal": 242
+    },
+    {
+      "id": "tos-def-user-content",
+      "locator": "Definitions / your content",
+      "web_source_line": 359,
+      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "expected_block_ordinal": 244
     }
   ]
 }

@@ -228,6 +228,437 @@
           "min": 155,
           "max": 161,
           "exact": false
+        },
+        {
+          "id": "provisional-license-ownership--ownership",
+          "all": [
+            "retain",
+            "intellectual property rights"
+          ],
+          "min": 100,
+          "max": 100,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-ownership--protected_content",
+          "all": [
+            "protected by intellectual property rights"
+          ],
+          "min": 103,
+          "max": 103,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-exclusions--privacy",
+          "all": [
+            "privacy rights"
+          ],
+          "min": 105,
+          "max": 105,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-exclusions--public_facts",
+          "all": [
+            "publicly-available factual information"
+          ],
+          "min": 106,
+          "max": 106,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-exclusions--feedback",
+          "all": [
+            "feedback",
+            "service-related communications"
+          ],
+          "min": 107,
+          "max": 107,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-scope--worldwide",
+          "all": [
+            "worldwide"
+          ],
+          "min": 109,
+          "max": 109,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-scope--nonexclusive",
+          "all": [
+            "non-exclusive"
+          ],
+          "min": 110,
+          "max": 110,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-rights--core_use",
+          "all": [
+            "host",
+            "reproduce",
+            "distribute"
+          ],
+          "min": 114,
+          "max": 114,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-rights--public_visibility",
+          "all": [
+            "made it visible to others"
+          ],
+          "min": 115,
+          "max": 115,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-rights--derivatives",
+          "all": [
+            "derivative works"
+          ],
+          "min": 116,
+          "max": 116,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-rights--other_users",
+          "all": [
+            "other users",
+            "work as designed"
+          ],
+          "min": 117,
+          "max": 117,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-rights--contractors",
+          "all": [
+            "contractors",
+            "limited purposes"
+          ],
+          "min": 118,
+          "max": 118,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-purpose--safety_analysis",
+          "all": [
+            "spam",
+            "malware",
+            "illegal content"
+          ],
+          "min": 121,
+          "max": 121,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-purpose--pattern_analysis",
+          "all": [
+            "patterns in data"
+          ],
+          "min": 122,
+          "max": 122,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-purpose--personalization",
+          "all": [
+            "customize",
+            "ads"
+          ],
+          "min": 123,
+          "max": 123,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-purpose--public_promotion",
+          "all": [
+            "shared publicly",
+            "promote"
+          ],
+          "min": 124,
+          "max": 124,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-purpose--development",
+          "all": [
+            "developing new technologies"
+          ],
+          "min": 125,
+          "max": 125,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-duration--ip_duration",
+          "all": [
+            "as long as",
+            "protected"
+          ],
+          "min": 127,
+          "max": 127,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-duration--public_removal",
+          "all": [
+            "reasonable amount of time",
+            "publicly available"
+          ],
+          "min": 128,
+          "max": 128,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-duration--shared_copies",
+          "all": [
+            "already shared"
+          ],
+          "min": 129,
+          "max": 129,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-duration--external_search",
+          "all": [
+            "search engines"
+          ],
+          "min": 130,
+          "max": 130,
+          "exact": false
+        },
+        {
+          "id": "provisional-warranty-disclaimer--additional_terms",
+          "all": [
+            "without warranties",
+            "explicitly stated"
+          ],
+          "min": 165,
+          "max": 165,
+          "exact": false
+        },
+        {
+          "id": "provisional-warranty-disclaimer--disclaimer",
+          "all": [
+            "as is",
+            "implied warranties"
+          ],
+          "min": 166,
+          "max": 166,
+          "exact": false
+        },
+        {
+          "id": "provisional-liability-all-users--mandatory_limits",
+          "all": [
+            "gross negligence",
+            "willful misconduct"
+          ],
+          "min": 171,
+          "max": 171,
+          "exact": false
+        },
+        {
+          "id": "provisional-liability-all-users--breach_scope",
+          "all": [
+            "liable only",
+            "breaches"
+          ],
+          "min": 172,
+          "max": 172,
+          "exact": false
+        },
+        {
+          "id": "provisional-liability-all-users--economic_losses",
+          "all": [
+            "loss of profits"
+          ],
+          "min": 173,
+          "max": 173,
+          "exact": false
+        },
+        {
+          "id": "provisional-liability-all-users--indirect_losses",
+          "all": [
+            "consequential losses"
+          ],
+          "min": 174,
+          "max": 174,
+          "exact": false
+        },
+        {
+          "id": "provisional-liability-all-users--punitive_damages",
+          "all": [
+            "punitive damages"
+          ],
+          "min": 175,
+          "max": 175,
+          "exact": false
+        },
+        {
+          "id": "provisional-liability-all-users--nominal_cap",
+          "all": [
+            "$200",
+            "12 months"
+          ],
+          "min": 176,
+          "max": 176,
+          "exact": false
+        },
+        {
+          "id": "provisional-business-indemnity--indemnity_scope",
+          "all": [
+            "third-party legal proceedings",
+            "indemnify"
+          ],
+          "min": 179,
+          "max": 179,
+          "exact": false
+        },
+        {
+          "id": "provisional-business-indemnity--legal_exemption",
+          "all": [
+            "legally exempt"
+          ],
+          "min": 180,
+          "max": 180,
+          "exact": false
+        },
+        {
+          "id": "provisional-enforcement-procedure--harm",
+          "all": [
+            "cause harm",
+            "third party"
+          ],
+          "min": 183,
+          "max": 183,
+          "exact": false
+        },
+        {
+          "id": "provisional-enforcement-procedure--legal_order",
+          "all": [
+            "legal enforcement"
+          ],
+          "min": 184,
+          "max": 184,
+          "exact": false
+        },
+        {
+          "id": "provisional-enforcement-procedure--investigation",
+          "all": [
+            "compromise an investigation"
+          ],
+          "min": 185,
+          "max": 185,
+          "exact": false
+        },
+        {
+          "id": "provisional-enforcement-procedure--security",
+          "all": [
+            "operation",
+            "integrity",
+            "security"
+          ],
+          "min": 186,
+          "max": 186,
+          "exact": false
+        },
+        {
+          "id": "provisional-content-removal--removal_grounds",
+          "all": [
+            "reserve the right",
+            "take down"
+          ],
+          "min": 188,
+          "max": 188,
+          "exact": false
+        },
+        {
+          "id": "provisional-account-suspension--reserved_power",
+          "all": [
+            "suspend or terminate",
+            "delete"
+          ],
+          "min": 190,
+          "max": 190,
+          "exact": false
+        },
+        {
+          "id": "provisional-account-suspension--breach",
+          "all": [
+            "materially or repeatedly"
+          ],
+          "min": 191,
+          "max": 191,
+          "exact": false
+        },
+        {
+          "id": "provisional-account-suspension--legal_requirement",
+          "all": [
+            "court order"
+          ],
+          "min": 192,
+          "max": 192,
+          "exact": false
+        },
+        {
+          "id": "provisional-account-suspension--harm",
+          "all": [
+            "conduct causes harm"
+          ],
+          "min": 193,
+          "max": 193,
+          "exact": false
+        },
+        {
+          "id": "tos-affiliate-definition--definition",
+          "all": [
+            "entity",
+            "subsidiaries"
+          ],
+          "min": 210,
+          "max": 210,
+          "exact": false
+        },
+        {
+          "id": "tos-country-version--provider",
+          "all": [
+            "provides",
+            "processes"
+          ],
+          "min": 219,
+          "max": 219,
+          "exact": false
+        },
+        {
+          "id": "tos-country-version--terms_version",
+          "all": [
+            "version of the terms"
+          ],
+          "min": 220,
+          "max": 220,
+          "exact": false
+        },
+        {
+          "id": "tos-country-version--signed_out",
+          "all": [
+            "signed out",
+            "location"
+          ],
+          "min": 221,
+          "max": 221,
+          "exact": false
+        },
+        {
+          "id": "tos-service-scope--formal_service_definition",
+          "all": [
+            "products and services listed"
+          ],
+          "min": 233,
+          "max": 233,
+          "exact": false
         }
       ]
     }
@@ -263,6 +694,13 @@
             "devices",
             "google nest"
           ]
+        },
+        {
+          "role": "formal_service_definition",
+          "all": [
+            "products and services listed"
+          ],
+          "expected_ordinal": 233
         }
       ],
       "min": 58,
@@ -433,6 +871,466 @@
           "all": [
             "non-assignable"
           ]
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "id": "provisional-license-ownership",
+      "primary_context": "supplemental substantive text for earlier selected provision",
+      "min": 100,
+      "max": 103,
+      "support": [
+        {
+          "role": "ownership",
+          "all": [
+            "retain",
+            "intellectual property rights"
+          ],
+          "expected_ordinal": 100
+        },
+        {
+          "role": "protected_content",
+          "all": [
+            "protected by intellectual property rights"
+          ],
+          "expected_ordinal": 103
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "id": "provisional-license-exclusions",
+      "primary_context": "supplemental substantive text for earlier selected provision",
+      "min": 105,
+      "max": 107,
+      "support": [
+        {
+          "role": "privacy",
+          "all": [
+            "privacy rights"
+          ],
+          "expected_ordinal": 105
+        },
+        {
+          "role": "public_facts",
+          "all": [
+            "publicly-available factual information"
+          ],
+          "expected_ordinal": 106
+        },
+        {
+          "role": "feedback",
+          "all": [
+            "feedback",
+            "service-related communications"
+          ],
+          "expected_ordinal": 107
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "id": "provisional-license-scope",
+      "primary_context": "supplemental substantive text for earlier selected provision",
+      "min": 109,
+      "max": 110,
+      "support": [
+        {
+          "role": "worldwide",
+          "all": [
+            "worldwide"
+          ],
+          "expected_ordinal": 109
+        },
+        {
+          "role": "nonexclusive",
+          "all": [
+            "non-exclusive"
+          ],
+          "expected_ordinal": 110
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "id": "provisional-license-rights",
+      "primary_context": "supplemental substantive text for earlier selected provision",
+      "min": 114,
+      "max": 118,
+      "support": [
+        {
+          "role": "core_use",
+          "all": [
+            "host",
+            "reproduce",
+            "distribute"
+          ],
+          "expected_ordinal": 114
+        },
+        {
+          "role": "public_visibility",
+          "all": [
+            "made it visible to others"
+          ],
+          "expected_ordinal": 115
+        },
+        {
+          "role": "derivatives",
+          "all": [
+            "derivative works"
+          ],
+          "expected_ordinal": 116
+        },
+        {
+          "role": "other_users",
+          "all": [
+            "other users",
+            "work as designed"
+          ],
+          "expected_ordinal": 117
+        },
+        {
+          "role": "contractors",
+          "all": [
+            "contractors",
+            "limited purposes"
+          ],
+          "expected_ordinal": 118
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "id": "provisional-license-purpose",
+      "primary_context": "supplemental substantive text for earlier selected provision",
+      "min": 121,
+      "max": 125,
+      "support": [
+        {
+          "role": "safety_analysis",
+          "all": [
+            "spam",
+            "malware",
+            "illegal content"
+          ],
+          "expected_ordinal": 121
+        },
+        {
+          "role": "pattern_analysis",
+          "all": [
+            "patterns in data"
+          ],
+          "expected_ordinal": 122
+        },
+        {
+          "role": "personalization",
+          "all": [
+            "customize",
+            "ads"
+          ],
+          "expected_ordinal": 123
+        },
+        {
+          "role": "public_promotion",
+          "all": [
+            "shared publicly",
+            "promote"
+          ],
+          "expected_ordinal": 124
+        },
+        {
+          "role": "development",
+          "all": [
+            "developing new technologies"
+          ],
+          "expected_ordinal": 125
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "id": "provisional-license-duration",
+      "primary_context": "supplemental substantive text for earlier selected provision",
+      "min": 127,
+      "max": 130,
+      "support": [
+        {
+          "role": "ip_duration",
+          "all": [
+            "as long as",
+            "protected"
+          ],
+          "expected_ordinal": 127
+        },
+        {
+          "role": "public_removal",
+          "all": [
+            "reasonable amount of time",
+            "publicly available"
+          ],
+          "expected_ordinal": 128
+        },
+        {
+          "role": "shared_copies",
+          "all": [
+            "already shared"
+          ],
+          "expected_ordinal": 129
+        },
+        {
+          "role": "external_search",
+          "all": [
+            "search engines"
+          ],
+          "expected_ordinal": 130
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "id": "provisional-warranty-disclaimer",
+      "primary_context": "supplemental substantive text for earlier selected provision",
+      "min": 165,
+      "max": 166,
+      "support": [
+        {
+          "role": "additional_terms",
+          "all": [
+            "without warranties",
+            "explicitly stated"
+          ],
+          "expected_ordinal": 165
+        },
+        {
+          "role": "disclaimer",
+          "all": [
+            "as is",
+            "implied warranties"
+          ],
+          "expected_ordinal": 166
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "id": "provisional-liability-all-users",
+      "primary_context": "supplemental substantive text for earlier selected provision",
+      "min": 171,
+      "max": 176,
+      "support": [
+        {
+          "role": "mandatory_limits",
+          "all": [
+            "gross negligence",
+            "willful misconduct"
+          ],
+          "expected_ordinal": 171
+        },
+        {
+          "role": "breach_scope",
+          "all": [
+            "liable only",
+            "breaches"
+          ],
+          "expected_ordinal": 172
+        },
+        {
+          "role": "economic_losses",
+          "all": [
+            "loss of profits"
+          ],
+          "expected_ordinal": 173
+        },
+        {
+          "role": "indirect_losses",
+          "all": [
+            "consequential losses"
+          ],
+          "expected_ordinal": 174
+        },
+        {
+          "role": "punitive_damages",
+          "all": [
+            "punitive damages"
+          ],
+          "expected_ordinal": 175
+        },
+        {
+          "role": "nominal_cap",
+          "all": [
+            "$200",
+            "12 months"
+          ],
+          "expected_ordinal": 176
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "id": "provisional-business-indemnity",
+      "primary_context": "supplemental substantive text for earlier selected provision",
+      "min": 179,
+      "max": 180,
+      "support": [
+        {
+          "role": "indemnity_scope",
+          "all": [
+            "third-party legal proceedings",
+            "indemnify"
+          ],
+          "expected_ordinal": 179
+        },
+        {
+          "role": "legal_exemption",
+          "all": [
+            "legally exempt"
+          ],
+          "expected_ordinal": 180
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "id": "provisional-enforcement-procedure",
+      "primary_context": "supplemental substantive text for earlier selected provision",
+      "min": 183,
+      "max": 186,
+      "support": [
+        {
+          "role": "harm",
+          "all": [
+            "cause harm",
+            "third party"
+          ],
+          "expected_ordinal": 183
+        },
+        {
+          "role": "legal_order",
+          "all": [
+            "legal enforcement"
+          ],
+          "expected_ordinal": 184
+        },
+        {
+          "role": "investigation",
+          "all": [
+            "compromise an investigation"
+          ],
+          "expected_ordinal": 185
+        },
+        {
+          "role": "security",
+          "all": [
+            "operation",
+            "integrity",
+            "security"
+          ],
+          "expected_ordinal": 186
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "id": "provisional-content-removal",
+      "primary_context": "supplemental substantive text for earlier selected provision",
+      "min": 188,
+      "max": 188,
+      "support": [
+        {
+          "role": "removal_grounds",
+          "all": [
+            "reserve the right",
+            "take down"
+          ],
+          "expected_ordinal": 188
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "id": "provisional-account-suspension",
+      "primary_context": "supplemental substantive text for earlier selected provision",
+      "min": 190,
+      "max": 193,
+      "support": [
+        {
+          "role": "reserved_power",
+          "all": [
+            "suspend or terminate",
+            "delete"
+          ],
+          "expected_ordinal": 190
+        },
+        {
+          "role": "breach",
+          "all": [
+            "materially or repeatedly"
+          ],
+          "expected_ordinal": 191
+        },
+        {
+          "role": "legal_requirement",
+          "all": [
+            "court order"
+          ],
+          "expected_ordinal": 192
+        },
+        {
+          "role": "harm",
+          "all": [
+            "conduct causes harm"
+          ],
+          "expected_ordinal": 193
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "id": "tos-affiliate-definition",
+      "primary_context": "supplemental substantive text for earlier selected provision",
+      "min": 210,
+      "max": 210,
+      "support": [
+        {
+          "role": "definition",
+          "all": [
+            "entity",
+            "subsidiaries"
+          ],
+          "expected_ordinal": 210
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "id": "tos-country-version",
+      "primary_context": "supplemental substantive text for earlier selected provision",
+      "min": 219,
+      "max": 221,
+      "support": [
+        {
+          "role": "provider",
+          "all": [
+            "provides",
+            "processes"
+          ],
+          "expected_ordinal": 219
+        },
+        {
+          "role": "terms_version",
+          "all": [
+            "version of the terms"
+          ],
+          "expected_ordinal": 220
+        },
+        {
+          "role": "signed_out",
+          "all": [
+            "signed out",
+            "location"
+          ],
+          "expected_ordinal": 221
         }
       ]
     }

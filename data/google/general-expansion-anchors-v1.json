@@ -976,6 +976,107 @@
           ],
           "min": 88,
           "max": 88
+        },
+        {
+          "id": "tos-def-business",
+          "all": [
+            "not a consumer"
+          ],
+          "min": 212,
+          "max": 212
+        },
+        {
+          "id": "tos-def-consumer",
+          "all": [
+            "personal",
+            "non-commercial",
+            "profession"
+          ],
+          "min": 214,
+          "max": 214
+        },
+        {
+          "id": "tos-def-copyright",
+          "all": [
+            "original work",
+            "fair use"
+          ],
+          "min": 216,
+          "max": 216
+        },
+        {
+          "id": "tos-def-disclaimer",
+          "all": [
+            "limits",
+            "legal responsibilities"
+          ],
+          "min": 223,
+          "max": 223
+        },
+        {
+          "id": "tos-def-indemnity",
+          "all": [
+            "contractual obligation",
+            "legal proceedings"
+          ],
+          "min": 225,
+          "max": 225
+        },
+        {
+          "id": "tos-def-ip",
+          "all": [
+            "patent rights",
+            "design rights"
+          ],
+          "min": 227,
+          "max": 227
+        },
+        {
+          "id": "tos-def-liability",
+          "all": [
+            "legal claim",
+            "foreseen"
+          ],
+          "min": 229,
+          "max": 229
+        },
+        {
+          "id": "tos-def-organization",
+          "all": [
+            "legal entity",
+            "individual person"
+          ],
+          "min": 231,
+          "max": 231
+        },
+        {
+          "id": "tos-def-trademark",
+          "all": [
+            "distinguishing",
+            "goods or services"
+          ],
+          "min": 240,
+          "max": 240
+        },
+        {
+          "id": "tos-def-warranty",
+          "all": [
+            "assurance",
+            "standard"
+          ],
+          "min": 242,
+          "max": 242
+        },
+        {
+          "id": "tos-def-user-content",
+          "all": [
+            "create",
+            "upload",
+            "receive",
+            "share"
+          ],
+          "min": 244,
+          "max": 244
         }
       ]
     }

@@ -19,10 +19,10 @@ def corpus : List ClauseEntry :=
   , entry "provisional-license-rights" "License / Rights" [
       (.permission, "Google", "Host, reproduce, distribute, communicate, use and adapt content", ["Within permitted purposes"], []),
       (.permission, "Google", "Publicly display, perform or publish content", ["User made it visible to others", "Within permitted purposes"], []),
-      (.permission, "Google", "Sublicense to other users or qualified contractors", ["Recipient-specific limits and purposes"], [])]
+      (.permission, "Google", "Sublicense to other users for service functionality or to contractors bound by consistent agreements for stated limited purposes", [], [])]
   , entry "provisional-license-purpose" "License / Purpose" [
-      (.permission, "Google", "Operate, improve and develop services and technologies, including automated analysis", ["Consistent with terms"], []),
-      (.permission, "Google", "Promote services with public user content", ["Public sharing"], [])]
+      (.permission, "Google", "Operate and improve services, analyze content for safety, pattern recognition and personalization during transmission, receipt and storage, and develop technologies and services consistent with the terms", ["Covered content"], []),
+      (.permission, "Google", "Promote services using covered user content", ["User shared content publicly"], [])]
   , entry "provisional-license-duration" "License / Duration" [
       (.effect, "Google", "License lasts while intellectual property protection subsists", [], []),
       (.duty, "Google", "Stop public availability within reasonable time following removal", ["Covered content removed"], ["Qualifying previously shared content", "Qualifying external-service search result"])] ]
