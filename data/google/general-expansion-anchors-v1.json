@@ -379,6 +379,319 @@
           ],
           "min": 1,
           "max": 300
+        },
+        {
+          "id": "p261210-signed-in",
+          "all": [
+            "store with your google account",
+            "personal information"
+          ],
+          "min": 54,
+          "max": 56
+        },
+        {
+          "id": "p261210-activity-view-control",
+          "all": [
+            "manage activity information"
+          ],
+          "min": 76,
+          "max": 77
+        },
+        {
+          "id": "p261210-location-retention-settings",
+          "all": [
+            "how long we store",
+            "device and account settings"
+          ],
+          "min": 86,
+          "max": 86
+        },
+        {
+          "id": "p261210-location-history",
+          "all": [
+            "search services history",
+            "web & app activity"
+          ],
+          "min": 86,
+          "max": 87
+        },
+        {
+          "id": "p261210-public-source",
+          "all": [
+            "publicly accessible sources",
+            "index"
+          ],
+          "min": 87,
+          "max": 87
+        },
+        {
+          "id": "p261210-personalization",
+          "all": [
+            "tailor our services",
+            "recommendations"
+          ],
+          "min": 99,
+          "max": 100
+        },
+        {
+          "id": "p261210-ad-settings",
+          "all": [
+            "personalized ads",
+            "interests"
+          ],
+          "min": 100,
+          "max": 100
+        },
+        {
+          "id": "p261210-communication-purpose",
+          "all": [
+            "record of your request"
+          ],
+          "min": 108,
+          "max": 108
+        },
+        {
+          "id": "p261210-protection-purpose",
+          "all": [
+            "safety and reliability",
+            "fraud"
+          ],
+          "min": 110,
+          "max": 110
+        },
+        {
+          "id": "p261210-automated-analysis",
+          "all": [
+            "automated systems",
+            "analyze your content"
+          ],
+          "min": 111,
+          "max": 113
+        },
+        {
+          "id": "p261210-cross-device",
+          "all": [
+            "across our devices",
+            "personal information"
+          ],
+          "min": 111,
+          "max": 113
+        },
+        {
+          "id": "p261210-profile-visibility",
+          "all": [
+            "publicly visible google account information"
+          ],
+          "min": 112,
+          "max": 113
+        },
+        {
+          "id": "p261210-search-history",
+          "all": [
+            "search services personalization",
+            "search services history"
+          ],
+          "min": 125,
+          "max": 125
+        },
+        {
+          "id": "p261210-web-app-history",
+          "all": [
+            "web & app activity",
+            "personalized experiences"
+          ],
+          "min": 125,
+          "max": 128
+        },
+        {
+          "id": "p261210-partner-history-toggle",
+          "all": [
+            "subsetting",
+            "web & app activity"
+          ],
+          "min": 125,
+          "max": 128
+        },
+        {
+          "id": "p261210-ad-preferences",
+          "all": [
+            "modify your interests"
+          ],
+          "min": 127,
+          "max": 127
+        },
+        {
+          "id": "p261210-shared-endorsements",
+          "all": [
+            "name and photo",
+            "reviews"
+          ],
+          "min": 133,
+          "max": 133
+        },
+        {
+          "id": "p261210-activity-deletion",
+          "all": [
+            "date",
+            "topic",
+            "delete"
+          ],
+          "min": 140,
+          "max": 140
+        },
+        {
+          "id": "p261210-signed-out-controls",
+          "all": [
+            "signed out",
+            "browser or device"
+          ],
+          "min": 148,
+          "max": 148
+        },
+        {
+          "id": "p261210-inactive-account",
+          "all": [
+            "inactive account manager"
+          ],
+          "min": 160,
+          "max": 163
+        },
+        {
+          "id": "p261210-content-removal-request",
+          "all": [
+            "request to remove content"
+          ],
+          "min": 160,
+          "max": 163
+        },
+        {
+          "id": "p261210-public-sharing",
+          "all": [
+            "share information publicly",
+            "search engines"
+          ],
+          "min": 168,
+          "max": 168
+        },
+        {
+          "id": "p261210-external-sharing-limit",
+          "all": [
+            "outside of google except"
+          ],
+          "min": 171,
+          "max": 171
+        },
+        {
+          "id": "p261210-processor-audio",
+          "all": [
+            "samples",
+            "audio recognition"
+          ],
+          "min": 183,
+          "max": 183
+        },
+        {
+          "id": "p261210-nonidentifiable-disclosure",
+          "all": [
+            "non-personally identifiable information",
+            "partners"
+          ],
+          "min": 190,
+          "max": 190
+        },
+        {
+          "id": "p261210-risk-notice",
+          "all": [
+            "notify you",
+            "something risky"
+          ],
+          "min": 194,
+          "max": 195
+        },
+        {
+          "id": "p261210-retention-user-delete",
+          "all": [
+            "until you remove"
+          ],
+          "min": 212,
+          "max": 212
+        },
+        {
+          "id": "p261210-retention-auto-anonymize",
+          "all": [
+            "deleted or anonymized automatically"
+          ],
+          "min": 213,
+          "max": 213
+        },
+        {
+          "id": "p261210-retention-account-lifetime",
+          "all": [
+            "until you delete your google account"
+          ],
+          "min": 214,
+          "max": 214
+        },
+        {
+          "id": "p261210-retention-longer",
+          "all": [
+            "legitimate business or legal purposes"
+          ],
+          "min": 215,
+          "max": 215
+        },
+        {
+          "id": "p261210-formal-complaints",
+          "all": [
+            "formal written complaints",
+            "regulatory authorities"
+          ],
+          "min": 222,
+          "max": 222
+        },
+        {
+          "id": "p261210-state-optout",
+          "all": [
+            "profiling and targeted advertising"
+          ],
+          "min": 230,
+          "max": 230
+        },
+        {
+          "id": "p261210-optional-biometric",
+          "all": [
+            "biometric information",
+            "fingerprints"
+          ],
+          "min": 237,
+          "max": 248
+        },
+        {
+          "id": "p261210-optional-health",
+          "all": [
+            "health information",
+            "vital signs"
+          ],
+          "min": 237,
+          "max": 248
+        },
+        {
+          "id": "p261210-public-ai-training",
+          "all": [
+            "publicly available information",
+            "train"
+          ],
+          "min": 250,
+          "max": 256
+        },
+        {
+          "id": "p261210-policy-archive",
+          "all": [
+            "archived versions",
+            "date"
+          ],
+          "min": 270,
+          "max": 270
         }
       ]
     },

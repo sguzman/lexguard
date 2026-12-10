@@ -119,6 +119,225 @@
           "min": 185,
           "max": 189,
           "exact": false
+        },
+        {
+          "id": "p261210-activity--watched_videos",
+          "all": [
+            "videos you watch"
+          ],
+          "min": 68,
+          "max": 68,
+          "exact": false
+        },
+        {
+          "id": "p261210-activity--content_ad_interactions",
+          "all": [
+            "views and interactions"
+          ],
+          "min": 69,
+          "max": 69,
+          "exact": false
+        },
+        {
+          "id": "p261210-location--collection_purposes",
+          "all": [
+            "driving directions",
+            "location"
+          ],
+          "min": 79,
+          "max": 79,
+          "exact": false
+        },
+        {
+          "id": "p261210-location--device_sensors",
+          "all": [
+            "gps",
+            "sensor data"
+          ],
+          "min": 81,
+          "max": 81,
+          "exact": false
+        },
+        {
+          "id": "p261210-location--ip",
+          "all": [
+            "ip address"
+          ],
+          "min": 82,
+          "max": 82,
+          "exact": false
+        },
+        {
+          "id": "p261210-location--service_activity",
+          "all": [
+            "searches"
+          ],
+          "min": 83,
+          "max": 83,
+          "exact": false
+        },
+        {
+          "id": "p261210-location--labeled_places",
+          "all": [
+            "home or work"
+          ],
+          "min": 84,
+          "max": 84,
+          "exact": false
+        },
+        {
+          "id": "p261210-location--nearby_devices",
+          "all": [
+            "wi-fi",
+            "bluetooth"
+          ],
+          "min": 85,
+          "max": 85,
+          "exact": false
+        },
+        {
+          "id": "p261210-managed-account--account_storage",
+          "all": [
+            "access and retain"
+          ],
+          "min": 176,
+          "max": 176,
+          "exact": false
+        },
+        {
+          "id": "p261210-managed-account--account_stats",
+          "all": [
+            "statistics"
+          ],
+          "min": 177,
+          "max": 177,
+          "exact": false
+        },
+        {
+          "id": "p261210-managed-account--password_change",
+          "all": [
+            "change your account password"
+          ],
+          "min": 178,
+          "max": 178,
+          "exact": false
+        },
+        {
+          "id": "p261210-managed-account--suspension",
+          "all": [
+            "suspend or terminate"
+          ],
+          "min": 179,
+          "max": 179,
+          "exact": false
+        },
+        {
+          "id": "p261210-managed-account--legal_disclosure",
+          "all": [
+            "enforceable governmental request"
+          ],
+          "min": 180,
+          "max": 180,
+          "exact": false
+        },
+        {
+          "id": "p261210-managed-account--deletion_control",
+          "all": [
+            "restrict your ability"
+          ],
+          "min": 181,
+          "max": 181,
+          "exact": false
+        },
+        {
+          "id": "p261210-security--account_features",
+          "all": [
+            "2 step verification"
+          ],
+          "min": 197,
+          "max": 197,
+          "exact": false
+        },
+        {
+          "id": "p261210-security--practice_review",
+          "all": [
+            "physical security"
+          ],
+          "min": 198,
+          "max": 198,
+          "exact": false
+        },
+        {
+          "id": "p261210-security--confidentiality",
+          "all": [
+            "strict contractual confidentiality"
+          ],
+          "min": 199,
+          "max": 199,
+          "exact": false
+        },
+        {
+          "id": "p261210-export-delete--export_content",
+          "all": [
+            "export a copy"
+          ],
+          "min": 202,
+          "max": 202,
+          "exact": false
+        },
+        {
+          "id": "p261210-export-delete--service_content",
+          "all": [
+            "delete your content"
+          ],
+          "min": 205,
+          "max": 205,
+          "exact": false
+        },
+        {
+          "id": "p261210-export-delete--activity_item",
+          "all": [
+            "specific items"
+          ],
+          "min": 206,
+          "max": 206,
+          "exact": false
+        },
+        {
+          "id": "p261210-export-delete--product_deletion",
+          "all": [
+            "delete specific google products"
+          ],
+          "min": 207,
+          "max": 207,
+          "exact": false
+        },
+        {
+          "id": "p261210-export-delete--account_deletion",
+          "all": [
+            "entire google account"
+          ],
+          "min": 208,
+          "max": 208,
+          "exact": false
+        },
+        {
+          "id": "p261210-policy-scope--advertiser_exclusion",
+          "all": [
+            "advertise our services"
+          ],
+          "min": 267,
+          "max": 267,
+          "exact": false
+        },
+        {
+          "id": "p261210-policy-scope--third_party_exclusion",
+          "all": [
+            "services offered by other companies"
+          ],
+          "min": 268,
+          "max": 268,
+          "exact": false
         }
       ]
     },
@@ -904,6 +1123,20 @@
           "all": [
             "chrome browsing history"
           ]
+        },
+        {
+          "role": "watched_videos",
+          "all": [
+            "videos you watch"
+          ],
+          "expected_ordinal": 68
+        },
+        {
+          "role": "content_ad_interactions",
+          "all": [
+            "views and interactions"
+          ],
+          "expected_ordinal": 69
         }
       ],
       "min": 66,
@@ -1519,6 +1752,208 @@
             "taking action in case of problems"
           ],
           "expected_ordinal": 79
+        }
+      ]
+    },
+    {
+      "source": "google-us-privacy-20261210",
+      "id": "p261210-location",
+      "primary_context": "supplemental substantive text",
+      "min": 79,
+      "max": 85,
+      "support": [
+        {
+          "role": "collection_purposes",
+          "all": [
+            "driving directions",
+            "location"
+          ],
+          "expected_ordinal": 79
+        },
+        {
+          "role": "device_sensors",
+          "all": [
+            "gps",
+            "sensor data"
+          ],
+          "expected_ordinal": 81
+        },
+        {
+          "role": "ip",
+          "all": [
+            "ip address"
+          ],
+          "expected_ordinal": 82
+        },
+        {
+          "role": "service_activity",
+          "all": [
+            "searches"
+          ],
+          "expected_ordinal": 83
+        },
+        {
+          "role": "labeled_places",
+          "all": [
+            "home or work"
+          ],
+          "expected_ordinal": 84
+        },
+        {
+          "role": "nearby_devices",
+          "all": [
+            "wi-fi",
+            "bluetooth"
+          ],
+          "expected_ordinal": 85
+        }
+      ]
+    },
+    {
+      "source": "google-us-privacy-20261210",
+      "id": "p261210-managed-account",
+      "primary_context": "supplemental substantive text",
+      "min": 176,
+      "max": 181,
+      "support": [
+        {
+          "role": "account_storage",
+          "all": [
+            "access and retain"
+          ],
+          "expected_ordinal": 176
+        },
+        {
+          "role": "account_stats",
+          "all": [
+            "statistics"
+          ],
+          "expected_ordinal": 177
+        },
+        {
+          "role": "password_change",
+          "all": [
+            "change your account password"
+          ],
+          "expected_ordinal": 178
+        },
+        {
+          "role": "suspension",
+          "all": [
+            "suspend or terminate"
+          ],
+          "expected_ordinal": 179
+        },
+        {
+          "role": "legal_disclosure",
+          "all": [
+            "enforceable governmental request"
+          ],
+          "expected_ordinal": 180
+        },
+        {
+          "role": "deletion_control",
+          "all": [
+            "restrict your ability"
+          ],
+          "expected_ordinal": 181
+        }
+      ]
+    },
+    {
+      "source": "google-us-privacy-20261210",
+      "id": "p261210-security",
+      "primary_context": "supplemental substantive text",
+      "min": 197,
+      "max": 199,
+      "support": [
+        {
+          "role": "account_features",
+          "all": [
+            "2 step verification"
+          ],
+          "expected_ordinal": 197
+        },
+        {
+          "role": "practice_review",
+          "all": [
+            "physical security"
+          ],
+          "expected_ordinal": 198
+        },
+        {
+          "role": "confidentiality",
+          "all": [
+            "strict contractual confidentiality"
+          ],
+          "expected_ordinal": 199
+        }
+      ]
+    },
+    {
+      "source": "google-us-privacy-20261210",
+      "id": "p261210-export-delete",
+      "primary_context": "supplemental substantive text",
+      "min": 202,
+      "max": 208,
+      "support": [
+        {
+          "role": "export_content",
+          "all": [
+            "export a copy"
+          ],
+          "expected_ordinal": 202
+        },
+        {
+          "role": "service_content",
+          "all": [
+            "delete your content"
+          ],
+          "expected_ordinal": 205
+        },
+        {
+          "role": "activity_item",
+          "all": [
+            "specific items"
+          ],
+          "expected_ordinal": 206
+        },
+        {
+          "role": "product_deletion",
+          "all": [
+            "delete specific google products"
+          ],
+          "expected_ordinal": 207
+        },
+        {
+          "role": "account_deletion",
+          "all": [
+            "entire google account"
+          ],
+          "expected_ordinal": 208
+        }
+      ]
+    },
+    {
+      "source": "google-us-privacy-20261210",
+      "id": "p261210-policy-scope",
+      "primary_context": "supplemental substantive text",
+      "min": 267,
+      "max": 268,
+      "support": [
+        {
+          "role": "advertiser_exclusion",
+          "all": [
+            "advertise our services"
+          ],
+          "expected_ordinal": 267
+        },
+        {
+          "role": "third_party_exclusion",
+          "all": [
+            "services offered by other companies"
+          ],
+          "expected_ordinal": 268
         }
       ]
     }

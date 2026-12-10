@@ -42,9 +42,9 @@ def normCount : Nat :=
 def groupCount : Nat := grouped.length + 3
 
 set_option maxRecDepth 16384 in
-example : groupCount = 158 := by decide
+example : groupCount = 194 := by decide
 set_option maxRecDepth 16384 in
-example : normCount = 176 := by decide
+example : normCount = 212 := by decide
 
 def products : List ClauseEntry :=
   Play20261117.corpus ++ YouTube20231215.corpus ++ YouTubePaid20260211.corpus ++
@@ -68,7 +68,7 @@ def products : List ClauseEntry :=
 -- Version-inclusive totals, not unique current legal propositions.
 def currentPrivacyGroups : Nat := Privacy20261210.corpus.length
 def historicalPrivacyGroups : Nat := Privacy20261130.corpus.length + CaliforniaDisclosures.corpus.length
-example : currentPrivacyGroups = 39 := by decide
+example : currentPrivacyGroups = 75 := by decide
 example : historicalPrivacyGroups = 20 := by decide
 
 def totalGroups : Nat := groupCount + products.length
@@ -76,8 +76,8 @@ def totalNorms : Nat :=
   normCount + (products.map (fun e => e.norms.length)).foldl (· + ·) 0
 
 set_option maxRecDepth 16384 in
-example : totalGroups = 570 := by decide
+example : totalGroups = 606 := by decide
 set_option maxRecDepth 16384 in
-example : totalNorms = 588 := by decide
+example : totalNorms = 624 := by decide
 
 end Lexguard.Google.CorpusInventory

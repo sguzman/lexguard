@@ -31,4 +31,5 @@ bash scripts/test-general-expansion-registry.sh
 bash -n scripts/align-general-context.sh
 bash scripts/test-general-dom.sh
 bash scripts/check-general-tos-triage.sh
+bash scripts/check-privacy-20261210-triage.sh
 lake build

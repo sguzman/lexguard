@@ -199,6 +199,366 @@
       "id": "p261210-policy-change",
       "locator": "Changes to this policy",
       "web_source_line": 433
+    },
+    {
+      "id": "p261210-signed-in",
+      "locator": "Information Google collects",
+      "web_source_line": 70,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        54,
+        56
+      ]
+    },
+    {
+      "id": "p261210-activity-view-control",
+      "locator": "Your activity",
+      "web_source_line": 101,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        76,
+        77
+      ]
+    },
+    {
+      "id": "p261210-location-retention-settings",
+      "locator": "Your location information",
+      "web_source_line": 117,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        86,
+        86
+      ]
+    },
+    {
+      "id": "p261210-location-history",
+      "locator": "Your location information",
+      "web_source_line": 118,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        86,
+        87
+      ]
+    },
+    {
+      "id": "p261210-public-source",
+      "locator": "Information Google collects",
+      "web_source_line": 120,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        87,
+        87
+      ]
+    },
+    {
+      "id": "p261210-personalization",
+      "locator": "Provide personalized services",
+      "web_source_line": 149,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        99,
+        100
+      ]
+    },
+    {
+      "id": "p261210-ad-settings",
+      "locator": "Provide personalized services",
+      "web_source_line": 151,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        100,
+        100
+      ]
+    },
+    {
+      "id": "p261210-communication-purpose",
+      "locator": "Communicate with you",
+      "web_source_line": 167,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        108,
+        108
+      ]
+    },
+    {
+      "id": "p261210-protection-purpose",
+      "locator": "Protect Google, our users, and the public",
+      "web_source_line": 172,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        110,
+        110
+      ]
+    },
+    {
+      "id": "p261210-automated-analysis",
+      "locator": "Why Google collects data",
+      "web_source_line": 175,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        111,
+        113
+      ]
+    },
+    {
+      "id": "p261210-cross-device",
+      "locator": "Why Google collects data",
+      "web_source_line": 177,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        111,
+        113
+      ]
+    },
+    {
+      "id": "p261210-profile-visibility",
+      "locator": "Why Google collects data",
+      "web_source_line": 178,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        112,
+        113
+      ]
+    },
+    {
+      "id": "p261210-search-history",
+      "locator": "Personalization and Activity Controls",
+      "web_source_line": 201,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        125,
+        125
+      ]
+    },
+    {
+      "id": "p261210-web-app-history",
+      "locator": "Personalization and Activity Controls",
+      "web_source_line": 202,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        125,
+        128
+      ]
+    },
+    {
+      "id": "p261210-partner-history-toggle",
+      "locator": "Personalization and Activity Controls",
+      "web_source_line": 203,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        125,
+        128
+      ]
+    },
+    {
+      "id": "p261210-ad-preferences",
+      "locator": "Ad settings",
+      "web_source_line": 209,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        127,
+        127
+      ]
+    },
+    {
+      "id": "p261210-shared-endorsements",
+      "locator": "Shared endorsements",
+      "web_source_line": 224,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        133,
+        133
+      ]
+    },
+    {
+      "id": "p261210-activity-deletion",
+      "locator": "My Activity",
+      "web_source_line": 240,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        140,
+        140
+      ]
+    },
+    {
+      "id": "p261210-signed-out-controls",
+      "locator": "Your privacy controls",
+      "web_source_line": 258,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        148,
+        148
+      ]
+    },
+    {
+      "id": "p261210-inactive-account",
+      "locator": "Exporting, removing & deleting your information",
+      "web_source_line": 279,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        160,
+        163
+      ]
+    },
+    {
+      "id": "p261210-content-removal-request",
+      "locator": "Exporting, removing & deleting your information",
+      "web_source_line": 281,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        160,
+        163
+      ]
+    },
+    {
+      "id": "p261210-public-sharing",
+      "locator": "When you share your information",
+      "web_source_line": 292,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        168,
+        168
+      ]
+    },
+    {
+      "id": "p261210-external-sharing-limit",
+      "locator": "When Google shares your information",
+      "web_source_line": 296,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        171,
+        171
+      ]
+    },
+    {
+      "id": "p261210-processor-audio",
+      "locator": "For external processing",
+      "web_source_line": 311,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        183,
+        183
+      ]
+    },
+    {
+      "id": "p261210-nonidentifiable-disclosure",
+      "locator": "When Google shares your information",
+      "web_source_line": 319,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        190,
+        190
+      ]
+    },
+    {
+      "id": "p261210-risk-notice",
+      "locator": "Keeping your information secure",
+      "web_source_line": 326,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        194,
+        195
+      ]
+    },
+    {
+      "id": "p261210-retention-user-delete",
+      "locator": "Retaining your information",
+      "web_source_line": 355,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        212,
+        212
+      ]
+    },
+    {
+      "id": "p261210-retention-auto-anonymize",
+      "locator": "Retaining your information",
+      "web_source_line": 356,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        213,
+        213
+      ]
+    },
+    {
+      "id": "p261210-retention-account-lifetime",
+      "locator": "Retaining your information",
+      "web_source_line": 357,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        214,
+        214
+      ]
+    },
+    {
+      "id": "p261210-retention-longer",
+      "locator": "Retaining your information",
+      "web_source_line": 358,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        215,
+        215
+      ]
+    },
+    {
+      "id": "p261210-formal-complaints",
+      "locator": "Data transfers",
+      "web_source_line": 369,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        222,
+        222
+      ]
+    },
+    {
+      "id": "p261210-state-optout",
+      "locator": "U.S. state law requirements",
+      "web_source_line": 379,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        230,
+        230
+      ]
+    },
+    {
+      "id": "p261210-optional-biometric",
+      "locator": "Categories of information we collect",
+      "web_source_line": 393,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        237,
+        248
+      ]
+    },
+    {
+      "id": "p261210-optional-health",
+      "locator": "Categories of information we collect",
+      "web_source_line": 400,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        237,
+        248
+      ]
+    },
+    {
+      "id": "p261210-public-ai-training",
+      "locator": "Business purposes for which information may be used or disclosed",
+      "web_source_line": 410,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        250,
+        256
+      ]
+    },
+    {
+      "id": "p261210-policy-archive",
+      "locator": "Changes to this policy",
+      "web_source_line": 433,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        270,
+        270
+      ]
     }
   ],
   "historical_source_id": "google-us-privacy",
