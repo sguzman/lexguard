@@ -1,0 +1,5 @@
+# General expansion refinement
+
+Run 48669491777: 49/55 unique, four ambiguous, two missing. Privacy 36/39; ToS 13/16. CI 48669491906 passed. Original results preserved. Official current sources reopened December 10, 2026: https://policies.google.com/terms?hl=en-US lines 47–111 and https://policies.google.com/privacy?hl=en-US lines 76, 90–98, 136–145, 310, 314–318. Refine all six unresolved rules using observed candidate positions or narrower primary wording. Two missing ToS rules span introductory paragraphs and lists; matching a single paragraph cannot establish the complete proposition. Added separate context matcher with 18 proposed links across five groups; pending live validation. No source text persisted beyond short lexical anchors. Corrected ToS harm scope and separate notice qualification. No new groups or theorem counts. Prior 49 unique matches are lexical candidates, not independent semantic validation. Historical archive comparison remains incomplete. No actual violation established.
+
+Next verify new anchors and context links, expand remaining terms (abuse, content, account, software, dispute) and privacy block inventory.

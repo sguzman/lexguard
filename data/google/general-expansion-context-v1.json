@@ -1,0 +1,354 @@
+{
+  "schema_version": 1,
+  "scope": "additional candidate passages, not independently validated",
+  "sources": [
+    {
+      "source": "google-us-privacy-20261210",
+      "text_sha256": "d801489bef7406b982df866101f8c68a763c1bc6207397b6510c48f49f8ab71d",
+      "rules": [
+        {
+          "id": "p261210-activity--search",
+          "all": [
+            "terms you search for"
+          ],
+          "min": 66,
+          "max": 75,
+          "exact": false
+        },
+        {
+          "id": "p261210-activity--media",
+          "all": [
+            "media",
+            "images",
+            "audio"
+          ],
+          "min": 66,
+          "max": 75,
+          "exact": false
+        },
+        {
+          "id": "p261210-activity--purchase",
+          "all": [
+            "purchase activity"
+          ],
+          "min": 66,
+          "max": 75,
+          "exact": false
+        },
+        {
+          "id": "p261210-activity--communication",
+          "all": [
+            "people with whom you communicate"
+          ],
+          "min": 66,
+          "max": 75,
+          "exact": false
+        },
+        {
+          "id": "p261210-activity--partner_activity",
+          "all": [
+            "activity on third-party sites"
+          ],
+          "min": 66,
+          "max": 75,
+          "exact": false
+        },
+        {
+          "id": "p261210-activity--synced_history",
+          "all": [
+            "chrome browsing history"
+          ],
+          "min": 66,
+          "max": 75,
+          "exact": false
+        },
+        {
+          "id": "p261210-service-purpose--maintenance_improvement",
+          "all": [
+            "working as intended",
+            "improvements"
+          ],
+          "min": 93,
+          "max": 98,
+          "exact": false
+        },
+        {
+          "id": "p261210-service-purpose--development",
+          "all": [
+            "existing services",
+            "develop new ones"
+          ],
+          "min": 93,
+          "max": 98,
+          "exact": false
+        },
+        {
+          "id": "p261210-legal-disclosure--legal_process",
+          "all": [
+            "enforceable governmental request"
+          ],
+          "min": 185,
+          "max": 189,
+          "exact": false
+        },
+        {
+          "id": "p261210-legal-disclosure--enforcement",
+          "all": [
+            "enforce applicable terms"
+          ],
+          "min": 185,
+          "max": 189,
+          "exact": false
+        },
+        {
+          "id": "p261210-legal-disclosure--fraud_security",
+          "all": [
+            "fraud",
+            "technical issues"
+          ],
+          "min": 185,
+          "max": 189,
+          "exact": false
+        },
+        {
+          "id": "p261210-legal-disclosure--safety",
+          "all": [
+            "protect against harm",
+            "property"
+          ],
+          "min": 185,
+          "max": 189,
+          "exact": false
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "text_sha256": "433a2de0baa8bd14120ace54991e573669dc3ce9a32b003220940e3b217615d8",
+      "rules": [
+        {
+          "id": "tos-service-scope--scope_apps",
+          "all": [
+            "apps and sites"
+          ],
+          "min": 58,
+          "max": 66,
+          "exact": false
+        },
+        {
+          "id": "tos-service-scope--scope_platforms",
+          "all": [
+            "platforms",
+            "google shopping"
+          ],
+          "min": 58,
+          "max": 66,
+          "exact": false
+        },
+        {
+          "id": "tos-service-scope--scope_integrations",
+          "all": [
+            "integrated services"
+          ],
+          "min": 58,
+          "max": 66,
+          "exact": false
+        },
+        {
+          "id": "tos-service-scope--scope_devices",
+          "all": [
+            "devices",
+            "google nest"
+          ],
+          "min": 58,
+          "max": 66,
+          "exact": false
+        },
+        {
+          "id": "tos-extra-terms--general_terms",
+          "all": [
+            "these terms"
+          ],
+          "min": 68,
+          "max": 73,
+          "exact": true
+        },
+        {
+          "id": "tos-extra-terms--additional_terms",
+          "all": [
+            "service-specific additional terms",
+            "additional age requirements"
+          ],
+          "min": 68,
+          "max": 73,
+          "exact": false
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "source": "google-us-tos",
+      "id": "tos-service-scope",
+      "primary_context": "service scope introduction",
+      "support": [
+        {
+          "role": "scope_apps",
+          "all": [
+            "apps and sites"
+          ]
+        },
+        {
+          "role": "scope_platforms",
+          "all": [
+            "platforms",
+            "google shopping"
+          ]
+        },
+        {
+          "role": "scope_integrations",
+          "all": [
+            "integrated services"
+          ]
+        },
+        {
+          "role": "scope_devices",
+          "all": [
+            "devices",
+            "google nest"
+          ]
+        }
+      ],
+      "min": 58,
+      "max": 66
+    },
+    {
+      "source": "google-us-tos",
+      "id": "tos-extra-terms",
+      "primary_context": "conditional permission introduction",
+      "support": [
+        {
+          "role": "general_terms",
+          "all": [
+            "these terms"
+          ],
+          "exact": true
+        },
+        {
+          "role": "additional_terms",
+          "all": [
+            "service-specific additional terms",
+            "additional age requirements"
+          ]
+        }
+      ],
+      "min": 68,
+      "max": 73
+    },
+    {
+      "source": "google-us-privacy-20261210",
+      "id": "p261210-activity",
+      "primary_context": "activity collection introduction",
+      "support": [
+        {
+          "role": "search",
+          "all": [
+            "terms you search for"
+          ]
+        },
+        {
+          "role": "media",
+          "all": [
+            "media",
+            "images",
+            "audio"
+          ]
+        },
+        {
+          "role": "purchase",
+          "all": [
+            "purchase activity"
+          ]
+        },
+        {
+          "role": "communication",
+          "all": [
+            "people with whom you communicate"
+          ]
+        },
+        {
+          "role": "partner_activity",
+          "all": [
+            "activity on third-party sites"
+          ]
+        },
+        {
+          "role": "synced_history",
+          "all": [
+            "chrome browsing history"
+          ]
+        }
+      ],
+      "min": 66,
+      "max": 75
+    },
+    {
+      "source": "google-us-privacy-20261210",
+      "id": "p261210-service-purpose",
+      "primary_context": "service delivery",
+      "support": [
+        {
+          "role": "maintenance_improvement",
+          "all": [
+            "working as intended",
+            "improvements"
+          ]
+        },
+        {
+          "role": "development",
+          "all": [
+            "existing services",
+            "develop new ones"
+          ]
+        }
+      ],
+      "min": 93,
+      "max": 98
+    },
+    {
+      "source": "google-us-privacy-20261210",
+      "id": "p261210-legal-disclosure",
+      "primary_context": "good faith threshold",
+      "support": [
+        {
+          "role": "legal_process",
+          "all": [
+            "enforceable governmental request"
+          ]
+        },
+        {
+          "role": "enforcement",
+          "all": [
+            "enforce applicable terms"
+          ]
+        },
+        {
+          "role": "fraud_security",
+          "all": [
+            "fraud",
+            "technical issues"
+          ]
+        },
+        {
+          "role": "safety",
+          "all": [
+            "protect against harm",
+            "property"
+          ]
+        }
+      ],
+      "min": 185,
+      "max": 189
+    }
+  ]
+}

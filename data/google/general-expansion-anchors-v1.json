@@ -23,8 +23,9 @@
             "receive",
             "content"
           ],
-          "min": 1,
-          "max": 300
+          "min": 58,
+          "max": 60,
+          "refinement": "Collection of created/uploaded/received content, not later state disclosure summary."
         },
         {
           "id": "p261210-signed-out",
@@ -62,8 +63,9 @@
             "recommend",
             "youtube"
           ],
-          "min": 1,
-          "max": 300
+          "min": 65,
+          "max": 67,
+          "refinement": "Collection introduction rather than history settings; category list separately needed."
         },
         {
           "id": "p261210-communications",
@@ -233,8 +235,9 @@
             "confidentiality",
             "trusted businesses"
           ],
-          "min": 1,
-          "max": 300
+          "min": 182,
+          "max": 184,
+          "refinement": "External processing section rather than state-law recipient recap."
         },
         {
           "id": "p261210-legal-disclosure",
@@ -425,8 +428,9 @@
           "all": [
             "additional age requirements"
           ],
-          "min": 1,
-          "max": 100
+          "min": 54,
+          "max": 54,
+          "refinement": "Age requirements paragraph rather than later additional-terms list item."
         },
         {
           "id": "tos-affiliate-definition",
@@ -451,11 +455,12 @@
         {
           "id": "tos-service-scope",
           "all": [
-            "broad range",
+            "broad range of services",
             "subject to these terms"
           ],
-          "min": 1,
-          "max": 100
+          "min": 58,
+          "max": 66,
+          "refinement": "Introductory paragraph; four following list items required for scope categories."
         },
         {
           "id": "tos-service-modification",
@@ -479,12 +484,12 @@
         {
           "id": "tos-extra-terms",
           "all": [
-            "permission",
-            "continues",
-            "comply"
+            "permission we give",
+            "continues as long"
           ],
-          "min": 1,
-          "max": 100
+          "min": 68,
+          "max": 73,
+          "refinement": "Conditional permission introduction; two following list items needed."
         },
         {
           "id": "tos-privacy-application",

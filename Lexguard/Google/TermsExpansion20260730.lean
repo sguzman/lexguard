@@ -12,14 +12,14 @@ def corpus : List ClauseEntry :=
   , Content20260730.entry "tos-affiliate-definition" "Your relationship with Google" [(.definition, "Google", "Google LLC and affiliates within defined usage", [], [])]
   , Content20260730.entry "tos-access-permission" "Your relationship with Google" [(.permission, "User", "Access and use services", ["Compliance with terms"], [])]
   , Content20260730.entry "tos-service-scope" "Provide a broad range of useful services" [(.definition, "Services", "Apps, platforms, integrations and devices", [], [])]
-  , Content20260730.entry "tos-service-modification" "Develop, improve, and update Google services" [(.power, "Google", "Add or remove functionality, alter limits, introduce or discontinue services", [], ["Separate notice commitment"])]
+  , Content20260730.entry "tos-service-modification" "Develop, improve, and update Google services" [(.power, "Google", "Add or remove functionality, alter limits, introduce or discontinue services subject to the separate notice commitment", [], [])]
   , Content20260730.entry "tos-auto-updates" "Develop, improve, and update Google services" [(.representation, "Google", "Software may update automatically; controls vary by service", [], [])]
   , Content20260730.entry "tos-extra-terms" "Follow these terms and service-specific additional terms" [(.duty, "User", "Comply with general and applicable additional terms", [], [])]
   , Content20260730.entry "tos-privacy-application" "Follow these terms and service-specific additional terms" [(.effect, "User", "Privacy policy applies to service use", [], [])]
   , Content20260730.entry "tos-service-ip" "Follow these terms and service-specific additional terms" [(.effect, "Google", "Retain service intellectual property rights", [], [])]
   , Content20260730.entry "tos-law-compliance" "Respect others" [(.duty, "User", "Comply with applicable law", [], [])]
   , Content20260730.entry "tos-rights-respect" "Respect others" [(.duty, "User", "Respect others' rights", [], [])]
-  , Content20260730.entry "tos-harm" "Respect others" [(.prohibition, "User", "Harm or abuse, threaten or encourage harm or abuse", [], [])] ]
+  , Content20260730.entry "tos-harm" "Respect others" [(.prohibition, "User", "Harm or abuse others or oneself, threaten or encourage such conduct", [], [])] ]
 
 example : corpus.length = 16 := by decide
 

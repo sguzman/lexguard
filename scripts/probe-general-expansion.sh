@@ -16,3 +16,4 @@ if [[ "$id" == google-us-privacy-20261210 ]]; then
 fi
 bash scripts/align-product.sh "$dir" data/google/general-expansion-anchors-v1.json | tee "$out/anchors.jsonl"
 jq -cn --slurpfile a "$out/anchors.jsonl" '{type:"general_expansion_summary",count:($a|length),statuses:($a|group_by(.status)|map({key:.[0].status,value:length})|from_entries)}'
+bash scripts/align-general-context.sh "$dir" | tee "$out/context-anchors.jsonl"
