@@ -19,4 +19,6 @@ bash scripts/test-align-refined.sh
 bash -n scripts/probe-product.sh
 bash -n scripts/align-product.sh
 bash scripts/test-align-product.sh
+bash -n scripts/align-youtube-addenda.sh
+bash scripts/test-align-youtube-addenda.sh
 lake build

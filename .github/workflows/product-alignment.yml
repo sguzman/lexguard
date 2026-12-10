@@ -6,6 +6,9 @@ on:
     paths:
       - '.github/workflows/product-alignment.yml'
       - 'scripts/align-product.sh'
+      - 'scripts/align-youtube-addenda.sh'
+      - 'scripts/probe-product.sh'
+      - 'data/google/youtube-addendum-anchors.json'
       - 'data/google/product-anchors-pilot.json'
 permissions:
   contents: read

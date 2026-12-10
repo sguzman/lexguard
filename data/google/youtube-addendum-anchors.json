@@ -1,0 +1,777 @@
+{
+  "schema_version": 1,
+  "source": "youtube-paid-us",
+  "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+  "products": [
+    {
+      "id": "YouTubeTV",
+      "heading": "Additional Terms for YouTube TV"
+    },
+    {
+      "id": "Primetime",
+      "heading": "Additional Terms for YouTube Primetime Channels"
+    },
+    {
+      "id": "SundayTicket",
+      "heading": "Additional Terms for NFL Sunday Ticket on YouTube"
+    },
+    {
+      "id": "Premium",
+      "heading": "Additional Terms for YouTube Premium, YouTube Music Premium and YouTube Premium Lite (and accepted payment methods)"
+    }
+  ],
+  "rules": [
+    {
+      "id": "st-priority",
+      "product": "SundayTicket",
+      "section": "2",
+      "all": [
+        "precedence"
+      ]
+    },
+    {
+      "id": "st-age",
+      "product": "SundayTicket",
+      "section": "2",
+      "all": [
+        "18 years"
+      ]
+    },
+    {
+      "id": "st-blackout",
+      "product": "SundayTicket",
+      "section": "3",
+      "all": [
+        "blackout"
+      ]
+    },
+    {
+      "id": "st-purchase",
+      "product": "SundayTicket",
+      "section": "4",
+      "all": [
+        "one-time purchase"
+      ]
+    },
+    {
+      "id": "st-tv-access",
+      "product": "SundayTicket",
+      "section": "4.2",
+      "all": [
+        "restart"
+      ]
+    },
+    {
+      "id": "st-primetime",
+      "product": "SundayTicket",
+      "section": "4.3",
+      "all": [
+        "not required"
+      ]
+    },
+    {
+      "id": "st-location",
+      "product": "SundayTicket",
+      "section": "5",
+      "all": [
+        "good faith"
+      ]
+    },
+    {
+      "id": "st-student",
+      "product": "SundayTicket",
+      "section": "6",
+      "all": [
+        "paid for in full"
+      ]
+    },
+    {
+      "id": "st-student-check",
+      "product": "SundayTicket",
+      "section": "6.1",
+      "all": [
+        "re-verify"
+      ]
+    },
+    {
+      "id": "st-student-limit",
+      "product": "SundayTicket",
+      "section": "6.2",
+      "all": [
+        "family group"
+      ]
+    },
+    {
+      "id": "st-refund",
+      "product": "SundayTicket",
+      "section": "7",
+      "all": [
+        "non-refundable"
+      ]
+    },
+    {
+      "id": "st-cancel",
+      "product": "SundayTicket",
+      "section": "8",
+      "all": [
+        "cancel the renewal"
+      ]
+    },
+    {
+      "id": "st-installment-priority",
+      "product": "SundayTicket",
+      "section": "9",
+      "all": [
+        "separate retail installment agreement"
+      ]
+    },
+    {
+      "id": "st-address",
+      "product": "SundayTicket",
+      "section": "9.1",
+      "all": [
+        "address changes"
+      ]
+    },
+    {
+      "id": "st-account-deletion",
+      "product": "SundayTicket",
+      "section": "9.1",
+      "all": [
+        "delete your google"
+      ]
+    },
+    {
+      "id": "st-installment",
+      "product": "SundayTicket",
+      "section": "9.2",
+      "all": [
+        "first payment"
+      ]
+    },
+    {
+      "id": "st-noncancel",
+      "product": "SundayTicket",
+      "section": "9.2",
+      "all": [
+        "cannot be cancelled or refunded"
+      ]
+    },
+    {
+      "id": "st-bank-dispute",
+      "product": "SundayTicket",
+      "section": "9.2",
+      "all": [
+        "dispute any of the installment"
+      ]
+    },
+    {
+      "id": "st-late",
+      "product": "SundayTicket",
+      "section": "9.2",
+      "all": [
+        "late or partial"
+      ]
+    },
+    {
+      "id": "st-method",
+      "product": "SundayTicket",
+      "section": "9.3",
+      "all": [
+        "including credit card"
+      ]
+    },
+    {
+      "id": "st-method-timing",
+      "product": "SundayTicket",
+      "section": "9.3",
+      "all": [
+        "at least one day"
+      ]
+    },
+    {
+      "id": "st-retry",
+      "product": "SundayTicket",
+      "section": "9.4",
+      "all": [
+        "re-submit"
+      ]
+    },
+    {
+      "id": "st-alternate",
+      "product": "SundayTicket",
+      "section": "9.4",
+      "all": [
+        "alternative payment method"
+      ]
+    },
+    {
+      "id": "st-default",
+      "product": "SundayTicket",
+      "section": "9.4",
+      "all": [
+        "formal notice"
+      ]
+    },
+    {
+      "id": "st-suspend",
+      "product": "SundayTicket",
+      "section": "9.4",
+      "all": [
+        "payment grace period"
+      ]
+    },
+    {
+      "id": "st-future-plan",
+      "product": "SundayTicket",
+      "section": "9.4",
+      "all": [
+        "future nfl seasons"
+      ]
+    },
+    {
+      "id": "st-collection",
+      "product": "SundayTicket",
+      "section": "9.4",
+      "all": [
+        "collection agency"
+      ]
+    },
+    {
+      "id": "st-fees",
+      "product": "SundayTicket",
+      "section": "9.5",
+      "all": [
+        "finance or interest"
+      ]
+    },
+    {
+      "id": "st-account-info",
+      "product": "SundayTicket",
+      "section": "9.6",
+      "all": [
+        "number of payments remaining"
+      ]
+    },
+    {
+      "id": "st-holder",
+      "product": "SundayTicket",
+      "section": "9.7",
+      "all": [
+        "holder of this consumer credit"
+      ]
+    },
+    {
+      "id": "st-price",
+      "product": "SundayTicket",
+      "section": "10.2",
+      "all": [
+        "reasonable notice"
+      ]
+    },
+    {
+      "id": "st-amend",
+      "product": "SundayTicket",
+      "section": "10.3",
+      "all": [
+        "reasonable advance notice"
+      ]
+    },
+    {
+      "id": "st-arbitration",
+      "product": "SundayTicket",
+      "section": "11.1",
+      "all": [
+        "binding arbitration"
+      ]
+    },
+    {
+      "id": "st-small-claims",
+      "product": "SundayTicket",
+      "section": "11.2",
+      "all": [
+        "small claims court"
+      ]
+    },
+    {
+      "id": "st-ip",
+      "product": "SundayTicket",
+      "section": "11.2",
+      "all": [
+        "intellectual property rights infringement"
+      ]
+    },
+    {
+      "id": "st-military",
+      "product": "SundayTicket",
+      "section": "11.2",
+      "all": [
+        "covered borrower"
+      ]
+    },
+    {
+      "id": "st-aaa",
+      "product": "SundayTicket",
+      "section": "11.3",
+      "all": [
+        "consumer arbitration rules"
+      ]
+    },
+    {
+      "id": "st-notice",
+      "product": "SundayTicket",
+      "section": "11.4",
+      "all": [
+        "60 days"
+      ]
+    },
+    {
+      "id": "st-settlement",
+      "product": "SundayTicket",
+      "section": "11.4",
+      "all": [
+        "settlement offer"
+      ]
+    },
+    {
+      "id": "st-fees-award",
+      "product": "SundayTicket",
+      "section": "11.4",
+      "all": [
+        "reasonable attorney"
+      ]
+    },
+    {
+      "id": "st-filing",
+      "product": "SundayTicket",
+      "section": "11.5",
+      "all": [
+        "reimburse"
+      ]
+    },
+    {
+      "id": "st-venue",
+      "product": "SundayTicket",
+      "section": "11.5",
+      "all": [
+        "current address"
+      ]
+    },
+    {
+      "id": "st-class",
+      "product": "SundayTicket",
+      "section": "11.6",
+      "all": [
+        "class action"
+      ]
+    },
+    {
+      "id": "st-injunction",
+      "product": "SundayTicket",
+      "section": "11.6",
+      "all": [
+        "injunctive relief only"
+      ]
+    },
+    {
+      "id": "st-severance",
+      "product": "SundayTicket",
+      "section": "11.6",
+      "all": [
+        "severed from the arbitration"
+      ]
+    },
+    {
+      "id": "st-batch",
+      "product": "SundayTicket",
+      "section": "11.7",
+      "all": [
+        "batches of 50"
+      ]
+    },
+    {
+      "id": "st-gateway",
+      "product": "SundayTicket",
+      "section": "11.8",
+      "all": [
+        "only a court may decide"
+      ]
+    },
+    {
+      "id": "st-confidential",
+      "product": "SundayTicket",
+      "section": "11.9",
+      "all": [
+        "trade secrets"
+      ]
+    },
+    {
+      "id": "st-forum",
+      "product": "SundayTicket",
+      "section": "11.10",
+      "all": [
+        "laws of the state of california"
+      ]
+    },
+    {
+      "id": "tv-fee",
+      "product": "YouTubeTV",
+      "section": "4",
+      "all": [
+        "selected plan"
+      ]
+    },
+    {
+      "id": "tv-instrument",
+      "product": "YouTubeTV",
+      "section": "4",
+      "all": [
+        "valid payment instrument"
+      ]
+    },
+    {
+      "id": "tv-promo",
+      "product": "YouTubeTV",
+      "section": "5",
+      "all": [
+        "full price"
+      ]
+    },
+    {
+      "id": "tv-household",
+      "product": "YouTubeTV",
+      "section": "6",
+      "all": [
+        "same household"
+      ]
+    },
+    {
+      "id": "tv-recording",
+      "product": "YouTubeTV",
+      "section": "6",
+      "all": [
+        "share their recordings"
+      ]
+    },
+    {
+      "id": "tv-streams",
+      "product": "YouTubeTV",
+      "section": "6",
+      "all": [
+        "3 concurrent streams"
+      ]
+    },
+    {
+      "id": "tv-devices",
+      "product": "YouTubeTV",
+      "section": "6",
+      "all": [
+        "10 devices"
+      ]
+    },
+    {
+      "id": "tv-ownership",
+      "product": "YouTubeTV",
+      "section": "7",
+      "all": [
+        "proprietary rights"
+      ]
+    },
+    {
+      "id": "tv-aggregated",
+      "product": "YouTubeTV",
+      "section": "8",
+      "all": [
+        "aggregated data"
+      ]
+    },
+    {
+      "id": "tv-location",
+      "product": "YouTubeTV",
+      "section": "8",
+      "all": [
+        "billing address"
+      ]
+    },
+    {
+      "id": "tv-usage",
+      "product": "YouTubeTV",
+      "section": "8",
+      "all": [
+        "usage patterns"
+      ]
+    },
+    {
+      "id": "tv-accounts",
+      "product": "YouTubeTV",
+      "section": "8",
+      "all": [
+        "linked to other accounts"
+      ]
+    },
+    {
+      "id": "tv-marketing",
+      "product": "YouTubeTV",
+      "section": "8",
+      "all": [
+        "marketing campaign"
+      ]
+    },
+    {
+      "id": "pt-accessibility",
+      "product": "Primetime",
+      "section": "3",
+      "all": [
+        "closed captioning"
+      ]
+    },
+    {
+      "id": "pt-quality",
+      "product": "Primetime",
+      "section": "3",
+      "all": [
+        "essential data"
+      ]
+    },
+    {
+      "id": "pt-suspend",
+      "product": "Primetime",
+      "section": "3",
+      "all": [
+        "may be suspended"
+      ]
+    },
+    {
+      "id": "pt-playback",
+      "product": "Primetime",
+      "section": "3",
+      "all": [
+        "non-commercial use"
+      ]
+    },
+    {
+      "id": "pt-separate",
+      "product": "Primetime",
+      "section": "3",
+      "all": [
+        "independently"
+      ]
+    },
+    {
+      "id": "pt-bundle",
+      "product": "Primetime",
+      "section": "3",
+      "all": [
+        "in its entirety"
+      ]
+    },
+    {
+      "id": "pt-devices",
+      "product": "Primetime",
+      "section": "4",
+      "all": [
+        "device limitation"
+      ]
+    },
+    {
+      "id": "pt-renewal",
+      "product": "Primetime",
+      "section": "5",
+      "all": [
+        "auto renews"
+      ]
+    },
+    {
+      "id": "pt-ads",
+      "product": "Primetime",
+      "section": "6",
+      "all": [
+        "premium members"
+      ]
+    },
+    {
+      "id": "pt-ownership",
+      "product": "Primetime",
+      "section": "7",
+      "all": [
+        "proprietary rights"
+      ]
+    },
+    {
+      "id": "pt-aggregated",
+      "product": "Primetime",
+      "section": "8",
+      "all": [
+        "aggregated data"
+      ]
+    },
+    {
+      "id": "pt-location",
+      "product": "Primetime",
+      "section": "8",
+      "all": [
+        "location detection"
+      ]
+    },
+    {
+      "id": "pt-usage",
+      "product": "Primetime",
+      "section": "8",
+      "all": [
+        "usage patterns"
+      ]
+    },
+    {
+      "id": "pt-selection",
+      "product": "Primetime",
+      "section": "8",
+      "all": [
+        "unless specifically authorized"
+      ]
+    },
+    {
+      "id": "pt-patch",
+      "product": "Primetime",
+      "section": "8",
+      "all": [
+        "security patches"
+      ]
+    },
+    {
+      "id": "pt-measurement",
+      "product": "Primetime",
+      "section": "9",
+      "all": [
+        "third-party measurement software"
+      ]
+    },
+    {
+      "id": "premium-priority",
+      "product": "Premium",
+      "section": "1",
+      "all": [
+        "take precedence"
+      ]
+    },
+    {
+      "id": "premium-account",
+      "product": "Premium",
+      "section": "2",
+      "all": [
+        "active google account"
+      ]
+    },
+    {
+      "id": "premium-location",
+      "product": "Premium",
+      "section": "3",
+      "all": [
+        "predominantly outside"
+      ]
+    },
+    {
+      "id": "premium-individual",
+      "product": "Premium",
+      "section": "4.1",
+      "all": [
+        "multiple users"
+      ]
+    },
+    {
+      "id": "premium-family",
+      "product": "Premium",
+      "section": "4.2",
+      "all": [
+        "same household"
+      ]
+    },
+    {
+      "id": "premium-student",
+      "product": "Premium",
+      "section": "4.3",
+      "all": [
+        "up to 4 years"
+      ]
+    },
+    {
+      "id": "premium-prepaid",
+      "product": "Premium",
+      "section": "4.4",
+      "all": [
+        "24 months"
+      ]
+    },
+    {
+      "id": "premium-prepaid-refund",
+      "product": "Premium",
+      "section": "4.4",
+      "all": [
+        "no partial refunds"
+      ]
+    },
+    {
+      "id": "premium-trial",
+      "product": "Premium",
+      "section": "5",
+      "all": [
+        "per payment method"
+      ]
+    },
+    {
+      "id": "premium-promo",
+      "product": "Premium",
+      "section": "6",
+      "all": [
+        "full price"
+      ]
+    },
+    {
+      "id": "premium-experimental",
+      "product": "Premium",
+      "section": "7",
+      "all": [
+        "experimental"
+      ]
+    },
+    {
+      "id": "premium-live-ads",
+      "product": "Premium",
+      "section": "7",
+      "all": [
+        "live events"
+      ]
+    },
+    {
+      "id": "premium-method",
+      "product": "Premium",
+      "section": "8",
+      "all": [
+        "accepted payment method"
+      ]
+    },
+    {
+      "id": "premium-renewal",
+      "product": "Premium",
+      "section": "8",
+      "all": [
+        "every billing period"
+      ]
+    },
+    {
+      "id": "premium-suspension",
+      "product": "Premium",
+      "section": "9",
+      "all": [
+        "restrict, pause"
+      ]
+    },
+    {
+      "id": "premium-cancel",
+      "product": "Premium",
+      "section": "9",
+      "all": [
+        "immediately"
+      ]
+    }
+  ]
+}

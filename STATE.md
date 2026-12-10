@@ -3,10 +3,10 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48445885145 passed at dd9f4ed: Rust/shell/Lean checks, 58 Lean build jobs; 388 groups, 406 norms, 161 named theorems (prior 153 + 8).
-- 37 structurally validated statutory links (32 authorities); product alignment 48444629204: 92/92 unique candidates; 37 general unique candidates. All 15 product captures pass. Mechanical alignment is not semantic validation.
+- CI 48451277235 passed at f581783; 388 groups, 406 norms, 173 named theorems (161 + 12).
+- 37 structurally validated statutory links (32 authorities); nine separately reviewed regulatory mappings not upstream validated.
+- Product alignment 48444629204: 92/92 unique candidates; 37 general unique candidates. All 15 product captures pass. Mechanical alignment is not semantic validation.
 ## New
-- Nine primary-source authority mappings in separate regulatory registry; not counted as structurally validated upstream links.
-- Twelve additional Lean cases pending CI. Separate MLA threshold, borrower timing, creditor, exclusions, dispute scope and compelled arbitration. Public product documentation distinguishes season debt from month-to-month subscription and describes early payoff; actual checkout and dispute handling remain unverified.
+- 94 addendum rules tied to pinned text hash and product boundaries, with declared section metadata. Synthetic isolation, stale snapshot and registry coverage tests wired into CI; live results pending. Section numbers not yet mechanically enforced.
 ## Next
-Verify new CI; addendum-specific passage alignment for 94 selected groups; full general triage; upstream statutory mapping as supported and independent semantic validation. No actual violation established. No human action required.
+Retrieve new CI and live alignment results; resolve ambiguity/missing candidates and verify section and semantic adequacy; full general triage and independent validation. Actual payment practices remain unverified. No actual violation established. No human action required.

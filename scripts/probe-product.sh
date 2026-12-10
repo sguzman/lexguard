@@ -33,3 +33,8 @@ if jq -e --arg id "$id" '.sources | any(.source==$id)' data/google/product-ancho
   bash scripts/align-product.sh "$dir" > "$out/anchors.jsonl"
   cat "$out/anchors.jsonl"
 fi
+
+if [[ "$id" == youtube-paid-us ]]; then
+  bash scripts/align-youtube-addenda.sh "$dir" > "$out/addendum-anchors.jsonl"
+  cat "$out/addendum-anchors.jsonl"
+fi
