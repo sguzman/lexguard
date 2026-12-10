@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "source": "google-us-tos",
+  "text_sha256": "433a2de0baa8bd14120ace54991e573669dc3ce9a32b003220940e3b217615d8",
+  "main_sha256": "008ca625278aa947021fa3e00f15bc734db34ba387f4cc2a7e7f232cfa089d50",
+  "rules": [
+    {
+      "id": "tos-service-scope",
+      "all": [
+        "broad range of services",
+        "subject to these terms"
+      ],
+      "line": 77
+    },
+    {
+      "id": "tos-extra-terms",
+      "all": [
+        "permission we give",
+        "continues as long"
+      ],
+      "line": 97
+    },
+    {
+      "id": "tos-abuse",
+      "all": [
+        "interfere",
+        "disrupt our services or systems"
+      ],
+      "line": 117
+    },
+    {
+      "id": "tos-software-license",
+      "all": [
+        "license we give you is"
+      ],
+      "line": 224
+    }
+  ],
+  "scope": "Supplemental minimal matching main DOM elements; distinct from leaf anchors. No raw text retained."
+}

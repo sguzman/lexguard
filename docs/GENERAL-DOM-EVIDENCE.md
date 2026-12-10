@@ -1,0 +1,7 @@
+# General agreement structural evidence
+
+Batch 2 alignment run 48670911137: 93/101 primary candidates unique, 7 missing, 1 ambiguous; 18/18 context unique. Privacy 39/39, ToS 54/62. Persisted immutable v3 evidence. CI 48671022648 failed specifically on CorpusInventory groupCount/normCount recursion depth, after TermsExpansion compiled. Scoped recursion budget increased, no assertion removed. New build pending.
+
+Official US July 30 2026 ToS reopened December 10: https://policies.google.com/terms?hl=en-US lines 77, 97, 117, 214, 217, 224–229, 293, 298. Four failed leaf rules revised using wording and neighboring block positions. Four missing introduction rules get a separate DOM matcher, tied to the verified main and segmented hashes, with smallest matching element, XPath and content digest; no raw full text retained. Candidate results remain unreviewed; a matched DOM element may contain subordinate content and is not equivalent to a leaf anchor. Five software license context links added. Historical leaf failures remain visible; do not count DOM candidates as unique leaf matches.
+
+New block inventory covers both current general sources, distinguishing heading candidates, uniquely linked, ambiguously linked and unmapped leaf blocks; this is an accounting aid, not exhaustive legal coverage. Fixture tests added for omitted parent text, ambiguity, stale snapshots and unanchored block accounting. Live and fixture results pending. Full historical comparison, incorporated dependencies and independent review still open. No actual legal violation established.

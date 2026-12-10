@@ -6,6 +6,11 @@ on:
     paths:
       - '.github/workflows/general-expansion-alignment.yml'
       - 'scripts/probe-general-expansion.sh'
+      - 'scripts/align-general-context.sh'
+      - 'scripts/align-general-dom.sh'
+      - 'scripts/inventory-general-expansion.sh'
+      - 'data/google/general-expansion-context-v1.json'
+      - 'data/google/general-tos-dom-anchors-v1.json'
       - 'scripts/align-product.sh'
       - 'scripts/check-visible-version.sh'
       - 'data/google/general-expansion-anchors-v1.json'

@@ -182,6 +182,52 @@
           "min": 68,
           "max": 73,
           "exact": false
+        },
+        {
+          "id": "tos-software-license--worldwide",
+          "all": [
+            "worldwide"
+          ],
+          "min": 155,
+          "max": 161,
+          "exact": false
+        },
+        {
+          "id": "tos-software-license--nonexclusive",
+          "all": [
+            "non-exclusive"
+          ],
+          "min": 155,
+          "max": 161,
+          "exact": false
+        },
+        {
+          "id": "tos-software-license--royalty_free",
+          "all": [
+            "royalty-free"
+          ],
+          "min": 155,
+          "max": 161,
+          "exact": false
+        },
+        {
+          "id": "tos-software-license--personal",
+          "all": [
+            "personal",
+            "anyone else"
+          ],
+          "min": 155,
+          "max": 161,
+          "exact": false
+        },
+        {
+          "id": "tos-software-license--nonassignable",
+          "all": [
+            "non-assignable"
+          ],
+          "min": 155,
+          "max": 161,
+          "exact": false
         }
       ]
     }
@@ -349,6 +395,46 @@
       ],
       "min": 185,
       "max": 189
+    },
+    {
+      "source": "google-us-tos",
+      "id": "tos-software-license",
+      "primary_context": "software license introduction",
+      "min": 155,
+      "max": 161,
+      "support": [
+        {
+          "role": "worldwide",
+          "all": [
+            "worldwide"
+          ]
+        },
+        {
+          "role": "nonexclusive",
+          "all": [
+            "non-exclusive"
+          ]
+        },
+        {
+          "role": "royalty_free",
+          "all": [
+            "royalty-free"
+          ]
+        },
+        {
+          "role": "personal",
+          "all": [
+            "personal",
+            "anyone else"
+          ]
+        },
+        {
+          "role": "nonassignable",
+          "all": [
+            "non-assignable"
+          ]
+        }
+      ]
     }
   ]
 }

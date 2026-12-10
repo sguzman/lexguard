@@ -460,7 +460,7 @@
           ],
           "min": 58,
           "max": 66,
-          "refinement": "Introductory paragraph; four following list items required for scope categories."
+          "refinement": "Leaf match still missing; supplemental DOM evidence attempted separately without counting it as a leaf match."
         },
         {
           "id": "tos-service-modification",
@@ -489,7 +489,7 @@
           ],
           "min": 68,
           "max": 73,
-          "refinement": "Conditional permission introduction; two following list items needed."
+          "refinement": "Leaf match still missing; supplemental DOM evidence attempted separately without counting it as a leaf match."
         },
         {
           "id": "tos-privacy-application",
@@ -545,7 +545,8 @@
             "disrupt"
           ],
           "min": 79,
-          "max": 100
+          "max": 100,
+          "refinement": "Leaf match still missing; supplemental DOM evidence attempted separately without counting it as a leaf match."
         },
         {
           "id": "tos-malware",
@@ -781,11 +782,12 @@
         {
           "id": "tos-google-content",
           "all": [
-            "google’s content",
+            "content as allowed",
             "additional terms"
           ],
-          "min": 145,
-          "max": 160
+          "min": 151,
+          "max": 151,
+          "refinement": "Official rendered wording and observed neighboring or competing block ordinals; live result pending."
         },
         {
           "id": "tos-branding",
@@ -808,10 +810,12 @@
         {
           "id": "tos-third-party-views",
           "all": [
-            "reflect google’s views"
+            "views expressed",
+            "necessarily reflect"
           ],
-          "min": 145,
-          "max": 160
+          "min": 153,
+          "max": 153,
+          "refinement": "Official rendered wording and observed neighboring or competing block ordinals; live result pending."
         },
         {
           "id": "tos-software-use",
@@ -828,7 +832,8 @@
             "license we give you"
           ],
           "min": 150,
-          "max": 165
+          "max": 165,
+          "refinement": "Leaf match still missing; supplemental DOM evidence attempted separately without counting it as a leaf match."
         },
         {
           "id": "tos-open-source-priority",
@@ -881,8 +886,9 @@
             "conflict",
             "will govern"
           ],
-          "min": 195,
-          "max": 217
+          "min": 203,
+          "max": 203,
+          "refinement": "Official rendered wording and observed neighboring or competing block ordinals; live result pending."
         },
         {
           "id": "tos-severability",
@@ -913,11 +919,12 @@
         {
           "id": "tos-amend-reject",
           "all": [
-            "don’t agree",
+            "new terms",
             "stop using"
           ],
-          "min": 195,
-          "max": 217
+          "min": 206,
+          "max": 208,
+          "refinement": "Official rendered wording and observed neighboring or competing block ordinals; live result pending."
         },
         {
           "id": "tos-close-account",

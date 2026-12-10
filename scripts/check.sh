@@ -29,4 +29,5 @@ bash -n scripts/check-visible-version.sh
 bash -n scripts/probe-general-expansion.sh
 bash scripts/test-general-expansion-registry.sh
 bash -n scripts/align-general-context.sh
+bash scripts/test-general-dom.sh
 lake build
