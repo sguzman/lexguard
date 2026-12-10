@@ -330,6 +330,46 @@
       "coverage_symbol": "UsLaw.Rules.Usc.T47.N1.c_s227",
       "role": "statutory basis; scope and consent interpreted separately",
       "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.Federal.ElectronicTransfers.authorization",
+      "jurisdiction": "federal",
+      "section": "1693e",
+      "subdivision": "a",
+      "locator": "/us/usc/t15/s1693e",
+      "coverage_symbol": "UsLaw.Rules.Usc.T15.N3.c_s1693e",
+      "role": "statutory basis; Regulation E actor and timing details separate",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.Federal.ElectronicTransfers.varyingNotice",
+      "jurisdiction": "federal",
+      "section": "1693e",
+      "subdivision": "b",
+      "locator": "/us/usc/t15/s1693e",
+      "coverage_symbol": "UsLaw.Rules.Usc.T15.N3.c_s1693e",
+      "role": "statutory basis; Regulation E actor and timing details separate",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.Federal.ElectronicTransfers.waiver",
+      "jurisdiction": "federal",
+      "section": "1693e",
+      "subdivision": "a",
+      "locator": "/us/usc/t15/s1693e",
+      "coverage_symbol": "UsLaw.Rules.Usc.T15.N3.c_s1693e",
+      "role": "underlying protected stop-payment right, not nonwaiver provision",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.Federal.ElectronicTransfers.waiver",
+      "jurisdiction": "federal",
+      "section": "1693l",
+      "subdivision": "",
+      "locator": "/us/usc/t15/s1693l",
+      "coverage_symbol": "UsLaw.Rules.Usc.T15.N3.c_s1693l",
+      "role": "statutory basis; Regulation E actor and timing details separate",
+      "status": "structurally_resolved_not_semantically_validated"
     }
   ]
 }

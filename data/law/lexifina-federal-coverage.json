@@ -88,6 +88,22 @@
       "blob_sha": "923f5a9d157af46205c8fd02da27f160799aa095",
       "norm_constructor_count": 87,
       "unread_item_markers": 0
+    },
+    {
+      "section": "1693e",
+      "path": "UsLaw/Rules/Usc/T15/N3.lean",
+      "symbol": "UsLaw.Rules.Usc.T15.N3.c_s1693e",
+      "blob_sha": "2cf8d652e1701fe30970f3111566d1a2f696ec60",
+      "norm_constructor_count": 5,
+      "unread_item_markers": 0
+    },
+    {
+      "section": "1693l",
+      "path": "UsLaw/Rules/Usc/T15/N3.lean",
+      "symbol": "UsLaw.Rules.Usc.T15.N3.c_s1693l",
+      "blob_sha": "2cf8d652e1701fe30970f3111566d1a2f696ec60",
+      "norm_constructor_count": 1,
+      "unread_item_markers": 0
     }
   ]
 }

@@ -552,6 +552,25 @@
         "j/1/C",
         "j/2"
       ]
+    },
+    {
+      "section": "1693e",
+      "path": "UsLaw/Usc/T15/S1.lean",
+      "locator": "/us/usc/t15/s1693e",
+      "blob_sha": "756a0e7e41aa4f7403e7062858828c2ee5e949bb",
+      "symbol": "UsLaw.Usc.T15.«s1693e»",
+      "subdivisions": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "section": "1693l",
+      "path": "UsLaw/Usc/T15/S1.lean",
+      "locator": "/us/usc/t15/s1693l",
+      "blob_sha": "756a0e7e41aa4f7403e7062858828c2ee5e949bb",
+      "symbol": "UsLaw.Usc.T15.«s1693l»",
+      "subdivisions": []
     }
   ]
 }

@@ -49,6 +49,15 @@
         "227"
       ],
       "prefix": "/us/usc/t47/s"
+    },
+    {
+      "path": "UsLaw/Usc/T15/S1.lean",
+      "sha": "756a0e7e41aa4f7403e7062858828c2ee5e949bb",
+      "sections": [
+        "1693e",
+        "1693l"
+      ],
+      "prefix": "/us/usc/t15/s"
     }
   ]
 }
