@@ -1,0 +1,76 @@
+{
+  "links": [
+    {
+      "model": "Lexguard.Federal.ElectronicTransfers.authorization",
+      "citation": "12 CFR 1005.10(b)",
+      "url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/10/",
+      "role": "Authentication and copy to consumer; person obtaining authorization",
+      "status": "primary_source_reviewed_not_upstream_structurally_validated",
+      "reviewed_utc": "2026-12-10"
+    },
+    {
+      "model": "Lexguard.Federal.ElectronicTransfers.waiver",
+      "citation": "12 CFR 1005.10(c)",
+      "url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/10/",
+      "role": "Underlying stop-payment right; financial institution role",
+      "status": "primary_source_reviewed_not_upstream_structurally_validated",
+      "reviewed_utc": "2026-12-10"
+    },
+    {
+      "model": "Lexguard.Federal.ElectronicTransfers.varyingNotice",
+      "citation": "12 CFR 1005.10(d)",
+      "url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/10/",
+      "role": "Variable amount notices and range option",
+      "status": "primary_source_reviewed_not_upstream_structurally_validated",
+      "reviewed_utc": "2026-12-10"
+    },
+    {
+      "model": "Lexguard.Google.SundayTicketAudit.compulsoryEFT",
+      "citation": "12 CFR 1005.10(e)(1)",
+      "url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/10/",
+      "role": "Compulsory recurring EFT for credit; exceptions including hybrid-card qualification",
+      "status": "primary_source_reviewed_not_upstream_structurally_validated",
+      "reviewed_utc": "2026-12-10"
+    },
+    {
+      "model": "Lexguard.Google.SundayTicketAudit.mlaCreditTrigger",
+      "citation": "32 CFR 232.3(f)",
+      "url": "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-M/part-232/section-232.3",
+      "role": "Finance charge or written agreement exceeding four installments; exclusions separate",
+      "status": "primary_source_reviewed_not_upstream_structurally_validated",
+      "reviewed_utc": "2026-12-10"
+    },
+    {
+      "model": "Lexguard.Google.SundayTicketAudit.mlaArbitrationAssessment",
+      "citation": "32 CFR 232.3(g),(i)",
+      "url": "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-M/part-232/section-232.3",
+      "role": "Borrower and creditor definitions; statutory former-borrower protection separately",
+      "status": "primary_source_reviewed_not_upstream_structurally_validated",
+      "reviewed_utc": "2026-12-10"
+    },
+    {
+      "model": "Lexguard.Google.SundayTicketAudit.mlaArbitrationAssessment",
+      "citation": "32 CFR 232.8(c)",
+      "url": "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-M/part-232/section-232.8",
+      "role": "Mandatory arbitration and onerous notices",
+      "status": "primary_source_reviewed_not_upstream_structurally_validated",
+      "reviewed_utc": "2026-12-10"
+    },
+    {
+      "model": "Lexguard.Google.SundayTicketAudit.mlaArbitrationAssessment",
+      "citation": "10 USC 987(e)(3),(f)(4)",
+      "url": "https://uscode.house.gov/us/usc/119-136/t10/s987/",
+      "role": "Prohibited compulsory arbitration and unenforceability including qualifying former covered borrowers",
+      "status": "primary_source_reviewed_not_upstream_structurally_validated",
+      "reviewed_utc": "2026-12-10"
+    },
+    {
+      "model": "Lexguard.Google.SundayTicketAudit.compulsoryEFT",
+      "citation": "32 CFR 232.8(e)(1)",
+      "url": "https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-M/part-232/section-232.8",
+      "role": "EFT permission subject to other laws; not an override of EFTA",
+      "status": "primary_source_reviewed_not_upstream_structurally_validated",
+      "reviewed_utc": "2026-12-10"
+    }
+  ]
+}
