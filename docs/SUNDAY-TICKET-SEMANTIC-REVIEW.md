@@ -1,0 +1,5 @@
+# Sunday Ticket initial semantic review complete (selected groups only)
+
+Official source: https://www.youtube.com/t/terms_paidservice (effective February 11 2026), reviewed December 10 2026. All 49 selected modeled groups now have text dispositions in data/google/sunday-ticket-semantic-review-v2.json. Original twelve records preserved separately. Remaining 37: seventeen refined, twenty retained as selected paraphrases. This is a single-source first pass, not independent review or complete clause inventory; omitted provisions and multi-passage support remain to be addressed. Candidate offsets and reviewed section/line ranges retained; rendered source not hash-equated to captured snapshot. No legal violation established.
+
+CI 48578779950 failed at registry ID extraction before compiling Lean because the old case-sensitive extractor omitted scopedEntry. Repaired to recognize exactly both constructors; JS equivalent comparison confirms all 94 tuples. New shell and Lean CI pending. Next review other 45 selected addendum groups and general triage.

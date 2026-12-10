@@ -1,0 +1,1037 @@
+{
+  "schema_version": 1,
+  "reviewed_utc": "2026-12-10",
+  "scope": "all 49 selected Sunday Ticket groups; first-party text review only; not exhaustive or independent",
+  "prior_review": "data/google/sunday-ticket-semantic-review-v1.json",
+  "records": [
+    {
+      "id": "st-account-deletion",
+      "section": "9.1",
+      "web_source_line_range": [
+        285,
+        285
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-179-727719addf4da471b23f2eec21a6932c64eb141289c42da4b1707601ff719389",
+        "tag": "p",
+        "ordinal": 179,
+        "sha256": "727719addf4da471b23f2eec21a6932c64eb141289c42da4b1707601ff719389",
+        "start_byte": 53893,
+        "end_byte_exclusive": 54676,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Account deletion alone was too narrow."
+    },
+    {
+      "id": "st-bank-dispute",
+      "section": "9.2",
+      "web_source_line_range": [
+        289,
+        289
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-181-8bea22478f420a71604cd70f59c30bdd0d5ff0b8c3f91fa817fdc42c72daa76c",
+        "tag": "p",
+        "ordinal": 181,
+        "sha256": "8bea22478f420a71604cd70f59c30bdd0d5ff0b8c3f91fa817fdc42c72daa76c",
+        "start_byte": 54751,
+        "end_byte_exclusive": 56188,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Prohibition is conditional; statutory nonwaiver is a separate audit."
+    },
+    {
+      "id": "st-method-timing",
+      "section": "9.3",
+      "web_source_line_range": [
+        293,
+        293
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-183-5e334347cda8d7d1341e93398f1634c206b527ebdcb9ab6478112f120e5d3edd",
+        "tag": "p",
+        "ordinal": 183,
+        "sha256": "5e334347cda8d7d1341e93398f1634c206b527ebdcb9ab6478112f120e5d3edd",
+        "start_byte": 56258,
+        "end_byte_exclusive": 56821,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Timing is conditional procedure, not universal duty."
+    },
+    {
+      "id": "st-retry",
+      "section": "9.4",
+      "web_source_line_range": [
+        295,
+        295
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-185-6d4999efd6cb32477b23d3a065ef4caea12e2f1287ebb05f35769e6898da8219",
+        "tag": "p",
+        "ordinal": 185,
+        "sha256": "6d4999efd6cb32477b23d3a065ef4caea12e2f1287ebb05f35769e6898da8219",
+        "start_byte": 56899,
+        "end_byte_exclusive": 59301,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Pre-default limitation missing."
+    },
+    {
+      "id": "st-default",
+      "section": "9.4",
+      "web_source_line_range": [
+        296,
+        296
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-185-6d4999efd6cb32477b23d3a065ef4caea12e2f1287ebb05f35769e6898da8219",
+        "tag": "p",
+        "ordinal": 185,
+        "sha256": "6d4999efd6cb32477b23d3a065ef4caea12e2f1287ebb05f35769e6898da8219",
+        "start_byte": 56899,
+        "end_byte_exclusive": 59301,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Sent notice, not proof of receipt, is the contractual condition."
+    },
+    {
+      "id": "st-future-plan",
+      "section": "9.4",
+      "web_source_line_range": [
+        297,
+        297
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-185-6d4999efd6cb32477b23d3a065ef4caea12e2f1287ebb05f35769e6898da8219",
+        "tag": "p",
+        "ordinal": 185,
+        "sha256": "6d4999efd6cb32477b23d3a065ef4caea12e2f1287ebb05f35769e6898da8219",
+        "start_byte": 56899,
+        "end_byte_exclusive": 59301,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Season-end threshold missing."
+    },
+    {
+      "id": "st-arbitration",
+      "section": "11.1",
+      "web_source_line_range": [
+        318,
+        334
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-200-cc807959e82e1442b694ca10b22d00d5b941f02c37cc778dbfb3e0a38cfcdf62",
+        "tag": "p",
+        "ordinal": 200,
+        "sha256": "cc807959e82e1442b694ca10b22d00d5b941f02c37cc778dbfb3e0a38cfcdf62",
+        "start_byte": 63169,
+        "end_byte_exclusive": 63923,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Scope and beneficiaries need multiple passages."
+    },
+    {
+      "id": "st-notice",
+      "section": "11.4",
+      "web_source_line_range": [
+        342,
+        358
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-224-447651e459bfcc62643d9ff4fab7285e4db823d20da512772c1eb27501ed2c9a",
+        "tag": "li",
+        "ordinal": 224,
+        "sha256": "447651e459bfcc62643d9ff4fab7285e4db823d20da512772c1eb27501ed2c9a",
+        "start_byte": 68153,
+        "end_byte_exclusive": 68634,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Receipt starts clock; notice content and delivery matter."
+    },
+    {
+      "id": "st-fees-award",
+      "section": "11.4",
+      "web_source_line_range": [
+        361,
+        361
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-226-34e5d8fa80852724155ff147aa1b04d1588fe3e3375b4844167c5ce5fd1eff59",
+        "tag": "li",
+        "ordinal": 226,
+        "sha256": "34e5d8fa80852724155ff147aa1b04d1588fe3e3375b4844167c5ce5fd1eff59",
+        "start_byte": 68825,
+        "end_byte_exclusive": 69138,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Comparison must use pre-appointment offer."
+    },
+    {
+      "id": "st-filing",
+      "section": "11.5",
+      "web_source_line_range": [
+        363,
+        364
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-228-ed39df230b78c9cd1b38889d954e17973da624968ba8298e5940c689fa1ec2f3",
+        "tag": "p",
+        "ordinal": 228,
+        "sha256": "ed39df230b78c9cd1b38889d954e17973da624968ba8298e5940c689fa1ec2f3",
+        "start_byte": 69202,
+        "end_byte_exclusive": 70052,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Initiation and fee-rule branches needed."
+    },
+    {
+      "id": "st-venue",
+      "section": "11.5",
+      "web_source_line_range": [
+        363,
+        364
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-228-ed39df230b78c9cd1b38889d954e17973da624968ba8298e5940c689fa1ec2f3",
+        "tag": "p",
+        "ordinal": 228,
+        "sha256": "ed39df230b78c9cd1b38889d954e17973da624968ba8298e5940c689fa1ec2f3",
+        "start_byte": 69202,
+        "end_byte_exclusive": 70052,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Amount threshold is not small-claims jurisdiction."
+    },
+    {
+      "id": "st-batch",
+      "section": "11.7",
+      "web_source_line_range": [
+        369,
+        372
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-232-2e97e68defa431e7af30acc5335c7d06b8686cbe9971ba41ead4c8b5f441b99e",
+        "tag": "p",
+        "ordinal": 232,
+        "sha256": "2e97e68defa431e7af30acc5335c7d06b8686cbe9971ba41ead4c8b5f441b99e",
+        "start_byte": 71269,
+        "end_byte_exclusive": 72720,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Coordination condition missing; process details remain separately unmodeled."
+    },
+    {
+      "id": "st-priority",
+      "section": "2",
+      "web_source_line_range": [
+        242,
+        244
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-152-74418fc6e81847a34cc85340a733cb761e24933c7387afd4778283426cc52bc4",
+        "tag": "p",
+        "ordinal": 152,
+        "sha256": "74418fc6e81847a34cc85340a733cb761e24933c7387afd4778283426cc52bc4",
+        "start_byte": 45550,
+        "end_byte_exclusive": 46387,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Include general YouTube terms in precedence."
+    },
+    {
+      "id": "st-age",
+      "section": "2",
+      "web_source_line_range": [
+        242,
+        242
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-152-74418fc6e81847a34cc85340a733cb761e24933c7387afd4778283426cc52bc4",
+        "tag": "p",
+        "ordinal": 152,
+        "sha256": "74418fc6e81847a34cc85340a733cb761e24933c7387afd4778283426cc52bc4",
+        "start_byte": 45550,
+        "end_byte_exclusive": 46387,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Age threshold is 18; purchase, not all viewing."
+    },
+    {
+      "id": "st-blackout",
+      "section": "3",
+      "web_source_line_range": [
+        246,
+        247
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-154-5847fc8fd44cc023d458b1d5e4e1e8cf69a6879ecee158ea6d5ef189e91db725",
+        "tag": "p",
+        "ordinal": 154,
+        "sha256": "5847fc8fd44cc023d458b1d5e4e1e8cf69a6879ecee158ea6d5ef189e91db725",
+        "start_byte": 46443,
+        "end_byte_exclusive": 47016,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Programming discretion is NFL's; device restrictions also apply."
+    },
+    {
+      "id": "st-purchase",
+      "section": "4",
+      "web_source_line_range": [
+        249,
+        250
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-156-3501ef201d59ba5815f5af3871ed8755bd3b4aa40eabdddb317b1c4d7b877c80",
+        "tag": "p",
+        "ordinal": 156,
+        "sha256": "3501ef201d59ba5815f5af3871ed8755bd3b4aa40eabdddb317b1c4d7b877c80",
+        "start_byte": 47077,
+        "end_byte_exclusive": 47891,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Recurring status identified at checkout; access terms follow platform."
+    },
+    {
+      "id": "st-tv-access",
+      "section": "4.2",
+      "web_source_line_range": [
+        254,
+        256
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-160-5ab0623e928242fb092894de83df6e3389d716db3d47e7a511989993e7aaad10",
+        "tag": "p",
+        "ordinal": 160,
+        "sha256": "5ab0623e928242fb092894de83df6e3389d716db3d47e7a511989993e7aaad10",
+        "start_byte": 48306,
+        "end_byte_exclusive": 48598,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Condition limited to purchase via TV; pause and cancellation affect access."
+    },
+    {
+      "id": "st-primetime",
+      "section": "4.3",
+      "web_source_line_range": [
+        257,
+        260
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-162-ffad9e8aeb1055fbfd0daeb29f7317fc6c74d5c044fa9bf57d6531361c7ddada",
+        "tag": "p",
+        "ordinal": 162,
+        "sha256": "ffad9e8aeb1055fbfd0daeb29f7317fc6c74d5c044fa9bf57d6531361c7ddada",
+        "start_byte": 48697,
+        "end_byte_exclusive": 48872,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Direct purchase lacks TV-plan requirement; NFL apps have separate terms."
+    },
+    {
+      "id": "st-location",
+      "section": "5",
+      "web_source_line_range": [
+        261,
+        263
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-165-6f72faa50e034cc0c6972fae05735a87f01fc7c1be0359727c8cd5ee7d7a1a51",
+        "tag": "p",
+        "ordinal": 165,
+        "sha256": "6f72faa50e034cc0c6972fae05735a87f01fc7c1be0359727c8cd5ee7d7a1a51",
+        "start_byte": 49371,
+        "end_byte_exclusive": 50066,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Mandatory wording for out-of-region blocking; not mere permission."
+    },
+    {
+      "id": "st-student",
+      "section": "6",
+      "web_source_line_range": [
+        264,
+        266
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-167-ddac35456408cab8f007f6e2a5217092c378755b4eab981ee69de10541f2293d",
+        "tag": "p",
+        "ordinal": 167,
+        "sha256": "ddac35456408cab8f007f6e2a5217092c378755b4eab981ee69de10541f2293d",
+        "start_byte": 50132,
+        "end_byte_exclusive": 50576,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Offer discretionary; purchase channel restricted."
+    },
+    {
+      "id": "st-student-check",
+      "section": "6.1",
+      "web_source_line_range": [
+        267,
+        269
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-169-3aac97e13d8ba820f3cd39fdfbb4f44dee39b2410a702d9bdb3216d5eb848bb2",
+        "tag": "p",
+        "ordinal": 169,
+        "sha256": "3aac97e13d8ba820f3cd39fdfbb4f44dee39b2410a702d9bdb3216d5eb848bb2",
+        "start_byte": 50624,
+        "end_byte_exclusive": 51297,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Verification includes full-time study and billing geography; foreign school branch."
+    },
+    {
+      "id": "st-student-limit",
+      "section": "6.2",
+      "web_source_line_range": [
+        270,
+        272
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-171-6a519a12a111492ba7b2fdb09a09d11771ea11617e3317112a3c0ae93cc52168",
+        "tag": "p",
+        "ordinal": 171,
+        "sha256": "6a519a12a111492ba7b2fdb09a09d11771ea11617e3317112a3c0ae93cc52168",
+        "start_byte": 51346,
+        "end_byte_exclusive": 51760,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Existing selected restrictions supported; purchase geography omitted."
+    },
+    {
+      "id": "st-refund",
+      "section": "7",
+      "web_source_line_range": [
+        273,
+        275
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-173-1b2c221a6cf6e5305ca5252a7c0dfcff6410848044fcce11ef780d8eb461ff22",
+        "tag": "p",
+        "ordinal": 173,
+        "sha256": "1b2c221a6cf6e5305ca5252a7c0dfcff6410848044fcce11ef780d8eb461ff22",
+        "start_byte": 51803,
+        "end_byte_exclusive": 52215,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Apple authorization and policy branch; statutory rights not decided."
+    },
+    {
+      "id": "st-cancel",
+      "section": "8",
+      "web_source_line_range": [
+        276,
+        278
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-175-9f763bc4a265c36b95ba05bb0465523590db5a4f9200ab4080ebc3fdb0bfc8da",
+        "tag": "p",
+        "ordinal": 175,
+        "sha256": "9f763bc4a265c36b95ba05bb0465523590db5a4f9200ab4080ebc3fdb0bfc8da",
+        "start_byte": 52279,
+        "end_byte_exclusive": 52877,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Renewal cancellation only; access lasts through season."
+    },
+    {
+      "id": "st-installment-priority",
+      "section": "9",
+      "web_source_line_range": [
+        279,
+        282
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-177-6d91b92ac30bf679b27ae392274a4d3cf1747405364afebb0c7a468f512c8a13",
+        "tag": "p",
+        "ordinal": 177,
+        "sha256": "6d91b92ac30bf679b27ae392274a4d3cf1747405364afebb0c7a468f512c8a13",
+        "start_byte": 52934,
+        "end_byte_exclusive": 53839,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Separate accepted agreement controls conflicts; section 9 limited absent it."
+    },
+    {
+      "id": "st-address",
+      "section": "9.1",
+      "web_source_line_range": [
+        283,
+        284
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-179-727719addf4da471b23f2eec21a6932c64eb141289c42da4b1707601ff719389",
+        "tag": "p",
+        "ordinal": 179,
+        "sha256": "727719addf4da471b23f2eec21a6932c64eb141289c42da4b1707601ff719389",
+        "start_byte": 53893,
+        "end_byte_exclusive": 54676,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Address update during subscription; separate representations not fully modeled."
+    },
+    {
+      "id": "st-installment",
+      "section": "9.2",
+      "web_source_line_range": [
+        286,
+        289
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-181-8bea22478f420a71604cd70f59c30bdd0d5ff0b8c3f91fa817fdc42c72daa76c",
+        "tag": "p",
+        "ordinal": 181,
+        "sha256": "8bea22478f420a71604cd70f59c30bdd0d5ff0b8c3f91fa817fdc42c72daa76c",
+        "start_byte": 54751,
+        "end_byte_exclusive": 56188,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "First charge creates commitment; receipt incorporated."
+    },
+    {
+      "id": "st-noncancel",
+      "section": "9.2",
+      "web_source_line_range": [
+        287,
+        288
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-181-8bea22478f420a71604cd70f59c30bdd0d5ff0b8c3f91fa817fdc42c72daa76c",
+        "tag": "p",
+        "ordinal": 181,
+        "sha256": "8bea22478f420a71604cd70f59c30bdd0d5ff0b8c3f91fa817fdc42c72daa76c",
+        "start_byte": 54751,
+        "end_byte_exclusive": 56188,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Contractual restriction, not conclusion about statutory rights."
+    },
+    {
+      "id": "st-late",
+      "section": "9.2",
+      "web_source_line_range": [
+        290,
+        290
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-181-8bea22478f420a71604cd70f59c30bdd0d5ff0b8c3f91fa817fdc42c72daa76c",
+        "tag": "p",
+        "ordinal": 181,
+        "sha256": "8bea22478f420a71604cd70f59c30bdd0d5ff0b8c3f91fa817fdc42c72daa76c",
+        "start_byte": 54751,
+        "end_byte_exclusive": 56188,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Delay also does not waive enforcement rights."
+    },
+    {
+      "id": "st-method",
+      "section": "9.3",
+      "web_source_line_range": [
+        291,
+        293
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-183-5e334347cda8d7d1341e93398f1634c206b527ebdcb9ab6478112f120e5d3edd",
+        "tag": "p",
+        "ordinal": 183,
+        "sha256": "5e334347cda8d7d1341e93398f1634c206b527ebdcb9ab6478112f120e5d3edd",
+        "start_byte": 56258,
+        "end_byte_exclusive": 56821,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Change through payment profile; accepted method only."
+    },
+    {
+      "id": "st-alternate",
+      "section": "9.4",
+      "web_source_line_range": [
+        294,
+        295
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-185-6d4999efd6cb32477b23d3a065ef4caea12e2f1287ebb05f35769e6898da8219",
+        "tag": "p",
+        "ordinal": 185,
+        "sha256": "6d4999efd6cb32477b23d3a065ef4caea12e2f1287ebb05f35769e6898da8219",
+        "start_byte": 56899,
+        "end_byte_exclusive": 59301,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Context is unsuccessful installment, not arbitrary charges."
+    },
+    {
+      "id": "st-suspend",
+      "section": "9.4",
+      "web_source_line_range": [
+        296,
+        296
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-185-6d4999efd6cb32477b23d3a065ef4caea12e2f1287ebb05f35769e6898da8219",
+        "tag": "p",
+        "ordinal": 185,
+        "sha256": "6d4999efd6cb32477b23d3a065ef4caea12e2f1287ebb05f35769e6898da8219",
+        "start_byte": 56899,
+        "end_byte_exclusive": 59301,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Grace period if offered; statutory limits; re-access terms separate."
+    },
+    {
+      "id": "st-collection",
+      "section": "9.4",
+      "web_source_line_range": [
+        298,
+        298
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-185-6d4999efd6cb32477b23d3a065ef4caea12e2f1287ebb05f35769e6898da8219",
+        "tag": "p",
+        "ordinal": 185,
+        "sha256": "6d4999efd6cb32477b23d3a065ef4caea12e2f1287ebb05f35769e6898da8219",
+        "start_byte": 56899,
+        "end_byte_exclusive": 59301,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Separate obligation to repay survives access loss; collection right selected."
+    },
+    {
+      "id": "st-fees",
+      "section": "9.5",
+      "web_source_line_range": [
+        299,
+        300
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-187-e5130117ca3eabaaea9af57f3575d1b36e54153ae26e00b0d4107477c81d8a30",
+        "tag": "p",
+        "ordinal": 187,
+        "sha256": "e5130117ca3eabaaea9af57f3575d1b36e54153ae26e00b0d4107477c81d8a30",
+        "start_byte": 59374,
+        "end_byte_exclusive": 59839,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Third-party issuer fees, not Google-imposed finance charge."
+    },
+    {
+      "id": "st-account-info",
+      "section": "9.6",
+      "web_source_line_range": [
+        301,
+        303
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-189-354b32abd6a71de56b67726a4aece7bf627d56d079aad9c661f89cff9b65e481",
+        "tag": "p",
+        "ordinal": 189,
+        "sha256": "354b32abd6a71de56b67726a4aece7bf627d56d079aad9c661f89cff9b65e481",
+        "start_byte": 59919,
+        "end_byte_exclusive": 60246,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Settings depend on purchase channel; overdue count included."
+    },
+    {
+      "id": "st-holder",
+      "section": "9.7",
+      "web_source_line_range": [
+        304,
+        304
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-190-48288ecb66a619588691fe7d033288533293c772e15e266dcdcee582a74ba9c6",
+        "tag": "p",
+        "ordinal": 190,
+        "sha256": "48288ecb66a619588691fe7d033288533293c772e15e266dcdcee582a74ba9c6",
+        "start_byte": 60247,
+        "end_byte_exclusive": 60632,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Holder notice restricted to section 9; recovery cap refers to paid amounts."
+    },
+    {
+      "id": "st-price",
+      "section": "10.2",
+      "web_source_line_range": [
+        310,
+        312
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-195-6e1009760389111c1c7c7256d3624678eff32946318a280812c94aee8b0814fc",
+        "tag": "p",
+        "ordinal": 195,
+        "sha256": "6e1009760389111c1c7c7256d3624678eff32946318a280812c94aee8b0814fc",
+        "start_byte": 61193,
+        "end_byte_exclusive": 61893,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Recurring payments subject to notice; no protection for price reduction."
+    },
+    {
+      "id": "st-amend",
+      "section": "10.3",
+      "web_source_line_range": [
+        313,
+        316
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-197-50de6679894970e97767a87b9ebd086d14163f8d20aa2a7cf40d785405faa2e1",
+        "tag": "p",
+        "ordinal": 197,
+        "sha256": "50de6679894970e97767a87b9ebd086d14163f8d20aa2a7cf40d785405faa2e1",
+        "start_byte": 61954,
+        "end_byte_exclusive": 63034,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Material changes only; urgent/new-feature exceptions."
+    },
+    {
+      "id": "st-small-claims",
+      "section": "11.2",
+      "web_source_line_range": [
+        335,
+        338
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-212-d8cc1c976a7d339115824f60cab3ea5979dc1d31a107815c491a8a1fad464894",
+        "tag": "p",
+        "ordinal": 212,
+        "sha256": "d8cc1c976a7d339115824f60cab3ea5979dc1d31a107815c491a8a1fad464894",
+        "start_byte": 65410,
+        "end_byte_exclusive": 66625,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Agency action if available; reporting to agencies remains distinct."
+    },
+    {
+      "id": "st-ip",
+      "section": "11.2",
+      "web_source_line_range": [
+        335,
+        336
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-212-d8cc1c976a7d339115824f60cab3ea5979dc1d31a107815c491a8a1fad464894",
+        "tag": "p",
+        "ordinal": 212,
+        "sha256": "d8cc1c976a7d339115824f60cab3ea5979dc1d31a107815c491a8a1fad464894",
+        "start_byte": 65410,
+        "end_byte_exclusive": 66625,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Court requirement is mandatory; forum in 11.10."
+    },
+    {
+      "id": "st-military",
+      "section": "11.2",
+      "web_source_line_range": [
+        336,
+        338
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-212-d8cc1c976a7d339115824f60cab3ea5979dc1d31a107815c491a8a1fad464894",
+        "tag": "p",
+        "ordinal": 212,
+        "sha256": "d8cc1c976a7d339115824f60cab3ea5979dc1d31a107815c491a8a1fad464894",
+        "start_byte": 65410,
+        "end_byte_exclusive": 66625,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Covered credit carve-out and nonwaiver; separate statutory applicability."
+    },
+    {
+      "id": "st-aaa",
+      "section": "11.3",
+      "web_source_line_range": [
+        339,
+        341
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-214-9309b5d8a3c4a0ac5a90a48f095fff9aea2056998d146e15fb1b44b734998d12",
+        "tag": "p",
+        "ordinal": 214,
+        "sha256": "9309b5d8a3c4a0ac5a90a48f095fff9aea2056998d146e15fb1b44b734998d12",
+        "start_byte": 66669,
+        "end_byte_exclusive": 66913,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "AAA administration and consumer rules supported."
+    },
+    {
+      "id": "st-settlement",
+      "section": "11.4",
+      "web_source_line_range": [
+        359,
+        359
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-225-d6851ac04f3bff4a35a35f78ae2ad75a1757eb362772780b2519a15a0c545f1b",
+        "tag": "li",
+        "ordinal": 225,
+        "sha256": "d6851ac04f3bff4a35a35f78ae2ad75a1757eb362772780b2519a15a0c545f1b",
+        "start_byte": 68635,
+        "end_byte_exclusive": 68824,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Prohibition action should describe disclosure, not negated action."
+    },
+    {
+      "id": "st-class",
+      "section": "11.6",
+      "web_source_line_range": [
+        365,
+        366
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-230-6b2c28be84e170d56cc000c4c96cfb9f38bee3182be5c489813c888cc4274386",
+        "tag": "p",
+        "ordinal": 230,
+        "sha256": "6b2c28be84e170d56cc000c4c96cfb9f38bee3182be5c489813c888cc4274386",
+        "start_byte": 70106,
+        "end_byte_exclusive": 71241,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Both restrictions qualified by legal permissibility."
+    },
+    {
+      "id": "st-injunction",
+      "section": "11.6",
+      "web_source_line_range": [
+        367,
+        368
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-230-6b2c28be84e170d56cc000c4c96cfb9f38bee3182be5c489813c888cc4274386",
+        "tag": "p",
+        "ordinal": 230,
+        "sha256": "6b2c28be84e170d56cc000c4c96cfb9f38bee3182be5c489813c888cc4274386",
+        "start_byte": 70106,
+        "end_byte_exclusive": 71241,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Individual necessity and severance limitation explicit."
+    },
+    {
+      "id": "st-severance",
+      "section": "11.6",
+      "web_source_line_range": [
+        368,
+        368
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-230-6b2c28be84e170d56cc000c4c96cfb9f38bee3182be5c489813c888cc4274386",
+        "tag": "p",
+        "ordinal": 230,
+        "sha256": "6b2c28be84e170d56cc000c4c96cfb9f38bee3182be5c489813c888cc4274386",
+        "start_byte": 70106,
+        "end_byte_exclusive": 71241,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "Court determination triggers claim/remedy-only severance; remainder arbitrated."
+    },
+    {
+      "id": "st-gateway",
+      "section": "11.8",
+      "web_source_line_range": [
+        373,
+        375
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-234-fb1148f25713212f21f945edce1a38351c506dbe46ca9533337c92d61a49317c",
+        "tag": "p",
+        "ordinal": 234,
+        "sha256": "fb1148f25713212f21f945edce1a38351c506dbe46ca9533337c92d61a49317c",
+        "start_byte": 72772,
+        "end_byte_exclusive": 73538,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Court decides threshold issues; other matters arbitrator; total invalidity branch."
+    },
+    {
+      "id": "st-confidential",
+      "section": "11.9",
+      "web_source_line_range": [
+        376,
+        378
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-236-d88497daa239dc613d3e42032fb605868ccd064ab5fa57e57fabd09e7025cf6c",
+        "tag": "p",
+        "ordinal": 236,
+        "sha256": "d88497daa239dc613d3e42032fb605868ccd064ab5fa57e57fabd09e7025cf6c",
+        "start_byte": 73591,
+        "end_byte_exclusive": 74170,
+        "status": "unreviewed"
+      },
+      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "note": "Both parties' proprietary information and legally protected data; specific confidential disclosures."
+    },
+    {
+      "id": "st-forum",
+      "section": "11.10",
+      "web_source_line_range": [
+        379,
+        381
+      ],
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "anchor": {
+        "id": "block-238-8cad137fd2f3fcfa00b7d51e88a9e9133f4da8e8135daaca8af523d7ada176e5",
+        "tag": "p",
+        "ordinal": 238,
+        "sha256": "8cad137fd2f3fcfa00b7d51e88a9e9133f4da8e8135daaca8af523d7ada176e5",
+        "start_byte": 74269,
+        "end_byte_exclusive": 75109,
+        "status": "unreviewed"
+      },
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
+      "note": "California only where consistent with FAA; court venue qualified."
+    }
+  ]
+}

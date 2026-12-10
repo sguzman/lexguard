@@ -17,7 +17,7 @@ jq '.text_sha256="stale"' "$tmp/reg.json" > "$tmp/stale.json"
 bash scripts/align-youtube-addenda.sh "$tmp" "$tmp/stale.json" | jq -es 'all(.[];.status=="snapshot_changed" and .candidates==[])'
 # Compare registry IDs and declared locators to Lean source, not paraphrase text.
 for file in Lexguard/Google/{SundayTicket,YouTubeTV,Primetime,Premium}20260211.lean; do
-  sed -nE 's/^.*entry "([^"]+)" "([^"]+) \/ ([^"]+)".*$/\1\t\2\t\3/p' "$file"
+  sed -nE 's/^[[:space:]]*[\[,]?[[:space:]]*(entry|scopedEntry) "([^"]+)" "([^"]+) \/ ([^"]+)".*$/\2\t\3\t\4/p' "$file"
 done | LC_ALL=C sort > "$tmp/lean.tsv"
 jq -r '.rules[]|[.id,.product,.section]|@tsv' data/google/youtube-addendum-anchors.json | LC_ALL=C sort > "$tmp/registry.tsv"
 cmp "$tmp/lean.tsv" "$tmp/registry.tsv"
