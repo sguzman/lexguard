@@ -51,7 +51,10 @@
       "section": "4",
       "all": [
         "one-time purchase"
-      ]
+      ],
+      "min": 156,
+      "max": 156,
+      "refinement": "Observed candidate in declared section, selected after official Feb 11 2026 page review; pinned snapshot only"
     },
     {
       "id": "st-tv-access",
@@ -107,7 +110,10 @@
       "section": "7",
       "all": [
         "non-refundable"
-      ]
+      ],
+      "min": 173,
+      "max": 173,
+      "refinement": "Observed candidate in declared section, selected after official Feb 11 2026 page review; pinned snapshot only"
     },
     {
       "id": "st-cancel",
@@ -115,7 +121,10 @@
       "section": "8",
       "all": [
         "cancel the renewal"
-      ]
+      ],
+      "min": 175,
+      "max": 175,
+      "refinement": "Observed candidate in declared section, selected after official Feb 11 2026 page review; pinned snapshot only"
     },
     {
       "id": "st-installment-priority",
@@ -283,7 +292,10 @@
       "section": "11.1",
       "all": [
         "binding arbitration"
-      ]
+      ],
+      "min": 200,
+      "max": 200,
+      "refinement": "Observed candidate in declared section, selected after official Feb 11 2026 page review; pinned snapshot only"
     },
     {
       "id": "st-small-claims",
@@ -291,7 +303,10 @@
       "section": "11.2",
       "all": [
         "small claims court"
-      ]
+      ],
+      "min": 212,
+      "max": 212,
+      "refinement": "Observed candidate in declared section, selected after official Feb 11 2026 page review; pinned snapshot only"
     },
     {
       "id": "st-ip",
@@ -299,7 +314,10 @@
       "section": "11.2",
       "all": [
         "intellectual property rights infringement"
-      ]
+      ],
+      "min": 212,
+      "max": 212,
+      "refinement": "Observed candidate in declared section, selected after official Feb 11 2026 page review; pinned snapshot only"
     },
     {
       "id": "st-military",
@@ -363,7 +381,10 @@
       "section": "11.6",
       "all": [
         "class action"
-      ]
+      ],
+      "min": 230,
+      "max": 230,
+      "refinement": "Observed candidate in declared section, selected after official Feb 11 2026 page review; pinned snapshot only"
     },
     {
       "id": "st-injunction",

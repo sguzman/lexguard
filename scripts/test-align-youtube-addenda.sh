@@ -22,3 +22,9 @@ done | LC_ALL=C sort > "$tmp/lean.tsv"
 jq -r '.rules[]|[.id,.product,.section]|@tsv' data/google/youtube-addendum-anchors.json | LC_ALL=C sort > "$tmp/registry.tsv"
 cmp "$tmp/lean.tsv" "$tmp/registry.tsv"
 [[ $(wc -l < "$tmp/registry.tsv") == 94 ]]
+
+# Observed ordinal refinement cannot override product boundary.
+jq '.rules[0].min=4 | .rules[0].max=4' "$tmp/reg.json" > "$tmp/wrong-bound.json"
+bash scripts/align-youtube-addenda.sh "$tmp" "$tmp/wrong-bound.json" | jq -es '.[0].status=="missing" and .[1].status=="anchor_matched_unreviewed"'
+jq '.rules[0].min=2 | .rules[0].max=2' "$tmp/reg.json" > "$tmp/right-bound.json"
+bash scripts/align-youtube-addenda.sh "$tmp" "$tmp/right-bound.json" | jq -es '.[0].status=="anchor_matched_unreviewed" and .[0].candidates[0].ordinal==2'

@@ -3,10 +3,10 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48451277235 passed at f581783; 388 groups, 406 norms, 173 named theorems (161 + 12).
+- CI 48574556038 passed at 527e510; 388 groups, 406 norms, 173 named theorems. Capture 48574556215 passed.
 - 37 structurally validated statutory links (32 authorities); nine separately reviewed regulatory mappings not upstream validated.
-- Product alignment 48444629204: 92/92 unique candidates; 37 general unique candidates. All 15 product captures pass. Mechanical alignment is not semantic validation.
+- Product alignment 48444629204: 92/92 unique candidates; 37 general unique candidates. Addendum run 48574556047: 87/94 unique, seven ambiguous, none missing; complete first-run evidence preserved. Mechanical alignment is not semantic validation.
 ## New
-- 94 addendum rules tied to pinned text hash and product boundaries, with declared section metadata. Synthetic isolation, stale snapshot and registry coverage tests wired into CI; live results pending. Section numbers not yet mechanically enforced.
+- Seven ambiguous Sunday Ticket rules refined using observed ordinals and official section review. Bounds cannot cross product boundaries. New tests and live results pending. No general subsection parser yet; multi-passage adequacy remains open.
 ## Next
-Retrieve new CI and live alignment results; resolve ambiguity/missing candidates and verify section and semantic adequacy; full general triage and independent validation. Actual payment practices remain unverified. No actual violation established. No human action required.
+Verify refined alignment and persist results; strengthen section-level/multi-passage review; full general clause triage and independent validation. Actual payment practices remain unverified. No actual violation established. No human action required.

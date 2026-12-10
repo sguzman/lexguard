@@ -31,6 +31,7 @@ jq -ce --arg source "$source" --arg hash "$hash" --rawfile raw "$textfile" --slu
     ($ranges[$k+1].start // ($lines|length)) as $end |
     [range($start+1;$end) as $i |
       select($blocks[$i].tag|test("^h[1-6]$")|not) |
+      select($blocks[$i].ordinal >= ($rule.min // 0) and $blocks[$i].ordinal <= ($rule.max // 1000000)) |
       $lines[$i] as $line |
       select(all($rule.all[]; . as $token | $line|contains($token|norm))) |
       $blocks[$i]]
