@@ -71,6 +71,46 @@
       "role": "EFT permission subject to other laws; not an override of EFTA",
       "status": "primary_source_reviewed_not_upstream_structurally_validated",
       "reviewed_utc": "2026-12-10"
+    },
+    {
+      "model": "Lexguard.Federal.ESign.writtenDisclosure",
+      "citation": "15 USC 7001(c)(1)(A)-(C)",
+      "url": "https://uscode.house.gov/us/usc/119-124/t15/s7001/",
+      "role": "Electronic delivery satisfying writing requirement",
+      "status": "primary_source_reviewed_not_upstream_structurally_validated",
+      "reviewed_utc": "2026-12-10"
+    },
+    {
+      "model": "Lexguard.Federal.ESign.consentStatement",
+      "citation": "15 USC 7001(c)(1)(B)",
+      "url": "https://uscode.house.gov/us/usc/119-124/t15/s7001/",
+      "role": "Required pre-consent disclosures including withdrawal consequences",
+      "status": "primary_source_reviewed_not_upstream_structurally_validated",
+      "reviewed_utc": "2026-12-10"
+    },
+    {
+      "model": "Lexguard.Federal.ESign.receiptMethod",
+      "citation": "15 USC 7001(c)(2)(B)",
+      "url": "https://uscode.house.gov/us/usc/119-124/t15/s7001/",
+      "role": "Specific preexisting statutory receipt verification requirement",
+      "status": "primary_source_reviewed_not_upstream_structurally_validated",
+      "reviewed_utc": "2026-12-10"
+    },
+    {
+      "model": "Lexguard.Federal.ESign.changedRequirements",
+      "citation": "15 USC 7001(c)(1)(D)",
+      "url": "https://uscode.house.gov/us/usc/119-124/t15/s7001/",
+      "role": "Material technical access risk",
+      "status": "primary_source_reviewed_not_upstream_structurally_validated",
+      "reviewed_utc": "2026-12-10"
+    },
+    {
+      "model": "Lexguard.Federal.ESign.priorRecordPreserved",
+      "citation": "15 USC 7001(c)(4)",
+      "url": "https://uscode.house.gov/us/usc/119-124/t15/s7001/",
+      "role": "Prospective withdrawal and previously compliant records",
+      "status": "primary_source_reviewed_not_upstream_structurally_validated",
+      "reviewed_utc": "2026-12-10"
     }
   ]
 }

@@ -1,0 +1,437 @@
+{
+  "schema_version": 1,
+  "source": "https://www.youtube.com/t/terms_paidservice",
+  "effective_date": "2026-02-11",
+  "reviewed_utc": "2026-12-10",
+  "scope": "general paid terms only, sections 1–9, selected norm inventory; not complete block-level dispositions",
+  "section_counts": {
+    "1": 4,
+    "2": 11,
+    "3": 18,
+    "4": 6,
+    "5": 2,
+    "6": 6,
+    "7": 13,
+    "8": 7,
+    "9": 6
+  },
+  "records": [
+    {
+      "id": "paid-contract",
+      "section": "1.2",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-platform",
+      "section": "2.4",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-virtual",
+      "section": "2.5",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-payment",
+      "section": "3.1",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-renewal",
+      "section": "3.1",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-third-party",
+      "section": "3.1",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-cancel",
+      "section": "4.1",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-refund",
+      "section": "4.2",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-defect",
+      "section": "4.2",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-license",
+      "section": "5",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-rental-remedy",
+      "section": "7.2",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-purchase-remedy",
+      "section": "7.2",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-late-remedy",
+      "section": "7.2",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-price",
+      "section": "7.3",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-amend",
+      "section": "7.4",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-reject",
+      "section": "7.4",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-electronic",
+      "section": "8.2",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-priority",
+      "section": "9.5",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-bank-dispute",
+      "section": "3.1",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-variable-amount",
+      "section": "3.1",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-revoke-payment",
+      "section": "3.1",
+      "status": "previously_modeled_candidate_anchor"
+    },
+    {
+      "id": "paid-affiliates",
+      "section": "1.1",
+      "web_source_line": 33,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-incorporation",
+      "section": "1.2",
+      "web_source_line": 36,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-accept",
+      "section": "1.2",
+      "web_source_line": 37,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-age",
+      "section": "2.1",
+      "web_source_line": 42,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-device",
+      "section": "2.2",
+      "web_source_line": 44,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-geo",
+      "section": "2.3",
+      "web_source_line": 48,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-geo-misrep",
+      "section": "2.3",
+      "web_source_line": 48,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-virtual-account",
+      "section": "2.5",
+      "web_source_line": 53,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-virtual-expiry",
+      "section": "2.5",
+      "web_source_line": 53,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-virtual-transfer",
+      "section": "2.5",
+      "web_source_line": 55,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-virtual-cash",
+      "section": "2.5",
+      "web_source_line": 54,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-privacy",
+      "section": "2.6",
+      "web_source_line": 58,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-instrument",
+      "section": "3.1",
+      "web_source_line": 62,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-recurring-auth",
+      "section": "3.1",
+      "web_source_line": 65,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-fallback",
+      "section": "3.1",
+      "web_source_line": 66,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-payment-notice",
+      "section": "3.1",
+      "web_source_line": 67,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-payment-suspend",
+      "section": "3.1",
+      "web_source_line": 67,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-payment-change",
+      "section": "3.1",
+      "web_source_line": 68,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-trial",
+      "section": "3.2",
+      "web_source_line": 71,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-discount",
+      "section": "3.3",
+      "web_source_line": 74,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-preorder-charge",
+      "section": "3.4",
+      "web_source_line": 76,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-preorder-cancel",
+      "section": "3.4",
+      "web_source_line": 76,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-preorder-notice",
+      "section": "3.4",
+      "web_source_line": 76,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-tax",
+      "section": "3.5",
+      "web_source_line": 79,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-cancel-no-refund",
+      "section": "4.1",
+      "web_source_line": 84,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-refund-access",
+      "section": "4.2",
+      "web_source_line": 87,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-extra-refunds",
+      "section": "4.3",
+      "web_source_line": 90,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-public-presentation",
+      "section": "5",
+      "web_source_line": 93,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-illegal",
+      "section": "6",
+      "web_source_line": 97,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-password-share",
+      "section": "6",
+      "web_source_line": 98,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-copy-resale",
+      "section": "6",
+      "web_source_line": 99,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-security",
+      "section": "6",
+      "web_source_line": 100,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-access-method",
+      "section": "6",
+      "web_source_line": 101,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-label",
+      "section": "6",
+      "web_source_line": 102,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-service-change",
+      "section": "7.1",
+      "web_source_line": 107,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-availability",
+      "section": "7.2",
+      "web_source_line": 110,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-price-reduction",
+      "section": "7.3",
+      "web_source_line": 114,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-price-cancel",
+      "section": "7.3",
+      "web_source_line": 115,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-amend-power",
+      "section": "7.4",
+      "web_source_line": 117,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-amend-accept",
+      "section": "7.4",
+      "web_source_line": 118,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-amend-new-orders",
+      "section": "7.4",
+      "web_source_line": 119,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-marketing",
+      "section": "8.1",
+      "web_source_line": 123,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-marketing-optout",
+      "section": "8.1",
+      "web_source_line": 123,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-required-electronic",
+      "section": "8.2",
+      "web_source_line": 126,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-deemed-receipt",
+      "section": "8.2",
+      "web_source_line": 126,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-withdraw-consent",
+      "section": "8.2",
+      "web_source_line": 127,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-prior-records",
+      "section": "8.2",
+      "web_source_line": 128,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-report-content",
+      "section": "9.1",
+      "web_source_line": 131,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-support",
+      "section": "9.2",
+      "web_source_line": 132,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-password-security",
+      "section": "9.3",
+      "web_source_line": 133,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-entity",
+      "section": "9.4",
+      "web_source_line": 135,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-incorporated-law",
+      "section": "9.5",
+      "web_source_line": 136,
+      "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    }
+  ]
+}
