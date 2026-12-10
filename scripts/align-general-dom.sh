@@ -36,13 +36,18 @@ while IFS= read -r rule; do
   while IFS= read -r token; do
     pred="$pred and contains(translate(normalize-space(string(.)), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), '$token')"
   done < <(jq -r '.all[]' <<<"$rule")
-  query="($main)//*[$pred and not(descendant::*[$pred])]"
+  kind=$(jq -r '.node_type // "element"' <<< "$rule")
+  case "$kind" in
+    element) query="($main)//*[$pred and not(descendant::*[$pred])]" ;;
+    text) query="($main)//text()[$pred]" ;;
+    *) echo "Unsupported DOM node type" >&2; exit 1 ;;
+  esac
   count=$(xp "count($query)")
   [[ "$count" =~ ^[0-9]+$ ]] && (( count <= 100 ))
   : > "$tmp/candidates"
   for ((i=1; i<=count; i++)); do
     node="($query)[$i]"
-    tag=$(xp "name($node)")
+    if [[ "$kind" == text ]]; then tag="#text"; else tag=$(xp "name($node)"); fi
     xp "normalize-space(string($node))" > "$tmp/text"
     bytes=$(wc -c < "$tmp/text")
     sha=$(sha256sum "$tmp/text" | cut -d' ' -f1)

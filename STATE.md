@@ -3,9 +3,10 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48670539890 passed at 89007b7; 504 version-inclusive groups, 522 norms, 185 named theorems. Batch 2 TermsExpansion module compiled in failing CI 48671022648, but aggregate count assertions exceeded default recursion depth. Full 550/568 verification pending.
-- Alignment 48670911137: 93/101 unique primary (39/39 privacy, 54/62 ToS), 7 missing, 1 ambiguous; 18/18 context. 377 unique primary candidate mappings overall (284 prior +93), context separate. Evidence v3 persisted.
+- CI 48671639612 passed at 9cb8dec: 550 version-inclusive groups, 568 norms, 185 named theorems.
+- Alignment 48671639536: 97/101 unique leaf primaries, 23/23 context, three unique supplemental DOM candidates, one oversized excluded. 381 unique leaf primary mappings overall (284 prior +97), DOM/context separate. Evidence v4 persisted.
+- Full current leaf inventory persisted: ToS 249, privacy 471 blocks. 17 earlier ToS anchor records reconciled against exact same-hash blocks; 123 ToS and 305 privacy blocks remain unlinked, not necessarily operative.
 ## New
-- Scoped aggregate recursion budget repair; four revised leaf rules; four additional main-DOM candidates for omitted introductory text (not counted as leaf matches); five software context rules. Two-source block inventory and synthetic fixture tests added. CI and live results pending.
+- Three explicit fraud examples modeled and proposed anchors; expected 553 groups/571 norms. Direct text-node matcher for abuse introduction and fixture test added. CI/live pending.
 ## Next
-Verify full CI and new live results; preserve DOM/leaf inventories and resolve remaining gaps, review actual unanchored blocks. Historical version diff, virtual-items dependency and independent validation remain open. Actual conduct unverified; no actual violation established. No human action required.
+Review substantive unlinked ToS blocks, add context for existing content/license/liability/enforcement groups, classify navigation/definitions and expand privacy coverage. Historical version comparison, virtual-items dependency, independent validation remain open. Actual conduct unverified. No actual violation established. No human action required.

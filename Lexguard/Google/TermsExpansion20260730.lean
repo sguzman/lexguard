@@ -65,8 +65,11 @@ def corpus : List ClauseEntry :=
   , Content20260730.entry "tos-amend-reject" "About these terms" [(.procedure, "User", "Remove content and discontinue service if rejecting revised terms", ["Disagreement with revision"], [])]
   , Content20260730.entry "tos-close-account" "About these terms" [(.right, "User", "End relationship by closing account", [], [])]
   , Content20260730.entry "tos-post-close" "About these terms" [(.effect, "User", "Later signed-out use governed by then-current terms", ["Account closed and services accessed again"], [])]
-  , Content20260730.entry "tos-country-version" "Definitions / country version" [(.definition, "Google", "Associate signed-in account with country for provider and terms selection; signed-out version follows usage location", [], [])] ]
+  , Content20260730.entry "tos-country-version" "Definitions / country version" [(.definition, "Google", "Associate signed-in account with country for provider and terms selection; signed-out version follows usage location", [], [])]
+  , Content20260730.entry "tos-phishing" "Don't abuse our services" [(.prohibition, "User", "Use phishing as a deceptive means of accessing or using services", ["Service or content use"], [])]
+  , Content20260730.entry "tos-fake-content" "Don't abuse our services" [(.prohibition, "User", "Create fake accounts or material, including fabricated reviews, as deceptive use", ["Service or content use"], [])]
+  , Content20260730.entry "tos-ai-provenance" "Don't abuse our services" [(.prohibition, "User", "Mislead others about human authorship of machine-generated content", ["Service or content use"], [])] ]
 
-example : corpus.length = 62 := by decide
+example : corpus.length = 65 := by decide
 
 end Lexguard.Google.TermsExpansion20260730

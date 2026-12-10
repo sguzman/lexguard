@@ -23,10 +23,11 @@
     {
       "id": "tos-abuse",
       "all": [
-        "interfere",
+        "you must not abuse",
         "disrupt our services or systems"
       ],
-      "line": 117
+      "line": 117,
+      "node_type": "text"
     },
     {
       "id": "tos-software-license",

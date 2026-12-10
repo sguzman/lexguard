@@ -950,6 +950,32 @@
           ],
           "min": 215,
           "max": 245
+        },
+        {
+          "id": "tos-phishing",
+          "all": [
+            "phishing"
+          ],
+          "min": 86,
+          "max": 86
+        },
+        {
+          "id": "tos-fake-content",
+          "all": [
+            "fake accounts",
+            "fake reviews"
+          ],
+          "min": 87,
+          "max": 87
+        },
+        {
+          "id": "tos-ai-provenance",
+          "all": [
+            "generative ai content",
+            "created by a human"
+          ],
+          "min": 88,
+          "max": 88
         }
       ]
     }

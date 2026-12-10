@@ -14,6 +14,9 @@ jq -es 'length==3 and .[0].status=="dom_candidate_matched_unreviewed" and .[0].c
 jq '.text_sha256="wrong"' "$tmp/registry.json" > "$tmp/changed.json"
 bash scripts/align-general-dom.sh "$tmp" "$tmp/changed.json" > "$tmp/changed-results"
 jq -es 'length==3 and all(.[];.status=="snapshot_changed" and .candidates==[])' "$tmp/changed-results" >/dev/null
+jq '.rules=[{id:"direct",node_type:"text",all:["shared introduction"]}]' "$tmp/registry.json" > "$tmp/direct.json"
+bash scripts/align-general-dom.sh "$tmp" "$tmp/direct.json" > "$tmp/direct-results"
+jq -es 'length==1 and .[0].status=="dom_candidate_matched_unreviewed" and .[0].candidates[0].tag=="#text" and .[0].candidates[0].text_bytes<40' "$tmp/direct-results" >/dev/null
 # Inventory on the same fixture: empty anchor sets must not invent coverage.
 : > "$tmp/empty"
 bash scripts/inventory-general-expansion.sh "$tmp" "$tmp/empty" "$tmp/empty" > "$tmp/inventory"

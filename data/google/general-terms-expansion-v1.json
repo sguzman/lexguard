@@ -375,6 +375,27 @@
       "locator": "Definitions / country version",
       "web_source_line": 318,
       "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-phishing",
+      "locator": "Don't abuse our services",
+      "web_source_line": 122,
+      "status": "initial_text_review_pending_snapshot_alignment",
+      "expected_block_ordinal": 86
+    },
+    {
+      "id": "tos-fake-content",
+      "locator": "Don't abuse our services",
+      "web_source_line": 123,
+      "status": "initial_text_review_pending_snapshot_alignment",
+      "expected_block_ordinal": 87
+    },
+    {
+      "id": "tos-ai-provenance",
+      "locator": "Don't abuse our services",
+      "web_source_line": 124,
+      "status": "initial_text_review_pending_snapshot_alignment",
+      "expected_block_ordinal": 88
     }
   ]
 }
