@@ -1,0 +1,55 @@
+{
+  "old_source_id": "google-us-privacy",
+  "new_source_id": "google-us-privacy-20261210",
+  "old_archive_url": "https://policies.google.com/privacy/archive/20261130?hl=en-US",
+  "comparison_url": "https://policies.google.com/privacy/archive/20261130-20261210?hl=en-US",
+  "observed_utc": "2026-12-10",
+  "status": "partial_official_comparison_review_pending_full_version_diff_and_capture",
+  "changes": [
+    {
+      "id": "privacy-version-date",
+      "section": "Effective date",
+      "comparison_line": 28,
+      "classification": "version_change",
+      "note": "Effective date moved from November 30 to December 10."
+    },
+    {
+      "id": "privacy-request-review",
+      "section": "Additional Context / legal process",
+      "comparison_line_range": [
+        485,
+        487
+      ],
+      "classification": "explicit_statement_removed_and_link_replaced",
+      "note": "Earlier specific representation of reviewing every request and challenging overly broad or procedurally defective requests removed; new pointer to disclosure policies. Actual practice not established."
+    },
+    {
+      "id": "privacy-users-context",
+      "section": "Additional Context / our users",
+      "comparison_line_range": [
+        497,
+        499
+      ],
+      "classification": "linked_explanatory_context_review",
+      "note": "Lumen example appears in linked context; verify against old standalone version before classifying as substantive addition."
+    },
+    {
+      "id": "privacy-violations-context",
+      "section": "Additional Context / violations",
+      "comparison_line_range": [
+        624,
+        626
+      ],
+      "classification": "linked_explanatory_context_review",
+      "note": "Illegal-activity example linked from enforcement purpose; verify old standalone version before classification."
+    },
+    {
+      "id": "privacy-health-notice",
+      "section": "Related privacy practices",
+      "comparison_line": 352,
+      "classification": "dependency_review",
+      "note": "Consumer Health Privacy Notice listed; compare standalone versions before asserting new addition."
+    }
+  ],
+  "old_corpus_preserved": "Lexguard/Google/Privacy20261130.lean"
+}

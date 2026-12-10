@@ -3,8 +3,9 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48643440326 passed at 815bda5; 449 groups, 467 norms, 185 named theorems. Alignment 48643438896: general paid 82/82 unique; seven residual matches exactly equal expected blocks. 284 unique candidate mappings overall, 176 selected paid groups initially text-reviewed. 51 authority mappings (37 structurally validated, 14 separate review).
+- CI 48649506616 passed at 93b7662; 449 groups, 467 norms, 185 named theorems. General paid graph v2 verified: 82 primary, 40 contextual links, 84 blocks. 284 unique candidate mappings; 51 authority mappings (37 structurally validated).
 ## New
-- Consolidated general paid graph v2: 82 primary, 40 contextual links, 84 blocks; six previously inventoried gaps resolved as modeled/anchored. Historical v1 preserved. New graph regression checks pending. No exhaustive or independent semantic validation claim.
+- Google Privacy Policy current version changed to December 10 2026; November 30 corpus preserved historical. Archive and official comparison located, separate source ID registered and visible version guard wired into capture CI. Partial comparison review; legal-request-review statement removed from explanatory text, no practice change inferred. Current-version formalization/capture pending.
+- 16 new general ToS groups from first sections of July 30 2026 agreement; expected 465 groups/483 norms. Anchor alignment and compilation pending. Existing historical privacy models not counted twice.
 ## Next
-Expand Google general terms and privacy clause triage; verify new graph CI; capture incorporated viewer virtual-items policy and continue independent validation. Original HTML coverage and actual conduct unverified. No actual violation established. No human action required.
+Verify CI and version capture; complete privacy comparison and version-specific corpus; align 16 ToS groups and expand remaining terms; capture virtual items dependency and independent validation. No actual violation established. No human action required.

@@ -1,0 +1,104 @@
+{
+  "source": "google-us-tos",
+  "effective_date": "2026-07-30",
+  "reviewed_utc": "2026-12-10",
+  "source_url": "https://policies.google.com/terms?hl=en-US",
+  "records": [
+    {
+      "id": "tos-use-accept",
+      "locator": "What's covered",
+      "web_source_line": 31,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-provider",
+      "locator": "Service provider",
+      "web_source_line": 38,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-age-permission",
+      "locator": "Age requirements",
+      "web_source_line": 47,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-parent",
+      "locator": "Age requirements",
+      "web_source_line": 49,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-age-extra",
+      "locator": "Age requirements",
+      "web_source_line": 50,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-affiliate-definition",
+      "locator": "Your relationship with Google",
+      "web_source_line": 70,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-access-permission",
+      "locator": "Your relationship with Google",
+      "web_source_line": 70,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-service-scope",
+      "locator": "Provide a broad range of useful services",
+      "web_source_line": 77,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-service-modification",
+      "locator": "Develop, improve, and update Google services",
+      "web_source_line": 89,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-auto-updates",
+      "locator": "Develop, improve, and update Google services",
+      "web_source_line": 90,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-extra-terms",
+      "locator": "Follow these terms and service-specific additional terms",
+      "web_source_line": 97,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-privacy-application",
+      "locator": "Follow these terms and service-specific additional terms",
+      "web_source_line": 101,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-service-ip",
+      "locator": "Follow these terms and service-specific additional terms",
+      "web_source_line": 103,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-law-compliance",
+      "locator": "Respect others",
+      "web_source_line": 109,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-rights-respect",
+      "locator": "Respect others",
+      "web_source_line": 110,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-harm",
+      "locator": "Respect others",
+      "web_source_line": 111,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    }
+  ]
+}

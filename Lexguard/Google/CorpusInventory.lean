@@ -1,4 +1,5 @@
 import Lexguard.Google.Terms20260730
+import Lexguard.Google.TermsExpansion20260730
 import Lexguard.Google.Liability20260730
 import Lexguard.Google.Content20260730
 import Lexguard.Google.Enforcement20260730
@@ -31,7 +32,7 @@ import Lexguard.Google.Premium20260211
 namespace Lexguard.Google.CorpusInventory
 
 def grouped : List ClauseEntry :=
-  Terms20260730.provisionalCorpus ++ Content20260730.corpus ++
+  Terms20260730.provisionalCorpus ++ TermsExpansion20260730.corpus ++ Content20260730.corpus ++
     Enforcement20260730.corpus ++ Privacy20261130.corpus ++ CaliforniaDisclosures.corpus
 
 def normCount : Nat :=
@@ -39,8 +40,8 @@ def normCount : Nat :=
 
 def groupCount : Nat := grouped.length + 3
 
-example : groupCount = 37 := by decide
-example : normCount = 55 := by decide
+example : groupCount = 53 := by decide
+example : normCount = 71 := by decide
 
 def products : List ClauseEntry :=
   Play20261117.corpus ++ YouTube20231215.corpus ++ YouTubePaid20260211.corpus ++
@@ -66,8 +67,8 @@ def totalNorms : Nat :=
   normCount + (products.map (fun e => e.norms.length)).foldl (· + ·) 0
 
 set_option maxRecDepth 8192 in
-example : totalGroups = 449 := by decide
+example : totalGroups = 465 := by decide
 set_option maxRecDepth 8192 in
-example : totalNorms = 467 := by decide
+example : totalNorms = 483 := by decide
 
 end Lexguard.Google.CorpusInventory
