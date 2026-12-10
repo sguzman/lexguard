@@ -233,10 +233,11 @@
       "kind": "privacy_notice",
       "locale": "en-US",
       "effective_date": "2026-12-10",
-      "status": "official_rendered_version_verified_capture_pending",
+      "status": "capture_integrity_verified_version_gate_failed",
       "previous_source_id": "google-us-privacy",
       "official_comparison_url": "https://policies.google.com/privacy/archive/20261130-20261210?hl=en-US",
-      "expected_version_marker": "Effective December 10, 2026"
+      "expected_version_marker": "Effective December 10, 2026",
+      "capture_evidence": "data/google/privacy-capture-20261210-v1.json"
     }
   ],
   "upstream": [

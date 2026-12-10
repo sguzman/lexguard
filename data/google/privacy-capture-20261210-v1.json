@@ -1,0 +1,16 @@
+{
+  "run_id": 48657112764,
+  "job_id": 149547824920,
+  "artifact_id": 16460017450,
+  "source_id": "google-us-privacy-20261210",
+  "retrieved_at": "2026-12-10T21:58:17Z",
+  "raw_sha256": "3311a6dbf4caf7a4570aa57038372254d36a3d8873ec9e2bc72771f4629edd34",
+  "raw_bytes": 654808,
+  "main_sha256": "527ed42440bc5811555dffb74fdf062868ff0d2162e429ba6db04eb50d36e028",
+  "text_sha256": "d801489bef7406b982df866101f8c68a763c1bc6207397b6510c48f49f8ab71d",
+  "text_bytes": 66406,
+  "block_count": 471,
+  "candidate_count": 473,
+  "status": "capture_and_segmentation_verified_version_marker_failed",
+  "qualification": "Public rendered current version independently observed; no hash equivalence established."
+}

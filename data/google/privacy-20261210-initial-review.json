@@ -1,0 +1,206 @@
+{
+  "source_id": "google-us-privacy-20261210",
+  "source_url": "https://policies.google.com/privacy?hl=en-US",
+  "effective_date": "2026-12-10",
+  "reviewed_utc": "2026-12-10",
+  "status": "initial_rendered_text_review_pending_capture_version_gate_and_alignment",
+  "records": [
+    {
+      "id": "p261210-account-input",
+      "locator": "Things you create or provide to us",
+      "web_source_line": 75
+    },
+    {
+      "id": "p261210-received-content",
+      "locator": "Things you create or provide to us",
+      "web_source_line": 76
+    },
+    {
+      "id": "p261210-signed-out",
+      "locator": "Information Google collects",
+      "web_source_line": 69
+    },
+    {
+      "id": "p261210-device",
+      "locator": "Your apps, browsers & devices",
+      "web_source_line": 83
+    },
+    {
+      "id": "p261210-android",
+      "locator": "Your apps, browsers & devices",
+      "web_source_line": 84
+    },
+    {
+      "id": "p261210-activity",
+      "locator": "Your activity",
+      "web_source_line": 90
+    },
+    {
+      "id": "p261210-communications",
+      "locator": "Your activity",
+      "web_source_line": 99
+    },
+    {
+      "id": "p261210-location",
+      "locator": "Your location information",
+      "web_source_line": 111
+    },
+    {
+      "id": "p261210-external-sources",
+      "locator": "Information Google collects",
+      "web_source_line": 120
+    },
+    {
+      "id": "p261210-age-estimation",
+      "locator": "Information Google collects",
+      "web_source_line": 122
+    },
+    {
+      "id": "p261210-collection-technology",
+      "locator": "Information Google collects",
+      "web_source_line": 123
+    },
+    {
+      "id": "p261210-service-purpose",
+      "locator": "Why Google collects data",
+      "web_source_line": 136
+    },
+    {
+      "id": "p261210-anonymize-improvement",
+      "locator": "Maintain & improve our services",
+      "web_source_line": 140
+    },
+    {
+      "id": "p261210-cross-service",
+      "locator": "Provide personalized services",
+      "web_source_line": 150
+    },
+    {
+      "id": "p261210-sensitive-ads",
+      "locator": "Provide personalized services",
+      "web_source_line": 152
+    },
+    {
+      "id": "p261210-content-ads",
+      "locator": "Provide personalized services",
+      "web_source_line": 153
+    },
+    {
+      "id": "p261210-advertiser-identification",
+      "locator": "Provide personalized services",
+      "web_source_line": 154
+    },
+    {
+      "id": "p261210-ad-measurement",
+      "locator": "Measure performance",
+      "web_source_line": 161
+    },
+    {
+      "id": "p261210-new-purpose-consent",
+      "locator": "Why Google collects data",
+      "web_source_line": 180
+    },
+    {
+      "id": "p261210-activity-controls",
+      "locator": "Your privacy controls",
+      "web_source_line": 200
+    },
+    {
+      "id": "p261210-export-delete",
+      "locator": "Exporting & deleting your information",
+      "web_source_line": 335
+    },
+    {
+      "id": "p261210-external-consent",
+      "locator": "With your consent",
+      "web_source_line": 298
+    },
+    {
+      "id": "p261210-managed-account",
+      "locator": "With domain administrators",
+      "web_source_line": 302
+    },
+    {
+      "id": "p261210-processor",
+      "locator": "For external processing",
+      "web_source_line": 310
+    },
+    {
+      "id": "p261210-legal-disclosure",
+      "locator": "For legal reasons",
+      "web_source_line": 314
+    },
+    {
+      "id": "p261210-partner-tracking",
+      "locator": "When Google shares your information",
+      "web_source_line": 319
+    },
+    {
+      "id": "p261210-transaction-notice",
+      "locator": "When Google shares your information",
+      "web_source_line": 320
+    },
+    {
+      "id": "p261210-security",
+      "locator": "Keeping your information secure",
+      "web_source_line": 327
+    },
+    {
+      "id": "p261210-retention",
+      "locator": "Retaining your information",
+      "web_source_line": 354
+    },
+    {
+      "id": "p261210-deletion-delay",
+      "locator": "Retaining your information",
+      "web_source_line": 359
+    },
+    {
+      "id": "p261210-international",
+      "locator": "Data transfers",
+      "web_source_line": 368
+    },
+    {
+      "id": "p261210-ca-no-sale",
+      "locator": "U.S. state law requirements",
+      "web_source_line": 377
+    },
+    {
+      "id": "p261210-ca-no-sharing",
+      "locator": "U.S. state law requirements",
+      "web_source_line": 377
+    },
+    {
+      "id": "p261210-ca-sensitive",
+      "locator": "U.S. state law requirements",
+      "web_source_line": 380
+    },
+    {
+      "id": "p261210-ca-rights",
+      "locator": "U.S. state law requirements",
+      "web_source_line": 379
+    },
+    {
+      "id": "p261210-ca-anonymization",
+      "locator": "U.S. state law requirements",
+      "web_source_line": 378
+    },
+    {
+      "id": "p261210-state-requests",
+      "locator": "U.S. state law requirements",
+      "web_source_line": 383
+    },
+    {
+      "id": "p261210-policy-scope",
+      "locator": "When this policy applies",
+      "web_source_line": 426
+    },
+    {
+      "id": "p261210-policy-change",
+      "locator": "Changes to this policy",
+      "web_source_line": 433
+    }
+  ],
+  "historical_source_id": "google-us-privacy",
+  "historical_comparison": "unavailable_this_iteration"
+}

@@ -4,7 +4,7 @@
   "old_archive_url": "https://policies.google.com/privacy/archive/20261130?hl=en-US",
   "comparison_url": "https://policies.google.com/privacy/archive/20261130-20261210?hl=en-US",
   "observed_utc": "2026-12-10",
-  "status": "partial_official_comparison_review_pending_full_version_diff_and_capture",
+  "status": "current_page_reopened_archive_and_comparison_unavailable_this_iteration",
   "changes": [
     {
       "id": "privacy-version-date",
@@ -51,5 +51,12 @@
       "note": "Consumer Health Privacy Notice listed; compare standalone versions before asserting new addition."
     }
   ],
-  "old_corpus_preserved": "Lexguard/Google/Privacy20261130.lean"
+  "old_corpus_preserved": "Lexguard/Google/Privacy20261130.lean",
+  "recheck": {
+    "date": "2026-12-10",
+    "current_version_confirmed": true,
+    "archive_reopened": false,
+    "comparison_reopened": false,
+    "note": "Earlier observations remain provisional; no full diff claim."
+  }
 }

@@ -1,4 +1,5 @@
 import Lexguard.Google.Terms20260730
+import Lexguard.Google.Privacy20261210
 import Lexguard.Google.TermsExpansion20260730
 import Lexguard.Google.Liability20260730
 import Lexguard.Google.Content20260730
@@ -33,15 +34,15 @@ namespace Lexguard.Google.CorpusInventory
 
 def grouped : List ClauseEntry :=
   Terms20260730.provisionalCorpus ++ TermsExpansion20260730.corpus ++ Content20260730.corpus ++
-    Enforcement20260730.corpus ++ Privacy20261130.corpus ++ CaliforniaDisclosures.corpus
+    Enforcement20260730.corpus ++ Privacy20261130.corpus ++ CaliforniaDisclosures.corpus ++ Privacy20261210.corpus
 
 def normCount : Nat :=
   (grouped.map (fun e => e.norms.length)).foldl (· + ·) 0 + Liability20260730.norms.length
 
 def groupCount : Nat := grouped.length + 3
 
-example : groupCount = 53 := by decide
-example : normCount = 71 := by decide
+example : groupCount = 92 := by decide
+example : normCount = 110 := by decide
 
 def products : List ClauseEntry :=
   Play20261117.corpus ++ YouTube20231215.corpus ++ YouTubePaid20260211.corpus ++
@@ -62,13 +63,19 @@ def products : List ClauseEntry :=
     Primetime20260211.corpus ++
     Premium20260211.corpus
 
+-- Version-inclusive totals, not unique current legal propositions.
+def currentPrivacyGroups : Nat := Privacy20261210.corpus.length
+def historicalPrivacyGroups : Nat := Privacy20261130.corpus.length + CaliforniaDisclosures.corpus.length
+example : currentPrivacyGroups = 39 := by decide
+example : historicalPrivacyGroups = 20 := by decide
+
 def totalGroups : Nat := groupCount + products.length
 def totalNorms : Nat :=
   normCount + (products.map (fun e => e.norms.length)).foldl (· + ·) 0
 
 set_option maxRecDepth 8192 in
-example : totalGroups = 465 := by decide
+example : totalGroups = 504 := by decide
 set_option maxRecDepth 8192 in
-example : totalNorms = 483 := by decide
+example : totalNorms = 522 := by decide
 
 end Lexguard.Google.CorpusInventory

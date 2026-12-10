@@ -3,9 +3,10 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48649506616 passed at 93b7662; 449 groups, 467 norms, 185 named theorems. General paid graph v2 verified: 82 primary, 40 contextual links, 84 blocks. 284 unique candidate mappings; 51 authority mappings (37 structurally validated).
+- CI 48657112690 passed at a604abc: 465 groups, 483 norms, 185 named theorems. Product alignment 48657112705 and general capture 48657112818 passed; 284 earlier unique candidate mappings.
+- Privacy product capture 48657112764 failed at version marker after successful retrieval and segmentation (471 blocks); persisted partial capture evidence. Other product jobs passed.
 ## New
-- Google Privacy Policy current version changed to December 10 2026; November 30 corpus preserved historical. Archive and official comparison located, separate source ID registered and visible version guard wired into capture CI. Partial comparison review; legal-request-review statement removed from explanatory text, no practice change inferred. Current-version formalization/capture pending.
-- 16 new general ToS groups from first sections of July 30 2026 agreement; expected 465 groups/483 norms. Anchor alignment and compilation pending. Existing historical privacy models not counted twice.
+- Current rendered policy effective December 10 confirmed. 39 version-specific selected representations modeled, historical 20 privacy groups retained. Expected version-inclusive total 504 groups/522 norms. New CI pending. Archive and comparison unavailable this iteration, no full diff.
+- Main-region version gate rewritten to check integrity-bound DOM date label, not only leaf extraction. Live verification pending.
 ## Next
-Verify CI and version capture; complete privacy comparison and version-specific corpus; align 16 ToS groups and expand remaining terms; capture virtual items dependency and independent validation. No actual violation established. No human action required.
+Verify version gate and compilation; align current privacy and 16 general ToS groups; expand complete block coverage, incorporated dependencies, independent validation. No actual violation established. No human action required.
