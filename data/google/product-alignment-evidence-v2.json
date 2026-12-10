@@ -1,0 +1,1663 @@
+{
+  "run_id": 48444629204,
+  "head": "5fe2f039e0f5abaff03ec9899ee983052086bd49",
+  "status": "candidate_matches_not_semantic_validation",
+  "records": [
+    {
+      "provisional_id": "paid-contract",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-19-d214d8514442139e763e1936588d3a91bc6bd9e65ede1be21ca267e4701926e4",
+          "tag": "p",
+          "ordinal": 19,
+          "sha256": "d214d8514442139e763e1936588d3a91bc6bd9e65ede1be21ca267e4701926e4",
+          "start_byte": 1929,
+          "end_byte_exclusive": 2358,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-platform",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-28-2d7b890343677b34043802f2e41c3dcabf78c20b987c406e86d68e52ec6f36b5",
+          "tag": "p",
+          "ordinal": 28,
+          "sha256": "2d7b890343677b34043802f2e41c3dcabf78c20b987c406e86d68e52ec6f36b5",
+          "start_byte": 3916,
+          "end_byte_exclusive": 4509,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-virtual",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-30-c125b618755bd8c1ef5b8c8687d477ed420f83b2b0f5f5c75a37911bc38f729b",
+          "tag": "p",
+          "ordinal": 30,
+          "sha256": "c125b618755bd8c1ef5b8c8687d477ed420f83b2b0f5f5c75a37911bc38f729b",
+          "start_byte": 4574,
+          "end_byte_exclusive": 5698,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-payment",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-35-65b47fcd66b39e61335c13f473e2cabccb2014d16e0a15e9ee575cde07fead01",
+          "tag": "p",
+          "ordinal": 35,
+          "sha256": "65b47fcd66b39e61335c13f473e2cabccb2014d16e0a15e9ee575cde07fead01",
+          "start_byte": 6021,
+          "end_byte_exclusive": 6883,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-renewal",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-36-f6d22b2ed21adacd39657a2ad815f2c1192d83fcbe78b3f25eecdadb707b71aa",
+          "tag": "p",
+          "ordinal": 36,
+          "sha256": "f6d22b2ed21adacd39657a2ad815f2c1192d83fcbe78b3f25eecdadb707b71aa",
+          "start_byte": 6884,
+          "end_byte_exclusive": 8589,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-third-party",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-35-65b47fcd66b39e61335c13f473e2cabccb2014d16e0a15e9ee575cde07fead01",
+          "tag": "p",
+          "ordinal": 35,
+          "sha256": "65b47fcd66b39e61335c13f473e2cabccb2014d16e0a15e9ee575cde07fead01",
+          "start_byte": 6021,
+          "end_byte_exclusive": 6883,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-cancel",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-48-bcd2466348d989171cfc7ad5900401125e9c4d02411a5cb6b97f8940b89b7e46",
+          "tag": "p",
+          "ordinal": 48,
+          "sha256": "bcd2466348d989171cfc7ad5900401125e9c4d02411a5cb6b97f8940b89b7e46",
+          "start_byte": 10974,
+          "end_byte_exclusive": 11471,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-refund",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-50-2b6d71d0b7f4611748a9d7f6bef16e5b8e66aaef87e31392eb72cdf15735f39a",
+          "tag": "p",
+          "ordinal": 50,
+          "sha256": "2b6d71d0b7f4611748a9d7f6bef16e5b8e66aaef87e31392eb72cdf15735f39a",
+          "start_byte": 11544,
+          "end_byte_exclusive": 12238,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-defect",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-50-2b6d71d0b7f4611748a9d7f6bef16e5b8e66aaef87e31392eb72cdf15735f39a",
+          "tag": "p",
+          "ordinal": 50,
+          "sha256": "2b6d71d0b7f4611748a9d7f6bef16e5b8e66aaef87e31392eb72cdf15735f39a",
+          "start_byte": 11544,
+          "end_byte_exclusive": 12238,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-license",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-54-1d05b791225c4b6ce386e57e54a5ee88447954bd6e7c83eedbd5c441fea37f2b",
+          "tag": "p",
+          "ordinal": 54,
+          "sha256": "1d05b791225c4b6ce386e57e54a5ee88447954bd6e7c83eedbd5c441fea37f2b",
+          "start_byte": 12473,
+          "end_byte_exclusive": 13144,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-rental-remedy",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-68-4730cfae1d6aa5fba4a15dc7a4866a1364e51f1d1a525b82064686d4f7a88a6d",
+          "tag": "li",
+          "ordinal": 68,
+          "sha256": "4730cfae1d6aa5fba4a15dc7a4866a1364e51f1d1a525b82064686d4f7a88a6d",
+          "start_byte": 14557,
+          "end_byte_exclusive": 14721,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-purchase-remedy",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-69-594e1888830d386dc0bb6183d6a5982207009f2a40d90dc6ce73f58976094cec",
+          "tag": "li",
+          "ordinal": 69,
+          "sha256": "594e1888830d386dc0bb6183d6a5982207009f2a40d90dc6ce73f58976094cec",
+          "start_byte": 14722,
+          "end_byte_exclusive": 15243,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-late-remedy",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-69-594e1888830d386dc0bb6183d6a5982207009f2a40d90dc6ce73f58976094cec",
+          "tag": "li",
+          "ordinal": 69,
+          "sha256": "594e1888830d386dc0bb6183d6a5982207009f2a40d90dc6ce73f58976094cec",
+          "start_byte": 14722,
+          "end_byte_exclusive": 15243,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-price",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-71-dd8ddfd9ee1af496ff18d70fc574bd51705c27c735131c184bd0213f2dc85adc",
+          "tag": "p",
+          "ordinal": 71,
+          "sha256": "dd8ddfd9ee1af496ff18d70fc574bd51705c27c735131c184bd0213f2dc85adc",
+          "start_byte": 15298,
+          "end_byte_exclusive": 16198,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-amend",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-73-573fca6bd58a6aa642722440e731eb79fae0719ca4d03a47128571b56e009f61",
+          "tag": "p",
+          "ordinal": 73,
+          "sha256": "573fca6bd58a6aa642722440e731eb79fae0719ca4d03a47128571b56e009f61",
+          "start_byte": 16260,
+          "end_byte_exclusive": 17494,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-reject",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-73-573fca6bd58a6aa642722440e731eb79fae0719ca4d03a47128571b56e009f61",
+          "tag": "p",
+          "ordinal": 73,
+          "sha256": "573fca6bd58a6aa642722440e731eb79fae0719ca4d03a47128571b56e009f61",
+          "start_byte": 16260,
+          "end_byte_exclusive": 17494,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-electronic",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-78-045682cf1adc90be86fe5a939fba97a309f1e6e6d7443219153d5bb9868ea80c",
+          "tag": "p",
+          "ordinal": 78,
+          "sha256": "045682cf1adc90be86fe5a939fba97a309f1e6e6d7443219153d5bb9868ea80c",
+          "start_byte": 18189,
+          "end_byte_exclusive": 19170,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-priority",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-84-dd3dddb717c04ee657fcb2afe7f7698226d39c15def3210ec3645638aad65823",
+          "tag": "p",
+          "ordinal": 84,
+          "sha256": "dd3dddb717c04ee657fcb2afe7f7698226d39c15def3210ec3645638aad65823",
+          "start_byte": 20441,
+          "end_byte_exclusive": 20784,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-bank-dispute",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-36-f6d22b2ed21adacd39657a2ad815f2c1192d83fcbe78b3f25eecdadb707b71aa",
+          "tag": "p",
+          "ordinal": 36,
+          "sha256": "f6d22b2ed21adacd39657a2ad815f2c1192d83fcbe78b3f25eecdadb707b71aa",
+          "start_byte": 6884,
+          "end_byte_exclusive": 8589,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-variable-amount",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-36-f6d22b2ed21adacd39657a2ad815f2c1192d83fcbe78b3f25eecdadb707b71aa",
+          "tag": "p",
+          "ordinal": 36,
+          "sha256": "f6d22b2ed21adacd39657a2ad815f2c1192d83fcbe78b3f25eecdadb707b71aa",
+          "start_byte": 6884,
+          "end_byte_exclusive": 8589,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "paid-revoke-payment",
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "candidates": [
+        {
+          "id": "block-37-bb4dd240db23514f1278c5841c696a1ce044769db41e6226b8394279c9954360",
+          "tag": "p",
+          "ordinal": 37,
+          "sha256": "bb4dd240db23514f1278c5841c696a1ce044769db41e6226b8394279c9954360",
+          "start_byte": 8590,
+          "end_byte_exclusive": 9191,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951536
+    },
+    {
+      "provisional_id": "drive-incorporation",
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "candidates": [
+        {
+          "id": "block-2-b1472fdc8d62f588f07d2b73528066271c0aead718c246bcdb5b5f6709e38bca",
+          "tag": "p",
+          "ordinal": 2,
+          "sha256": "b1472fdc8d62f588f07d2b73528066271c0aead718c246bcdb5b5f6709e38bca",
+          "start_byte": 41,
+          "end_byte_exclusive": 208,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951775
+    },
+    {
+      "provisional_id": "drive-privacy-status",
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "candidates": [
+        {
+          "id": "block-4-26c2644f193d7c90b289cd91d2a99b4891a3ecb65b205b0e302fb1c28fbcaa00",
+          "tag": "p",
+          "ordinal": 4,
+          "sha256": "26c2644f193d7c90b289cd91d2a99b4891a3ecb65b205b0e302fb1c28fbcaa00",
+          "start_byte": 409,
+          "end_byte_exclusive": 581,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951775
+    },
+    {
+      "provisional_id": "drive-ownership",
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "candidates": [
+        {
+          "id": "block-6-6161cd93cf189c299d037a741128b36c8f4c8d52cc80b53d75097ef87a5dddfa",
+          "tag": "p",
+          "ordinal": 6,
+          "sha256": "6161cd93cf189c299d037a741128b36c8f4c8d52cc80b53d75097ef87a5dddfa",
+          "start_byte": 598,
+          "end_byte_exclusive": 1148,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951775
+    },
+    {
+      "provisional_id": "drive-license",
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "candidates": [
+        {
+          "id": "block-6-6161cd93cf189c299d037a741128b36c8f4c8d52cc80b53d75097ef87a5dddfa",
+          "tag": "p",
+          "ordinal": 6,
+          "sha256": "6161cd93cf189c299d037a741128b36c8f4c8d52cc80b53d75097ef87a5dddfa",
+          "start_byte": 598,
+          "end_byte_exclusive": 1148,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951775
+    },
+    {
+      "provisional_id": "drive-control",
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "candidates": [
+        {
+          "id": "block-7-fa32a275b203558006fd5d64be64a6ed3f4c30b98e6ff6d52e6b8d7a21bc28be",
+          "tag": "p",
+          "ordinal": 7,
+          "sha256": "fa32a275b203558006fd5d64be64a6ed3f4c30b98e6ff6d52e6b8d7a21bc28be",
+          "start_byte": 1149,
+          "end_byte_exclusive": 1316,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951775
+    },
+    {
+      "provisional_id": "drive-private",
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "candidates": [
+        {
+          "id": "block-8-ea0984c605d6b57c247fb5f38bf915f3fb2a73ca671d6446bfcb1a7aa742267d",
+          "tag": "p",
+          "ordinal": 8,
+          "sha256": "ea0984c605d6b57c247fb5f38bf915f3fb2a73ca671d6446bfcb1a7aa742267d",
+          "start_byte": 1317,
+          "end_byte_exclusive": 1929,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951775
+    },
+    {
+      "provisional_id": "drive-transfer",
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "candidates": [
+        {
+          "id": "block-8-ea0984c605d6b57c247fb5f38bf915f3fb2a73ca671d6446bfcb1a7aa742267d",
+          "tag": "p",
+          "ordinal": 8,
+          "sha256": "ea0984c605d6b57c247fb5f38bf915f3fb2a73ca671d6446bfcb1a7aa742267d",
+          "start_byte": 1317,
+          "end_byte_exclusive": 1929,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951775
+    },
+    {
+      "provisional_id": "drive-inheritance",
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "candidates": [
+        {
+          "id": "block-8-ea0984c605d6b57c247fb5f38bf915f3fb2a73ca671d6446bfcb1a7aa742267d",
+          "tag": "p",
+          "ordinal": 8,
+          "sha256": "ea0984c605d6b57c247fb5f38bf915f3fb2a73ca671d6446bfcb1a7aa742267d",
+          "start_byte": 1317,
+          "end_byte_exclusive": 1929,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951775
+    },
+    {
+      "provisional_id": "drive-disclosure",
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "candidates": [
+        {
+          "id": "block-8-ea0984c605d6b57c247fb5f38bf915f3fb2a73ca671d6446bfcb1a7aa742267d",
+          "tag": "p",
+          "ordinal": 8,
+          "sha256": "ea0984c605d6b57c247fb5f38bf915f3fb2a73ca671d6446bfcb1a7aa742267d",
+          "start_byte": 1317,
+          "end_byte_exclusive": 1929,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951775
+    },
+    {
+      "provisional_id": "drive-marketing",
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "candidates": [
+        {
+          "id": "block-9-c6b927fe9d96e6bd2539542799256d71e1788e1ab405e590f1088efd12ef3d54",
+          "tag": "p",
+          "ordinal": 9,
+          "sha256": "c6b927fe9d96e6bd2539542799256d71e1788e1ab405e590f1088efd12ef3d54",
+          "start_byte": 1930,
+          "end_byte_exclusive": 1998,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951775
+    },
+    {
+      "provisional_id": "drive-review",
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "candidates": [
+        {
+          "id": "block-11-9c8cee88f137a418db413b22f53652d308558257ca08484cd97c3563e4093392",
+          "tag": "p",
+          "ordinal": 11,
+          "sha256": "9c8cee88f137a418db413b22f53652d308558257ca08484cd97c3563e4093392",
+          "start_byte": 2019,
+          "end_byte_exclusive": 2313,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951775
+    },
+    {
+      "provisional_id": "drive-removal",
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "candidates": [
+        {
+          "id": "block-11-9c8cee88f137a418db413b22f53652d308558257ca08484cd97c3563e4093392",
+          "tag": "p",
+          "ordinal": 11,
+          "sha256": "9c8cee88f137a418db413b22f53652d308558257ca08484cd97c3563e4093392",
+          "start_byte": 2019,
+          "end_byte_exclusive": 2313,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951775
+    },
+    {
+      "provisional_id": "drive-no-review-duty",
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "candidates": [
+        {
+          "id": "block-11-9c8cee88f137a418db413b22f53652d308558257ca08484cd97c3563e4093392",
+          "tag": "p",
+          "ordinal": 11,
+          "sha256": "9c8cee88f137a418db413b22f53652d308558257ca08484cd97c3563e4093392",
+          "start_byte": 2019,
+          "end_byte_exclusive": 2313,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951775
+    },
+    {
+      "provisional_id": "drive-notice",
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "candidates": [
+        {
+          "id": "block-13-6d2620c3f95a4fdcfd719dfc2e75685c26b9fc559077edcbd9ba218ec599666c",
+          "tag": "p",
+          "ordinal": 13,
+          "sha256": "6d2620c3f95a4fdcfd719dfc2e75685c26b9fc559077edcbd9ba218ec599666c",
+          "start_byte": 2352,
+          "end_byte_exclusive": 2588,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951775
+    },
+    {
+      "provisional_id": "drive-reasons",
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "candidates": [
+        {
+          "id": "block-13-6d2620c3f95a4fdcfd719dfc2e75685c26b9fc559077edcbd9ba218ec599666c",
+          "tag": "p",
+          "ordinal": 13,
+          "sha256": "6d2620c3f95a4fdcfd719dfc2e75685c26b9fc559077edcbd9ba218ec599666c",
+          "start_byte": 2352,
+          "end_byte_exclusive": 2588,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951775
+    },
+    {
+      "provisional_id": "drive-suspend",
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "candidates": [
+        {
+          "id": "block-18-85879cd1768fdab00e4bacca7765872d7ecacdb577a8a03c449d48ffa0b99d72",
+          "tag": "p",
+          "ordinal": 18,
+          "sha256": "85879cd1768fdab00e4bacca7765872d7ecacdb577a8a03c449d48ffa0b99d72",
+          "start_byte": 2806,
+          "end_byte_exclusive": 2968,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951775
+    },
+    {
+      "provisional_id": "drive-appeal",
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "candidates": [
+        {
+          "id": "block-22-e994532db153008edf573ce83a55a9938b0a8963d8493cb13fe3e18349649f90",
+          "tag": "p",
+          "ordinal": 22,
+          "sha256": "e994532db153008edf573ce83a55a9938b0a8963d8493cb13fe3e18349649f90",
+          "start_byte": 3332,
+          "end_byte_exclusive": 3532,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951775
+    },
+    {
+      "provisional_id": "play-priority",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-4-bdefd768404bbb88e7ef9d62366709cfe8955d2b3f016b3e3ad3e36d2cdfae3f",
+          "tag": "p",
+          "ordinal": 4,
+          "sha256": "bdefd768404bbb88e7ef9d62366709cfe8955d2b3f016b3e3ad3e36d2cdfae3f",
+          "start_byte": 87,
+          "end_byte_exclusive": 884,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-amendment",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-17-31517e830ba80f3d192bdcfc851e4d24c8b14667f836b19f9b039c223455d58c",
+          "tag": "p",
+          "ordinal": 17,
+          "sha256": "31517e830ba80f3d192bdcfc851e4d24c8b14667f836b19f9b039c223455d58c",
+          "start_byte": 7985,
+          "end_byte_exclusive": 8726,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-decline",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-17-31517e830ba80f3d192bdcfc851e4d24c8b14667f836b19f9b039c223455d58c",
+          "tag": "p",
+          "ordinal": 17,
+          "sha256": "31517e830ba80f3d192bdcfc851e4d24c8b14667f836b19f9b039c223455d58c",
+          "start_byte": 7985,
+          "end_byte_exclusive": 8726,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-seller",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-20-c131f8a55167d9c7dab30cab068c304533c287a6f9a3d55c7727a1d446dd7956",
+          "tag": "p",
+          "ordinal": 20,
+          "sha256": "c131f8a55167d9c7dab30cab068c304533c287a6f9a3d55c7727a1d446dd7956",
+          "start_byte": 8933,
+          "end_byte_exclusive": 9126,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-final-sales",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-33-b741c28d090f6629d1afb344da25ca435bb4387571926dca966274c4c4a86752",
+          "tag": "p",
+          "ordinal": 33,
+          "sha256": "b741c28d090f6629d1afb344da25ca435bb4387571926dca966274c4c4a86752",
+          "start_byte": 13255,
+          "end_byte_exclusive": 13788,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-renewal",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-34-d2164a8e9f972ceba2bf83cd24ef79d33ec433847c4f74c7471e0ac649cf0e46",
+          "tag": "p",
+          "ordinal": 34,
+          "sha256": "d2164a8e9f972ceba2bf83cd24ef79d33ec433847c4f74c7471e0ac649cf0e46",
+          "start_byte": 13789,
+          "end_byte_exclusive": 14012,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-price",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-38-ab6dc5ee015fe5cb4a7e68a5e03398175493e9e09e8f27caeaf68983142d11a9",
+          "tag": "p",
+          "ordinal": 38,
+          "sha256": "ab6dc5ee015fe5cb4a7e68a5e03398175493e9e09e8f27caeaf68983142d11a9",
+          "start_byte": 15510,
+          "end_byte_exclusive": 16613,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-license",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-41-d3af7759b6a9aaae041cae46ff84d757bcb462e4fb3753ad3d7d24b07c8bf07b",
+          "tag": "p",
+          "ordinal": 41,
+          "sha256": "d3af7759b6a9aaae041cae46ff84d757bcb462e4fb3753ad3d7d24b07c8bf07b",
+          "start_byte": 17196,
+          "end_byte_exclusive": 17823,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-termination",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-42-31029884e32834d19ea3019a906b2fe0c6f196d861efefdba52132c02f89539e",
+          "tag": "p",
+          "ordinal": 42,
+          "sha256": "31029884e32834d19ea3019a906b2fe0c6f196d861efefdba52132c02f89539e",
+          "start_byte": 17824,
+          "end_byte_exclusive": 18054,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-removal",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-53-a5b8b1e321cba700ce176229026e64e249bf86b6819a979c9991a0ced57b82ac",
+          "tag": "p",
+          "ordinal": 53,
+          "sha256": "a5b8b1e321cba700ce176229026e64e249bf86b6819a979c9991a0ced57b82ac",
+          "start_byte": 20819,
+          "end_byte_exclusive": 21835,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-remedy",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-53-a5b8b1e321cba700ce176229026e64e249bf86b6819a979c9991a0ced57b82ac",
+          "tag": "p",
+          "ordinal": 53,
+          "sha256": "a5b8b1e321cba700ce176229026e64e249bf86b6819a979c9991a0ced57b82ac",
+          "start_byte": 20819,
+          "end_byte_exclusive": 21835,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-access",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-6-cd4f3957f2ea69365919f5ea53509dfc638f5cebe264fe8a9a2c273d999e066a",
+          "tag": "p",
+          "ordinal": 6,
+          "sha256": "cd4f3957f2ea69365919f5ea53509dfc638f5cebe264fe8a9a2c273d999e066a",
+          "start_byte": 912,
+          "end_byte_exclusive": 1683,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-region",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-6-cd4f3957f2ea69365919f5ea53509dfc638f5cebe264fe8a9a2c273d999e066a",
+          "tag": "p",
+          "ordinal": 6,
+          "sha256": "cd4f3957f2ea69365919f5ea53509dfc638f5cebe264fe8a9a2c273d999e066a",
+          "start_byte": 912,
+          "end_byte_exclusive": 1683,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-age",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-7-de6da5f8b7df4912d5f1507e5e1f26dc9d50ed355219c42ed114779f9d1494b5",
+          "tag": "p",
+          "ordinal": 7,
+          "sha256": "de6da5f8b7df4912d5f1507e5e1f26dc9d50ed355219c42ed114779f9d1494b5",
+          "start_byte": 1684,
+          "end_byte_exclusive": 2198,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-data-fees",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-8-9a68831d8e9280215c92f529855d40ebf3d1c6c9583c5688f3e4141b7d9eaff9",
+          "tag": "p",
+          "ordinal": 8,
+          "sha256": "9a68831d8e9280215c92f529855d40ebf3d1c6c9583c5688f3e4141b7d9eaff9",
+          "start_byte": 2199,
+          "end_byte_exclusive": 2622,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-update",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-9-b0c6634dc45465627eec13db5639dc302804153fe21e0d963ee0d3ed8c605b57",
+          "tag": "p",
+          "ordinal": 9,
+          "sha256": "b0c6634dc45465627eec13db5639dc302804153fe21e0d963ee0d3ed8c605b57",
+          "start_byte": 2623,
+          "end_byte_exclusive": 3533,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-critical-update",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-9-b0c6634dc45465627eec13db5639dc302804153fe21e0d963ee0d3ed8c605b57",
+          "tag": "p",
+          "ordinal": 9,
+          "sha256": "b0c6634dc45465627eec13db5639dc302804153fe21e0d963ee0d3ed8c605b57",
+          "start_byte": 2623,
+          "end_byte_exclusive": 3533,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-system-data",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-10-2ca244fffbe32fa6411d23406169c5d0df32430088c25b6deafcf88fdda0f130",
+          "tag": "p",
+          "ordinal": 10,
+          "sha256": "2ca244fffbe32fa6411d23406169c5d0df32430088c25b6deafcf88fdda0f130",
+          "start_byte": 3534,
+          "end_byte_exclusive": 4223,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-provider-data",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-11-c4b957f8a3f64d83ef924e6b0b2a0a988dc7b77aea3e7cd1fec4cec05d6d35f0",
+          "tag": "p",
+          "ordinal": 11,
+          "sha256": "c4b957f8a3f64d83ef924e6b0b2a0a988dc7b77aea3e7cd1fec4cec05d6d35f0",
+          "start_byte": 4224,
+          "end_byte_exclusive": 4630,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-family-data",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-12-c6f62c1c0bff7386570c89d776b375886b244f0bfaeff4611b09ac0e831aef18",
+          "tag": "p",
+          "ordinal": 12,
+          "sha256": "c6f62c1c0bff7386570c89d776b375886b244f0bfaeff4611b09ac0e831aef18",
+          "start_byte": 4631,
+          "end_byte_exclusive": 5417,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-security",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-13-a537dc00a06296f82dadd4d1427a85ed605dc603165e09c722aa8b2fa05a48d0",
+          "tag": "p",
+          "ordinal": 13,
+          "sha256": "a537dc00a06296f82dadd4d1427a85ed605dc603165e09c722aa8b2fa05a48d0",
+          "start_byte": 5418,
+          "end_byte_exclusive": 5889,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-harvest",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-13-a537dc00a06296f82dadd4d1427a85ed605dc603165e09c722aa8b2fa05a48d0",
+          "tag": "p",
+          "ordinal": 13,
+          "sha256": "a537dc00a06296f82dadd4d1427a85ed605dc603165e09c722aa8b2fa05a48d0",
+          "start_byte": 5418,
+          "end_byte_exclusive": 5889,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-disabled",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-14-4f87be121cc4b5913fc0215265ff7d24afb11493feaaed1b621b9ad239d81aa7",
+          "tag": "p",
+          "ordinal": 14,
+          "sha256": "4f87be121cc4b5913fc0215265ff7d24afb11493feaaed1b621b9ad239d81aa7",
+          "start_byte": 5890,
+          "end_byte_exclusive": 6632,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-malware",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-15-d7d793abd38199c91477380ee1556d222e88763866cd166d11e39f6d846e84ca",
+          "tag": "p",
+          "ordinal": 15,
+          "sha256": "d7d793abd38199c91477380ee1556d222e88763866cd166d11e39f6d846e84ca",
+          "start_byte": 6633,
+          "end_byte_exclusive": 7439,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-malware-controls",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-15-d7d793abd38199c91477380ee1556d222e88763866cd166d11e39f6d846e84ca",
+          "tag": "p",
+          "ordinal": 15,
+          "sha256": "d7d793abd38199c91477380ee1556d222e88763866cd166d11e39f6d846e84ca",
+          "start_byte": 6633,
+          "end_byte_exclusive": 7439,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-instant",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-16-f588bfa8dc7d608c7b09eee36a0632087baabb63d1a8a4615133a400ebd93334",
+          "tag": "p",
+          "ordinal": 16,
+          "sha256": "f588bfa8dc7d608c7b09eee36a0632087baabb63d1a8a4615133a400ebd93334",
+          "start_byte": 7440,
+          "end_byte_exclusive": 7984,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-instant-off",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-16-f588bfa8dc7d608c7b09eee36a0632087baabb63d1a8a4615133a400ebd93334",
+          "tag": "p",
+          "ordinal": 16,
+          "sha256": "f588bfa8dc7d608c7b09eee36a0632087baabb63d1a8a4615133a400ebd93334",
+          "start_byte": 7440,
+          "end_byte_exclusive": 7984,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-confirmation",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-25-0305c5cad9e3e336266b48ff13df179ca5cedc69e6f61c1ae34213b71c45ac54",
+          "tag": "p",
+          "ordinal": 25,
+          "sha256": "0305c5cad9e3e336266b48ff13df179ca5cedc69e6f61c1ae34213b71c45ac54",
+          "start_byte": 9615,
+          "end_byte_exclusive": 9835,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-preorder",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-26-a05709341153042824f2e4795c41364edc43fd24edd495b3081fc54f3909966c",
+          "tag": "p",
+          "ordinal": 26,
+          "sha256": "a05709341153042824f2e4795c41364edc43fd24edd495b3081fc54f3909966c",
+          "start_byte": 9836,
+          "end_byte_exclusive": 10388,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-preorder-cancel",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-26-a05709341153042824f2e4795c41364edc43fd24edd495b3081fc54f3909966c",
+          "tag": "p",
+          "ordinal": 26,
+          "sha256": "a05709341153042824f2e4795c41364edc43fd24edd495b3081fc54f3909966c",
+          "start_byte": 9836,
+          "end_byte_exclusive": 10388,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-family-payment",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-27-ddae9cc079d26d0996e7ef77346b24e2cb49a9d1f40cf1839cef439c9659e4e0",
+          "tag": "p",
+          "ordinal": 27,
+          "sha256": "ddae9cc079d26d0996e7ef77346b24e2cb49a9d1f40cf1839cef439c9659e4e0",
+          "start_byte": 10389,
+          "end_byte_exclusive": 10902,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-payment",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-28-c332b5b54251964f0f352668c91498ef78ae6b74dcf177e98ad3c4a02c286b13",
+          "tag": "p",
+          "ordinal": 28,
+          "sha256": "c332b5b54251964f0f352668c91498ef78ae6b74dcf177e98ad3c4a02c286b13",
+          "start_byte": 10903,
+          "end_byte_exclusive": 11294,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-payment-method",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-29-9ba5260b3ae6f421c862e22c550b84973fa2f541388fd6600c310674baec1cd6",
+          "tag": "p",
+          "ordinal": 29,
+          "sha256": "9ba5260b3ae6f421c862e22c550b84973fa2f541388fd6600c310674baec1cd6",
+          "start_byte": 11295,
+          "end_byte_exclusive": 11840,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-carrier",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-30-7934d80eca78ca08376b2436cc77d60ce37e3eec12f50a7896642bc1b93a8811",
+          "tag": "p",
+          "ordinal": 30,
+          "sha256": "7934d80eca78ca08376b2436cc77d60ce37e3eec12f50a7896642bc1b93a8811",
+          "start_byte": 11841,
+          "end_byte_exclusive": 12457,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-pricing",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-31-941e4dccf4a734c75e261f32179325601f89308f42980ca0d692d6ba0345a526",
+          "tag": "p",
+          "ordinal": 31,
+          "sha256": "941e4dccf4a734c75e261f32179325601f89308f42980ca0d692d6ba0345a526",
+          "start_byte": 12458,
+          "end_byte_exclusive": 12589,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-tax",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-32-bd5ff356ed58423c4d19b018662b585b34afc84674e7ffcf6940cf58362ba35d",
+          "tag": "p",
+          "ordinal": 32,
+          "sha256": "bd5ff356ed58423c4d19b018662b585b34afc84674e7ffcf6940cf58362ba35d",
+          "start_byte": 12590,
+          "end_byte_exclusive": 13254,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-refund-reversal",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-33-b741c28d090f6629d1afb344da25ca435bb4387571926dca966274c4c4a86752",
+          "tag": "p",
+          "ordinal": 33,
+          "sha256": "b741c28d090f6629d1afb344da25ca435bb4387571926dca966274c4c4a86752",
+          "start_byte": 13255,
+          "end_byte_exclusive": 13788,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-early-charge",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-34-d2164a8e9f972ceba2bf83cd24ef79d33ec433847c4f74c7471e0ac649cf0e46",
+          "tag": "p",
+          "ordinal": 34,
+          "sha256": "d2164a8e9f972ceba2bf83cd24ef79d33ec433847c4f74c7471e0ac649cf0e46",
+          "start_byte": 13789,
+          "end_byte_exclusive": 14012,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-trial",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-35-62010494e1957d3fc7f42498c9899fde4e81837f6e3541ff0e928e2078064637",
+          "tag": "p",
+          "ordinal": 35,
+          "sha256": "62010494e1957d3fc7f42498c9899fde4e81837f6e3541ff0e928e2078064637",
+          "start_byte": 14013,
+          "end_byte_exclusive": 14554,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-cancel",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-36-316f3f38c65b614d523f615c9090526a44965b9796cd9cb4a4cd1cb37f13f814",
+          "tag": "p",
+          "ordinal": 36,
+          "sha256": "316f3f38c65b614d523f615c9090526a44965b9796cd9cb4a4cd1cb37f13f814",
+          "start_byte": 14555,
+          "end_byte_exclusive": 15095,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-current-refund",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-36-316f3f38c65b614d523f615c9090526a44965b9796cd9cb4a4cd1cb37f13f814",
+          "tag": "p",
+          "ordinal": 36,
+          "sha256": "316f3f38c65b614d523f615c9090526a44965b9796cd9cb4a4cd1cb37f13f814",
+          "start_byte": 14555,
+          "end_byte_exclusive": 15095,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-print",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-37-2d39d8a9c467ff78b317baa07478d49c06e73a8b93589727ce46a1d8b959f9fd",
+          "tag": "p",
+          "ordinal": 37,
+          "sha256": "2d39d8a9c467ff78b317baa07478d49c06e73a8b93589727ce46a1d8b959f9fd",
+          "start_byte": 15096,
+          "end_byte_exclusive": 15509,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-price-consent",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-38-ab6dc5ee015fe5cb4a7e68a5e03398175493e9e09e8f27caeaf68983142d11a9",
+          "tag": "p",
+          "ordinal": 38,
+          "sha256": "ab6dc5ee015fe5cb4a7e68a5e03398175493e9e09e8f27caeaf68983142d11a9",
+          "start_byte": 15510,
+          "end_byte_exclusive": 16613,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-retry",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-39-e692cc685ad1fd3ccb481ad1b514e4b9a3f58e4eeee7fa88515d2a17e1ea9c89",
+          "tag": "p",
+          "ordinal": 39,
+          "sha256": "e692cc685ad1fd3ccb481ad1b514e4b9a3f58e4eeee7fa88515d2a17e1ea9c89",
+          "start_byte": 16614,
+          "end_byte_exclusive": 17168,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-payment-cancel",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-39-e692cc685ad1fd3ccb481ad1b514e4b9a3f58e4eeee7fa88515d2a17e1ea9c89",
+          "tag": "p",
+          "ordinal": 39,
+          "sha256": "e692cc685ad1fd3ccb481ad1b514e4b9a3f58e4eeee7fa88515d2a17e1ea9c89",
+          "start_byte": 16614,
+          "end_byte_exclusive": 17168,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-eula",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-41-d3af7759b6a9aaae041cae46ff84d757bcb462e4fb3753ad3d7d24b07c8bf07b",
+          "tag": "p",
+          "ordinal": 41,
+          "sha256": "d3af7759b6a9aaae041cae46ff84d757bcb462e4fb3753ad3d7d24b07c8bf07b",
+          "start_byte": 17196,
+          "end_byte_exclusive": 17823,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-beneficiary",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-50-85e69acd598eb04740620bfae426979a4561bf047c6a2d4749b5ff32d5f262cd",
+          "tag": "p",
+          "ordinal": 50,
+          "sha256": "85e69acd598eb04740620bfae426979a4561bf047c6a2d4749b5ff32d5f262cd",
+          "start_byte": 19572,
+          "end_byte_exclusive": 20334,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-defect",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-52-a1b6ef781ef85c05b9228251b289a7b3b9c8c2477c8d0942673025336139a06d",
+          "tag": "p",
+          "ordinal": 52,
+          "sha256": "a1b6ef781ef85c05b9228251b289a7b3b9c8c2477c8d0942673025336139a06d",
+          "start_byte": 20488,
+          "end_byte_exclusive": 20818,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-removal-notice",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-53-a5b8b1e321cba700ce176229026e64e249bf86b6819a979c9991a0ced57b82ac",
+          "tag": "p",
+          "ordinal": 53,
+          "sha256": "a5b8b1e321cba700ce176229026e64e249bf86b6819a979c9991a0ced57b82ac",
+          "start_byte": 20819,
+          "end_byte_exclusive": 21835,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-replacement",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-53-a5b8b1e321cba700ce176229026e64e249bf86b6819a979c9991a0ced57b82ac",
+          "tag": "p",
+          "ordinal": 53,
+          "sha256": "a5b8b1e321cba700ce176229026e64e249bf86b6819a979c9991a0ced57b82ac",
+          "start_byte": 20819,
+          "end_byte_exclusive": 21835,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-transfer",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-54-3999e12c05367c31bf31e65717a04d785b7a324095e99dca558c95c9ab38ebf7",
+          "tag": "p",
+          "ordinal": 54,
+          "sha256": "3999e12c05367c31bf31e65717a04d785b7a324095e99dca558c95c9ab38ebf7",
+          "start_byte": 21836,
+          "end_byte_exclusive": 22140,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-device-limit",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-55-ca2194aff1ed7347d3342edb8c888a78fc6676140aa9f6b28cddb8d8935bcc31",
+          "tag": "p",
+          "ordinal": 55,
+          "sha256": "ca2194aff1ed7347d3342edb8c888a78fc6676140aa9f6b28cddb8d8935bcc31",
+          "start_byte": 22141,
+          "end_byte_exclusive": 22435,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-dangerous",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-56-2c0fbb4017a55e3cdbd5c22651844bcf1938b5fcbdbd0a197830baf121ba3551",
+          "tag": "p",
+          "ordinal": 56,
+          "sha256": "2c0fbb4017a55e3cdbd5c22651844bcf1938b5fcbdbd0a197830baf121ba3551",
+          "start_byte": 22436,
+          "end_byte_exclusive": 22837,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    },
+    {
+      "provisional_id": "play-tv-rules",
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "candidates": [
+        {
+          "id": "block-57-44823e1b30cb3c376cdc5b0093cf152eb32c9a7188aa2f68487f3ac1f04a5f78",
+          "tag": "p",
+          "ordinal": 57,
+          "sha256": "44823e1b30cb3c376cdc5b0093cf152eb32c9a7188aa2f68487f3ac1f04a5f78",
+          "start_byte": 22838,
+          "end_byte_exclusive": 23035,
+          "status": "unreviewed"
+        }
+      ],
+      "status": "anchor_matched_unreviewed",
+      "job_id": 148804951805
+    }
+  ]
+}
