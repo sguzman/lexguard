@@ -23,4 +23,5 @@ bash -n scripts/align-youtube-addenda.sh
 bash scripts/test-align-youtube-addenda.sh
 bash -n scripts/inventory-paid-general.sh
 bash scripts/test-paid-general-registry.sh
+bash scripts/test-paid-evidence-graph.sh
 lake build
