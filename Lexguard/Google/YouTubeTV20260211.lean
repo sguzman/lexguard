@@ -7,21 +7,26 @@ def entry (id locator : String) (k : NormKind) (actor action : String) : ClauseE
   let norm : ContractNorm := { source := ref, kind := k, actor := actor, action := action }
   { source := ref, status := .unresolved, norms := [norm] }
 
+def scopedEntry (id locator : String) (k : NormKind) (actor action : String)
+    (conditions exceptions : List String) : ClauseEntry :=
+  let base := entry id locator k actor action
+  { base with norms := base.norms.map (fun n => { n with conditions := conditions, exceptions := exceptions }) }
+
 -- Selected original paraphrases of product-specific addendum.
 def corpus : List ClauseEntry :=
-  [ entry "tv-fee" "YouTubeTV / 4" .representation "Google" "Selected plan fee covers included content; add-ons may cost extra"
-  , entry "tv-instrument" "YouTubeTV / 4" .duty "User" "Keep valid payment instrument"
-  , entry "tv-promo" "YouTubeTV / 5" .effect "User" "Full price after promotion ends"
-  , entry "tv-household" "YouTubeTV / 6" .effect "User" "Six accounts limited to household or cohabiting family with periodic verification"
-  , entry "tv-recording" "YouTubeTV / 6" .prohibition "User" "No sharing recordings"
-  , entry "tv-streams" "YouTubeTV / 6" .effect "User" "Three simultaneous streams"
-  , entry "tv-devices" "YouTubeTV / 6" .effect "User" "Ten device registrations monthly and thirty yearly"
+  [ scopedEntry "tv-fee" "YouTubeTV / 4" .representation "Google" "No additional fee or surcharge for included plan content" [] ["Optional extra content/packages"]
+  , scopedEntry "tv-instrument" "YouTubeTV / 4" .duty "User" "Maintain current valid payment instrument" ["Continued content access"] []
+  , scopedEntry "tv-promo" "YouTubeTV / 5" .effect "User" "Pay standard plan price after promotion" ["Promotion expired"] []
+  , scopedEntry "tv-household" "YouTubeTV / 6" .effect "User" "Primary plus five shared accounts; shared users must reside together" ["Electronic check-ins every 30–90 days"] []
+  , scopedEntry "tv-recording" "YouTubeTV / 6" .prohibition "User" "Share recordings with anyone" [] []
+  , scopedEntry "tv-streams" "YouTubeTV / 6" .effect "User" "Concurrent stream limit of three" [] ["Section 8 anticipates possible different home-stream limits"]
+  , scopedEntry "tv-devices" "YouTubeTV / 6" .effect "User" "Register at most 10 devices per calendar month and 30 per calendar year per account" [] []
   , entry "tv-ownership" "YouTubeTV / 7" .effect "User" "No programming ownership even for saved copies"
-  , entry "tv-aggregated" "YouTubeTV / 8" .representation "Google" "May disclose aggregated data to partners"
-  , entry "tv-location" "YouTubeTV / 8" .representation "Google" "Use location and billing signals for availability"
-  , entry "tv-usage" "YouTubeTV / 8" .representation "Google" "May report usage patterns to partners"
-  , entry "tv-accounts" "YouTubeTV / 8" .representation "Google" "May link accounts across access points"
-  , entry "tv-marketing" "YouTubeTV / 8" .representation "Google" "Personalized recommendations and partner campaign metrics" ]
+  , scopedEntry "tv-aggregated" "YouTubeTV / 8" .representation "Google" "Possible aggregate data disclosure to content partners" ["Privacy policy governs"] []
+  , scopedEntry "tv-location" "YouTubeTV / 8" .representation "Google" "Use location to determine and grant content access; optional signup and billing signals" [] []
+  , scopedEntry "tv-usage" "YouTubeTV / 8" .representation "Google" "May monitor/report activity and inactivity to content partners" ["In accordance with privacy policy"] []
+  , scopedEntry "tv-accounts" "YouTubeTV / 8" .representation "Google" "Possible linkage of subscriber-owned accounts for personalization" [] []
+  , scopedEntry "tv-marketing" "YouTubeTV / 8" .representation "Google" "Personalized recommendations and possible partner metrics distribution" ["Within privacy policy scope"] [] ]
 
 example : corpus.length = 13 := by decide
 

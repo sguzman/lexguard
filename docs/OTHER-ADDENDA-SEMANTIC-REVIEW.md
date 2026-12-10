@@ -1,0 +1,5 @@
+# Remaining selected paid-service addenda — initial review
+
+Official source https://www.youtube.com/t/terms_paidservice effective 2026-02-11, reviewed 2026-12-10 UTC. 45 selected groups (13 TV, 16 Primetime, 16 Premium), 31 refined, 14 retained. All 94 selected addendum groups now have first-pass text dispositions when combined with the Sunday Ticket registry. Existing anchor metadata and section/line locators preserved; rendered source not hash-equated to capture. Not exhaustive or independent review. No actual violation established.
+
+Important follow-up: TV and Primetime location/partner measurement disclosures require fact-specific CCPA analysis; general privacy policy qualification not equivalent to statutory consent. TV §3 and §9 and Primetime §§1–2 and refund provisions are examples of unmodeled sections. Premium §9 immediate cancellation branch does not prove compliance in any specific jurisdiction. Check actual cancellation path and applicable law separately. General paid terms §§3 and 8 contain payment and electronic notice issues for subsequent triage. New CI pending.
