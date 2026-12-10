@@ -99,6 +99,282 @@
       "locator": "Respect others",
       "web_source_line": 111,
       "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-abuse",
+      "locator": "Don't abuse our services",
+      "web_source_line": 117,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-malware",
+      "locator": "Don't abuse our services",
+      "web_source_line": 118,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-bypass",
+      "locator": "Don't abuse our services",
+      "web_source_line": 119,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-ai-safety",
+      "locator": "Don't abuse our services",
+      "web_source_line": 120,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-fraud",
+      "locator": "Don't abuse our services",
+      "web_source_line": 121,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-origin",
+      "locator": "Don't abuse our services",
+      "web_source_line": 125,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-false-google",
+      "locator": "Don't abuse our services",
+      "web_source_line": 126,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-rights-violation",
+      "locator": "Don't abuse our services",
+      "web_source_line": 127,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-reverse-engineering",
+      "locator": "Don't abuse our services",
+      "web_source_line": 128,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-automation",
+      "locator": "Don't abuse our services",
+      "web_source_line": 129,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-ai-training",
+      "locator": "Don't abuse our services",
+      "web_source_line": 130,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-identity",
+      "locator": "Don't abuse our services",
+      "web_source_line": 131,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-encourage-breach",
+      "locator": "Don't abuse our services",
+      "web_source_line": 132,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-content-voluntary",
+      "locator": "Permission to use your content",
+      "web_source_line": 137,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-upload-rights",
+      "locator": "Permission to use your content",
+      "web_source_line": 137,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-account-eligibility",
+      "locator": "Your Google Account",
+      "web_source_line": 187,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-account-required",
+      "locator": "Your Google Account",
+      "web_source_line": 187,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-account-security",
+      "locator": "Your Google Account",
+      "web_source_line": 188,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-org-accept",
+      "locator": "Using Google services on behalf of an organization or business",
+      "web_source_line": 193,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-org-admin",
+      "locator": "Using Google services on behalf of an organization or business",
+      "web_source_line": 194,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-service-notices",
+      "locator": "Service-related communications",
+      "web_source_line": 197,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-feedback",
+      "locator": "Service-related communications",
+      "web_source_line": 199,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-network-use",
+      "locator": "Cellular, Wi-Fi, and other Network Connection Costs",
+      "web_source_line": 201,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-network-cost",
+      "locator": "Cellular, Wi-Fi, and other Network Connection Costs",
+      "web_source_line": 202,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-generated-ownership",
+      "locator": "Your content",
+      "web_source_line": 207,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-ip-notice",
+      "locator": "Your content",
+      "web_source_line": 212,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-repeat-infringers",
+      "locator": "Your content",
+      "web_source_line": 212,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-google-content",
+      "locator": "Google content",
+      "web_source_line": 214,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-branding",
+      "locator": "Google content",
+      "web_source_line": 214,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-other-content",
+      "locator": "Other content",
+      "web_source_line": 217,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-third-party-views",
+      "locator": "Other content",
+      "web_source_line": 217,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-software-use",
+      "locator": "Software in Google services",
+      "web_source_line": 222,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-software-license",
+      "locator": "Software in Google services",
+      "web_source_line": 224,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-open-source-priority",
+      "locator": "Software in Google services",
+      "web_source_line": 230,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-software-restrictions",
+      "locator": "Software in Google services",
+      "web_source_line": 232,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-professional-reliance",
+      "locator": "Warranty disclaimer",
+      "web_source_line": 240,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-stop-use",
+      "locator": "Suspending or terminating your access",
+      "web_source_line": 279,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-third-party-beneficiary",
+      "locator": "About these terms",
+      "web_source_line": 290,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-product-priority",
+      "locator": "About these terms",
+      "web_source_line": 293,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-severability",
+      "locator": "About these terms",
+      "web_source_line": 295,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-nonwaiver",
+      "locator": "About these terms",
+      "web_source_line": 296,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-amend-power",
+      "locator": "About these terms",
+      "web_source_line": 297,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-amend-reject",
+      "locator": "About these terms",
+      "web_source_line": 298,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-close-account",
+      "locator": "About these terms",
+      "web_source_line": 299,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-post-close",
+      "locator": "About these terms",
+      "web_source_line": 299,
+      "status": "initial_text_review_pending_snapshot_alignment"
+    },
+    {
+      "id": "tos-country-version",
+      "locator": "Definitions / country version",
+      "web_source_line": 318,
+      "status": "initial_text_review_pending_snapshot_alignment"
     }
   ]
 }

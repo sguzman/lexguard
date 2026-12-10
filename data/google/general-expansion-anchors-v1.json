@@ -537,6 +537,412 @@
           ],
           "min": 1,
           "max": 100
+        },
+        {
+          "id": "tos-abuse",
+          "all": [
+            "interfere",
+            "disrupt"
+          ],
+          "min": 79,
+          "max": 100
+        },
+        {
+          "id": "tos-malware",
+          "all": [
+            "introducing malware"
+          ],
+          "min": 79,
+          "max": 100
+        },
+        {
+          "id": "tos-bypass",
+          "all": [
+            "spamming",
+            "bypassing"
+          ],
+          "min": 79,
+          "max": 100
+        },
+        {
+          "id": "tos-ai-safety",
+          "all": [
+            "jailbreaking",
+            "bug testing"
+          ],
+          "min": 79,
+          "max": 100
+        },
+        {
+          "id": "tos-fraud",
+          "all": [
+            "fraudulent or deceptive"
+          ],
+          "min": 79,
+          "max": 100
+        },
+        {
+          "id": "tos-origin",
+          "all": [
+            "originate from you",
+            "originate from us"
+          ],
+          "min": 79,
+          "max": 100
+        },
+        {
+          "id": "tos-false-google",
+          "all": [
+            "originate from us",
+            "do not"
+          ],
+          "min": 79,
+          "max": 100
+        },
+        {
+          "id": "tos-rights-violation",
+          "all": [
+            "violate",
+            "legal rights"
+          ],
+          "min": 79,
+          "max": 100
+        },
+        {
+          "id": "tos-reverse-engineering",
+          "all": [
+            "reverse engineering",
+            "trade secrets"
+          ],
+          "min": 79,
+          "max": 100
+        },
+        {
+          "id": "tos-automation",
+          "all": [
+            "automated means",
+            "robots.txt"
+          ],
+          "min": 79,
+          "max": 100
+        },
+        {
+          "id": "tos-ai-training",
+          "all": [
+            "ai-generated content",
+            "machine learning models"
+          ],
+          "min": 79,
+          "max": 100
+        },
+        {
+          "id": "tos-identity",
+          "all": [
+            "misrepresenting",
+            "violate these terms"
+          ],
+          "min": 79,
+          "max": 100
+        },
+        {
+          "id": "tos-encourage-breach",
+          "all": [
+            "encourage others",
+            "violate these terms"
+          ],
+          "min": 79,
+          "max": 100
+        },
+        {
+          "id": "tos-content-voluntary",
+          "all": [
+            "no obligation",
+            "content"
+          ],
+          "min": 96,
+          "max": 105
+        },
+        {
+          "id": "tos-upload-rights",
+          "all": [
+            "necessary rights",
+            "lawful"
+          ],
+          "min": 96,
+          "max": 105
+        },
+        {
+          "id": "tos-account-eligibility",
+          "all": [
+            "age requirements",
+            "create a google account"
+          ],
+          "min": 128,
+          "max": 145
+        },
+        {
+          "id": "tos-account-required",
+          "all": [
+            "require",
+            "google account",
+            "gmail"
+          ],
+          "min": 128,
+          "max": 145
+        },
+        {
+          "id": "tos-account-security",
+          "all": [
+            "reasonable steps",
+            "secure"
+          ],
+          "min": 128,
+          "max": 145
+        },
+        {
+          "id": "tos-org-accept",
+          "all": [
+            "authorized representative",
+            "agree"
+          ],
+          "min": 128,
+          "max": 145
+        },
+        {
+          "id": "tos-org-admin",
+          "all": [
+            "administrator",
+            "disable"
+          ],
+          "min": 128,
+          "max": 145
+        },
+        {
+          "id": "tos-service-notices",
+          "all": [
+            "service announcements"
+          ],
+          "min": 128,
+          "max": 145
+        },
+        {
+          "id": "tos-feedback",
+          "all": [
+            "feedback",
+            "without obligation"
+          ],
+          "min": 128,
+          "max": 145
+        },
+        {
+          "id": "tos-network-use",
+          "all": [
+            "actively engaged",
+            "advertising"
+          ],
+          "min": 128,
+          "max": 150
+        },
+        {
+          "id": "tos-network-cost",
+          "all": [
+            "network usages",
+            "costs"
+          ],
+          "min": 128,
+          "max": 150
+        },
+        {
+          "id": "tos-generated-ownership",
+          "all": [
+            "claim ownership"
+          ],
+          "min": 145,
+          "max": 155
+        },
+        {
+          "id": "tos-ip-notice",
+          "all": [
+            "notice of the infringement",
+            "appropriate action"
+          ],
+          "min": 145,
+          "max": 155
+        },
+        {
+          "id": "tos-repeat-infringers",
+          "all": [
+            "repeat",
+            "infringers"
+          ],
+          "min": 145,
+          "max": 155
+        },
+        {
+          "id": "tos-google-content",
+          "all": [
+            "google’s content",
+            "additional terms"
+          ],
+          "min": 145,
+          "max": 160
+        },
+        {
+          "id": "tos-branding",
+          "all": [
+            "branding",
+            "legal notices"
+          ],
+          "min": 145,
+          "max": 160
+        },
+        {
+          "id": "tos-other-content",
+          "all": [
+            "permission",
+            "otherwise allowed by law"
+          ],
+          "min": 145,
+          "max": 160
+        },
+        {
+          "id": "tos-third-party-views",
+          "all": [
+            "reflect google’s views"
+          ],
+          "min": 145,
+          "max": 160
+        },
+        {
+          "id": "tos-software-use",
+          "all": [
+            "preloaded software",
+            "permission"
+          ],
+          "min": 150,
+          "max": 165
+        },
+        {
+          "id": "tos-software-license",
+          "all": [
+            "license we give you"
+          ],
+          "min": 150,
+          "max": 165
+        },
+        {
+          "id": "tos-open-source-priority",
+          "all": [
+            "open source license",
+            "override"
+          ],
+          "min": 150,
+          "max": 165
+        },
+        {
+          "id": "tos-software-restrictions",
+          "all": [
+            "copy",
+            "modify",
+            "lease"
+          ],
+          "min": 150,
+          "max": 165
+        },
+        {
+          "id": "tos-professional-reliance",
+          "all": [
+            "professional advice",
+            "rely"
+          ],
+          "min": 160,
+          "max": 178
+        },
+        {
+          "id": "tos-stop-use",
+          "all": [
+            "free to stop using"
+          ],
+          "min": 188,
+          "max": 198
+        },
+        {
+          "id": "tos-third-party-beneficiary",
+          "all": [
+            "legal rights",
+            "other people"
+          ],
+          "min": 195,
+          "max": 217
+        },
+        {
+          "id": "tos-product-priority",
+          "all": [
+            "conflict",
+            "will govern"
+          ],
+          "min": 195,
+          "max": 217
+        },
+        {
+          "id": "tos-severability",
+          "all": [
+            "not valid or enforceable"
+          ],
+          "min": 195,
+          "max": 217
+        },
+        {
+          "id": "tos-nonwaiver",
+          "all": [
+            "giving up",
+            "rights"
+          ],
+          "min": 195,
+          "max": 217
+        },
+        {
+          "id": "tos-amend-power",
+          "all": [
+            "update these terms",
+            "regulatory"
+          ],
+          "min": 195,
+          "max": 217
+        },
+        {
+          "id": "tos-amend-reject",
+          "all": [
+            "don’t agree",
+            "stop using"
+          ],
+          "min": 195,
+          "max": 217
+        },
+        {
+          "id": "tos-close-account",
+          "all": [
+            "closing your google account"
+          ],
+          "min": 195,
+          "max": 217
+        },
+        {
+          "id": "tos-post-close",
+          "all": [
+            "most current version"
+          ],
+          "min": 195,
+          "max": 217
+        },
+        {
+          "id": "tos-country-version",
+          "all": [
+            "associate your account",
+            "country"
+          ],
+          "min": 215,
+          "max": 245
         }
       ]
     }
