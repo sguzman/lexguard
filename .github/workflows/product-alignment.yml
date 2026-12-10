@@ -8,6 +8,7 @@ on:
       - 'scripts/align-product.sh'
       - 'scripts/align-youtube-addenda.sh'
       - 'scripts/probe-product.sh'
+      - 'scripts/inventory-paid-general.sh'
       - 'data/google/youtube-addendum-anchors.json'
       - 'data/google/product-anchors-pilot.json'
 permissions:

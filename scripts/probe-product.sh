@@ -37,4 +37,6 @@ fi
 if [[ "$id" == youtube-paid-us ]]; then
   bash scripts/align-youtube-addenda.sh "$dir" > "$out/addendum-anchors.jsonl"
   cat "$out/addendum-anchors.jsonl"
+  bash scripts/inventory-paid-general.sh "$dir" "$out/anchors.jsonl" > "$out/general-block-inventory.jsonl"
+  cat "$out/general-block-inventory.jsonl"
 fi

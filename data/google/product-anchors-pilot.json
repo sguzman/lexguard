@@ -420,14 +420,18 @@
           "all": [
             "separate contract",
             "order"
-          ]
+          ],
+          "min": 1,
+          "max": 84
         },
         {
           "id": "paid-platform",
           "all": [
             "governed",
             "other google product"
-          ]
+          ],
+          "min": 1,
+          "max": 84
         },
         {
           "id": "paid-virtual",
@@ -435,7 +439,9 @@
             "virtual items",
             "invalid",
             "terminated"
-          ]
+          ],
+          "min": 1,
+          "max": 84
         },
         {
           "id": "paid-payment",
@@ -443,14 +449,18 @@
             "payment",
             "taxes",
             "currency"
-          ]
+          ],
+          "min": 1,
+          "max": 84
         },
         {
           "id": "paid-renewal",
           "all": [
             "automatically renewing",
             "first day"
-          ]
+          ],
+          "min": 1,
+          "max": 84
         },
         {
           "id": "paid-third-party",
@@ -458,7 +468,9 @@
             "platform",
             "refunds",
             "charge"
-          ]
+          ],
+          "min": 1,
+          "max": 84
         },
         {
           "id": "paid-cancel",
@@ -476,28 +488,36 @@
           "all": [
             "7 working days",
             "virtual items"
-          ]
+          ],
+          "min": 1,
+          "max": 84
         },
         {
           "id": "paid-defect",
           "all": [
             "defective",
             "discretion"
-          ]
+          ],
+          "min": 1,
+          "max": 84
         },
         {
           "id": "paid-license",
           "all": [
             "non-exclusive",
             "commercial"
-          ]
+          ],
+          "min": 1,
+          "max": 84
         },
         {
           "id": "paid-rental-remedy",
           "all": [
             "rentals",
             "reasonable replacement"
-          ]
+          ],
+          "min": 1,
+          "max": 84
         },
         {
           "id": "paid-purchase-remedy",
@@ -505,7 +525,9 @@
             "purchased content",
             "five years",
             "replacement"
-          ]
+          ],
+          "min": 1,
+          "max": 84
         },
         {
           "id": "paid-late-remedy",
@@ -513,7 +535,9 @@
             "purchased content",
             "download",
             "partial"
-          ]
+          ],
+          "min": 1,
+          "max": 84
         },
         {
           "id": "paid-price",
@@ -521,7 +545,9 @@
             "reasonable notice",
             "pricing",
             "taxes"
-          ]
+          ],
+          "min": 1,
+          "max": 84
         },
         {
           "id": "paid-amend",
@@ -539,7 +565,9 @@
           "all": [
             "previously purchased",
             "accepted"
-          ]
+          ],
+          "min": 1,
+          "max": 84
         },
         {
           "id": "paid-electronic",
@@ -547,7 +575,9 @@
             "withdraw",
             "terminate",
             "required communications"
-          ]
+          ],
+          "min": 1,
+          "max": 84
         },
         {
           "id": "paid-priority",
@@ -576,7 +606,9 @@
             "notice",
             "variance",
             "currency"
-          ]
+          ],
+          "min": 1,
+          "max": 84
         },
         {
           "id": "paid-revoke-payment",
@@ -584,7 +616,539 @@
             "revoke",
             "removing",
             "payment"
-          ]
+          ],
+          "min": 1,
+          "max": 84
+        },
+        {
+          "id": "paid-affiliates",
+          "all": [
+            "alphabet",
+            "affiliates"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "1.1"
+        },
+        {
+          "id": "paid-incorporation",
+          "all": [
+            "usage rules",
+            "community guidelines",
+            "transactions"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "1.2"
+        },
+        {
+          "id": "paid-accept",
+          "all": [
+            "accept",
+            "each time",
+            "order"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "1.2"
+        },
+        {
+          "id": "paid-age",
+          "all": [
+            "age restrictions",
+            "family managers"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "2.1"
+        },
+        {
+          "id": "paid-device",
+          "all": [
+            "compatibility",
+            "device limitations"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "2.2"
+        },
+        {
+          "id": "paid-geo",
+          "all": [
+            "certain locations",
+            "available"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "2.3"
+        },
+        {
+          "id": "paid-geo-misrep",
+          "all": [
+            "misrepresent",
+            "circumvent"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "2.3"
+        },
+        {
+          "id": "paid-virtual-account",
+          "all": [
+            "active google account",
+            "virtual items"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "2.5"
+        },
+        {
+          "id": "paid-virtual-expiry",
+          "all": [
+            "not expire",
+            "virtual items"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "2.5"
+        },
+        {
+          "id": "paid-virtual-transfer",
+          "all": [
+            "sold",
+            "transferred",
+            "third parties"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "2.5"
+        },
+        {
+          "id": "paid-virtual-cash",
+          "all": [
+            "monetary value",
+            "currency"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "2.5"
+        },
+        {
+          "id": "paid-privacy",
+          "all": [
+            "personal data",
+            "privacy policy"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "2.6"
+        },
+        {
+          "id": "paid-instrument",
+          "all": [
+            "valid",
+            "accepted payment method",
+            "no-cost"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "3.1"
+        },
+        {
+          "id": "paid-recurring-auth",
+          "all": [
+            "electronic cash",
+            "authorize",
+            "recurring basis"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "3.1"
+        },
+        {
+          "id": "paid-fallback",
+          "all": [
+            "cannot be completed",
+            "payments profile"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "3.1"
+        },
+        {
+          "id": "paid-payment-notice",
+          "all": [
+            "unable to charge",
+            "where possible"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "3.1"
+        },
+        {
+          "id": "paid-payment-suspend",
+          "all": [
+            "reasonable amount of time",
+            "suspend"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "3.1"
+        },
+        {
+          "id": "paid-payment-change",
+          "all": [
+            "one day",
+            "designated payment method"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "3.1"
+        },
+        {
+          "id": "paid-trial",
+          "all": [
+            "trial period",
+            "automatically charged"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "3.2"
+        },
+        {
+          "id": "paid-discount",
+          "all": [
+            "eligibility criteria",
+            "prior to purchase"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "3.3"
+        },
+        {
+          "id": "paid-preorder-charge",
+          "all": [
+            "pre-order",
+            "charged",
+            "made available"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "3.4"
+        },
+        {
+          "id": "paid-preorder-cancel",
+          "all": [
+            "pre-order",
+            "cancel",
+            "any time"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "3.4"
+        },
+        {
+          "id": "paid-preorder-notice",
+          "all": [
+            "pre-order",
+            "notify"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "3.4"
+        },
+        {
+          "id": "paid-tax",
+          "all": [
+            "required to collect",
+            "each purchase"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "3.5"
+        },
+        {
+          "id": "paid-cancel-no-refund",
+          "all": [
+            "remaining days",
+            "refund or credit"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "4.1"
+        },
+        {
+          "id": "paid-refund-access",
+          "all": [
+            "receive a refund",
+            "terminate your access"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "4.2"
+        },
+        {
+          "id": "paid-extra-refunds",
+          "all": [
+            "additional rights of refund"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "4.3"
+        },
+        {
+          "id": "paid-public-presentation",
+          "all": [
+            "public presentation",
+            "copyright infringement"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "5"
+        },
+        {
+          "id": "paid-illegal",
+          "all": [
+            "illegal manner",
+            "illegal purpose"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "6"
+        },
+        {
+          "id": "paid-password-share",
+          "all": [
+            "password",
+            "did not order"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "6"
+        },
+        {
+          "id": "paid-copy-resale",
+          "all": [
+            "copy",
+            "rent",
+            "sublicense"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "6"
+        },
+        {
+          "id": "paid-security",
+          "all": [
+            "security technology",
+            "tamper"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "6"
+        },
+        {
+          "id": "paid-access-method",
+          "all": [
+            "means authorized"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "6"
+        },
+        {
+          "id": "paid-label",
+          "all": [
+            "proprietary notices",
+            "labels"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "6"
+        },
+        {
+          "id": "paid-service-change",
+          "all": [
+            "modify",
+            "ability to request a refund"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "7.1"
+        },
+        {
+          "id": "paid-availability",
+          "all": [
+            "availability",
+            "partners",
+            "policy reasons"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "7.2"
+        },
+        {
+          "id": "paid-price-reduction",
+          "all": [
+            "price protection",
+            "price reduction"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "7.3"
+        },
+        {
+          "id": "paid-price-cancel",
+          "all": [
+            "next subscription period",
+            "new price"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "7.3"
+        },
+        {
+          "id": "paid-amend-power",
+          "all": [
+            "regulatory",
+            "prevent abuse"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "7.4"
+        },
+        {
+          "id": "paid-amend-accept",
+          "all": [
+            "continued use",
+            "acceptance",
+            "notice period"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "7.4"
+        },
+        {
+          "id": "paid-amend-new-orders",
+          "all": [
+            "additional paid services",
+            "notice period"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "7.4"
+        },
+        {
+          "id": "paid-marketing",
+          "all": [
+            "marketing communications",
+            "customer surveys"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "8.1"
+        },
+        {
+          "id": "paid-marketing-optout",
+          "all": [
+            "notifications",
+            "manage",
+            "marketing"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "8.1"
+        },
+        {
+          "id": "paid-required-electronic",
+          "all": [
+            "required communications",
+            "electronic form"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "8.2"
+        },
+        {
+          "id": "paid-deemed-receipt",
+          "all": [
+            "deemed received",
+            "registered email"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "8.2"
+        },
+        {
+          "id": "paid-withdraw-consent",
+          "all": [
+            "withdraw",
+            "consent",
+            "contact us"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "8.2"
+        },
+        {
+          "id": "paid-prior-records",
+          "all": [
+            "validity and enforceability",
+            "financial obligations"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "8.2"
+        },
+        {
+          "id": "paid-report-content",
+          "all": [
+            "community guidelines",
+            "notify"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "9.1"
+        },
+        {
+          "id": "paid-support",
+          "all": [
+            "customer support",
+            "complaints"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "9.2"
+        },
+        {
+          "id": "paid-password-security",
+          "all": [
+            "password confidential",
+            "third-party applications"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "9.3"
+        },
+        {
+          "id": "paid-entity",
+          "all": [
+            "guam",
+            "northern mariana"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "9.4"
+        },
+        {
+          "id": "paid-incorporated-law",
+          "all": [
+            "governing law",
+            "limitation of liability"
+          ],
+          "min": 1,
+          "max": 84,
+          "declared_section": "9.5"
         }
       ]
     },

@@ -21,4 +21,6 @@ bash -n scripts/align-product.sh
 bash scripts/test-align-product.sh
 bash -n scripts/align-youtube-addenda.sh
 bash scripts/test-align-youtube-addenda.sh
+bash -n scripts/inventory-paid-general.sh
+bash scripts/test-paid-general-registry.sh
 lake build
