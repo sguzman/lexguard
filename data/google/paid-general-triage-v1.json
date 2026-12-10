@@ -5,7 +5,7 @@
   "reviewed_utc": "2026-12-10",
   "scope": "general paid terms only, sections 1–9, selected norm inventory; not complete block-level dispositions",
   "section_counts": {
-    "1": 4,
+    "1": 6,
     "2": 11,
     "3": 18,
     "4": 6,
@@ -432,6 +432,18 @@
       "section": "9.5",
       "web_source_line": 136,
       "status": "new_text_paraphrase_pending_snapshot_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-service-definition",
+      "section": "1",
+      "web_source_line": 28,
+      "status": "new_definition_pending_live_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-provider",
+      "section": "1.1",
+      "web_source_line": 31,
+      "status": "new_definition_pending_live_alignment_and_independent_review"
     }
   ]
 }

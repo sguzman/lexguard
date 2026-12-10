@@ -8,6 +8,6 @@ jq -r '.sources[]|select(.source=="youtube-paid-us")|.rules[].id' data/google/pr
 jq -r '.records[].id' data/google/paid-general-triage-v1.json | LC_ALL=C sort > "$tmp/triage"
 cmp "$tmp/lean" "$tmp/registry"
 cmp "$tmp/lean" "$tmp/triage"
-[[ $(wc -l < "$tmp/lean") == 73 ]]
-[[ $(uniq "$tmp/lean" | wc -l) == 73 ]]
+[[ $(wc -l < "$tmp/lean") == 75 ]]
+[[ $(uniq "$tmp/lean" | wc -l) == 75 ]]
 jq -e '.sources[]|select(.source=="youtube-paid-us")|all(.rules[]; .min>=1 and .max<=84 and .min<=.max and (.all|length)>0)' data/google/product-anchors-pilot.json

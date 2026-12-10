@@ -1,0 +1,7 @@
+# General paid-service block coverage — first unmapped review
+
+Run 48604022696, job 149357761684, commit 86c9774: 73/73 unique candidate matches. General inventory 84 blocks: 39 heading candidates, 39 uniquely anchored blocks, six unmapped paragraphs. All original metadata persisted, no corporate text copied. CI 48604022856 and capture 48604022621 passed.
+
+Official rendered agreement https://www.youtube.com/t/terms_paidservice effective February 11 2026, reviewed December 10 2026. Based on ordering and markup, unmapped 4 is reading guidance, 13 the service definition, 15 provider identity, 56 the shared restriction introduction (including attempts), 75 and 77 subsection labels. Correspondence inferred from source order, not byte/hash equated to CI capture. Two definitions added; five existing prohibition actions extended to attempts; 9.4 transaction entity remains separately modeled. Two new lexical rules tied to observed ordinals, not yet matched. No new violation established.
+
+All six gaps have preliminary dispositions, not full semantic review. The 39 heading candidates still require classification, including effective date and scope/navigation headings. The 39 anchored blocks still require complete multi-norm and multi-passage review; a unique lexical match does not imply complete support. In particular, bank dispute/authorization, subscription changes and E-SIGN deemed receipt need scoped analysis. Next verify CI and live results, complete semantic disposition and broaden general Google terms and privacy review.

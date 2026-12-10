@@ -112,15 +112,15 @@ def corpus : List ClauseEntry :=
   , entry "paid-illegal" "6" .prohibition "User"
       "Use or attempt use for unlawful purposes"
   , entry "paid-password-share" "6" .prohibition "User"
-      "Share password to enable access to another person's unpurchased service"
+      "Share or attempt to share account password to enable access to a service the other person did not order"
   , entry "paid-copy-resale" "6" .prohibition "User"
-      "Copy, resell, rent or sublicense paid services to third parties"
+      "Copy, sell, rent or sublicense paid services to third parties, or attempt those acts"
   , entry "paid-security" "6" .prohibition "User"
-      "Tamper with protection technology or assist others in doing so"
+      "Circumvent, reverse engineer, alter, disable or otherwise tamper with protection technology, encourage or help others, or attempt those acts"
   , entry "paid-access-method" "6" .prohibition "User"
-      "Access through unauthorized means"
+      "Access or attempt access through unauthorized means"
   , entry "paid-label" "6" .prohibition "User"
-      "Remove proprietary identifiers"
+      "Remove or attempt to remove proprietary notices or labels"
   , entry "paid-service-change" "7.1" .power "Google"
       "Modify service under general YouTube terms without changing stated refund-request ability"
   , entry "paid-availability" "7.2" .effect "User"
@@ -156,7 +156,11 @@ def corpus : List ClauseEntry :=
   , entry "paid-entity" "9.4" .effect "User"
       "Contracting entity Google LLC except Guam and Northern Mariana Islands transactions with Google Digital Inc"
   , entry "paid-incorporated-law" "9.5" .effect "User"
-      "General YouTube governing law and liability rules incorporated subject to paid-terms priority" ]
+      "General YouTube governing law and liability rules incorporated subject to paid-terms priority"
+  , entry "paid-service-definition" "1" .definition "Paid Service"
+      "Paid access to platform features or content for one-time or recurring fees, including rentals, purchases, memberships and subscriptions"
+  , entry "paid-provider" "1.1" .definition "Google"
+      "Google LLC identified as service provider, distinct from transaction-specific contracting entity under section 9.4" ]
 
 inductive Remedy where
   | refundOrReplacement | discretionary | noRuleTriggered | unresolved
@@ -177,5 +181,5 @@ theorem lateLossDiscretionary :
 theorem uncertainPeriodUnresolved :
     purchaseRemedy .yes .unknown .yes = .unresolved := by rfl
 
-example : corpus.length = 73 := by decide
+example : corpus.length = 75 := by decide
 end Lexguard.Google.YouTubePaid20260211

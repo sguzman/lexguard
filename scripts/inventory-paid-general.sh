@@ -19,7 +19,7 @@ jq -ce --arg hash "$hash" --rawfile raw "$dir/segmented/text.txt" --slurpfile bl
   if ($lines|length)!=($blocks|length) then error("block count mismatch") else . end |
   [range(0;$lines|length) as $i | select($blocks[$i].tag=="h1" and ($lines[$i]|ascii_downcase|gsub("[[:space:]\u00a0]+";" ")|sub("^ ";"")|sub(" $";""))=="additional terms for youtube tv") | $i] as $start |
   if ($start|length)!=1 then error("first addendum boundary unresolved") else . end |
-  if ($anchors|length)!=73 or ($anchors|map(.provisional_id)|unique|length)!=73 or any($anchors[];.text_sha256!=$hash or .source!="youtube-paid-us") then error("anchor set mismatch") else . end |
+  if ($anchors|length)!=75 or ($anchors|map(.provisional_id)|unique|length)!=75 or any($anchors[];.text_sha256!=$hash or .source!="youtube-paid-us") then error("anchor set mismatch") else . end |
   if any($anchors[].candidates[];.ordinal >= $blocks[$start[0]].ordinal) then error("cross-product anchor") else . end |
   range(0;$start[0]) as $i |
   $blocks[$i] as $b |

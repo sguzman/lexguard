@@ -1,0 +1,120 @@
+{
+  "source": "https://www.youtube.com/t/terms_paidservice",
+  "effective_date": "2026-02-11",
+  "reviewed_utc": "2026-12-10",
+  "snapshot_text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+  "scope": "six initially unmapped paragraphs, inferred correspondence; not independent validation",
+  "records": [
+    {
+      "ordinal": 4,
+      "block": {
+        "id": "block-4-ba66c98421edb3a88efb4a205d0d887236863a5f668dea25c8e30a06271f2941",
+        "tag": "p",
+        "ordinal": 4,
+        "sha256": "ba66c98421edb3a88efb4a205d0d887236863a5f668dea25c8e30a06271f2941",
+        "start_byte": 150,
+        "end_byte_exclusive": 319,
+        "status": "unreviewed"
+      },
+      "status": "reading_guidance_and_scope_cross_reference",
+      "web_source_line": 12,
+      "note": "Directs reader to general and applicable additional terms; not a separate operative duty inferred from reading guidance.",
+      "identification": "inferred from order and tag in independently rendered official source; not byte/hash verified"
+    },
+    {
+      "ordinal": 13,
+      "block": {
+        "id": "block-13-8c89387cc3617540bd863903ab752cb0deb061781ac261ecfc6d8ac1c8b34812",
+        "tag": "p",
+        "ordinal": 13,
+        "sha256": "8c89387cc3617540bd863903ab752cb0deb061781ac261ecfc6d8ac1c8b34812",
+        "start_byte": 775,
+        "end_byte_exclusive": 1192,
+        "status": "unreviewed"
+      },
+      "status": "definition_added_pending_alignment",
+      "web_source_line": 28,
+      "related_ids": [
+        "paid-service-definition"
+      ],
+      "note": "Defines the paid-service category and illustrative offerings.",
+      "identification": "inferred from order and tag in independently rendered official source; not byte/hash verified"
+    },
+    {
+      "ordinal": 15,
+      "block": {
+        "id": "block-15-8f5f84fa6e7b62be0a5c57b28868481b00a09af270336022296688495ff49cf2",
+        "tag": "p",
+        "ordinal": 15,
+        "sha256": "8f5f84fa6e7b62be0a5c57b28868481b00a09af270336022296688495ff49cf2",
+        "start_byte": 1251,
+        "end_byte_exclusive": 1408,
+        "status": "unreviewed"
+      },
+      "status": "definition_added_pending_alignment",
+      "web_source_line": 31,
+      "related_ids": [
+        "paid-provider",
+        "paid-entity"
+      ],
+      "note": "Service provider is distinct from transaction counterparty; do not erase territorial exception in 9.4.",
+      "identification": "inferred from order and tag in independently rendered official source; not byte/hash verified"
+    },
+    {
+      "ordinal": 56,
+      "block": {
+        "id": "block-56-f01cb796f60c2f1a30e516858d1a2059a108c25e2e0ce61d7b0c16185cfaf301",
+        "tag": "p",
+        "ordinal": 56,
+        "sha256": "f01cb796f60c2f1a30e516858d1a2059a108c25e2e0ce61d7b0c16185cfaf301",
+        "start_byte": 13193,
+        "end_byte_exclusive": 13253,
+        "status": "unreviewed"
+      },
+      "status": "shared_scope_refined_pending_multi_passage_validation",
+      "web_source_line": 96,
+      "related_ids": [
+        "paid-illegal",
+        "paid-password-share",
+        "paid-copy-resale",
+        "paid-security",
+        "paid-access-method",
+        "paid-label"
+      ],
+      "note": "Introductory prohibition extends to attempts and all six list items; five action descriptions refined, illegal-use entry already included attempts.",
+      "identification": "inferred from order and tag in independently rendered official source; not byte/hash verified"
+    },
+    {
+      "ordinal": 75,
+      "block": {
+        "id": "block-75-9b547638b14cdb6fa2afd326a7282a71f69e81d06041f0f60a136c0525c50fbf",
+        "tag": "p",
+        "ordinal": 75,
+        "sha256": "9b547638b14cdb6fa2afd326a7282a71f69e81d06041f0f60a136c0525c50fbf",
+        "start_byte": 17544,
+        "end_byte_exclusive": 17589,
+        "status": "unreviewed"
+      },
+      "status": "structural_section_label",
+      "web_source_line": 122,
+      "note": "Section 8.1 label, not a standalone norm.",
+      "identification": "inferred from order and tag in independently rendered official source; not byte/hash verified"
+    },
+    {
+      "ordinal": 77,
+      "block": {
+        "id": "block-77-9572b61c840f012d4794192d04c47a6360e48af60bdf784ec3709b183fe7a6b3",
+        "tag": "p",
+        "ordinal": 77,
+        "sha256": "9572b61c840f012d4794192d04c47a6360e48af60bdf784ec3709b183fe7a6b3",
+        "start_byte": 18118,
+        "end_byte_exclusive": 18188,
+        "status": "unreviewed"
+      },
+      "status": "structural_section_label",
+      "web_source_line": 125,
+      "note": "Section 8.2 label, not a standalone norm.",
+      "identification": "inferred from order and tag in independently rendered official source; not byte/hash verified"
+    }
+  ]
+}

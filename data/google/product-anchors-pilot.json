@@ -1149,6 +1149,26 @@
           "min": 1,
           "max": 84,
           "declared_section": "9.5"
+        },
+        {
+          "id": "paid-service-definition",
+          "all": [
+            "one-time or recurring fees",
+            "channel memberships"
+          ],
+          "min": 13,
+          "max": 13,
+          "declared_section": "1"
+        },
+        {
+          "id": "paid-provider",
+          "all": [
+            "entity providing",
+            "google llc"
+          ],
+          "min": 15,
+          "max": 15,
+          "declared_section": "1.1"
         }
       ]
     },
