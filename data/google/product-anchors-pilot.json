@@ -154,7 +154,10 @@
           "all": [
             "family manager",
             "purchases"
-          ]
+          ],
+          "min": 12,
+          "max": 12,
+          "refinement": "observed candidate ordinal and general agreement boundary"
         },
         {
           "id": "play-security",
@@ -347,9 +350,10 @@
         {
           "id": "play-beneficiary",
           "all": [
-            "beneficiaries",
-            "licensors"
-          ]
+            "third party beneficiaries",
+            "third-party provisions"
+          ],
+          "refinement": "official paragraph wording"
         },
         {
           "id": "play-defect",
@@ -462,7 +466,10 @@
             "cancellation",
             "current billing period",
             "end"
-          ]
+          ],
+          "min": 1,
+          "max": 84,
+          "refinement": "observed candidate ordinal and general agreement boundary"
         },
         {
           "id": "paid-refund",
@@ -522,7 +529,10 @@
             "materially",
             "advance notice",
             "cancel"
-          ]
+          ],
+          "min": 1,
+          "max": 84,
+          "refinement": "observed candidate ordinal and general agreement boundary"
         },
         {
           "id": "paid-reject",
@@ -544,7 +554,10 @@
           "all": [
             "conflict",
             "take precedence"
-          ]
+          ],
+          "min": 1,
+          "max": 84,
+          "refinement": "observed candidate ordinal and general agreement boundary"
         },
         {
           "id": "paid-bank-dispute",
@@ -552,7 +565,10 @@
             "dispute",
             "bank",
             "transactions"
-          ]
+          ],
+          "min": 1,
+          "max": 84,
+          "refinement": "observed candidate ordinal and general agreement boundary"
         },
         {
           "id": "paid-variable-amount",

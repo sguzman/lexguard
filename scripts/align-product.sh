@@ -20,6 +20,7 @@ jq -ce --arg source "$source" --arg hash "$hash" --rawfile raw "$textfile" --slu
   $s.rules[] as $r |
   (if $s.text_sha256 != $hash then [] else
   [range(0; $blocks|length) as $i |
+    select(($blocks[$i].ordinal >= ($r.min // 0)) and ($blocks[$i].ordinal <= ($r.max // 1000000))) |
     ($lines[$i]|ascii_downcase) as $line |
     select(all($r.all[]; . as $token | $line|contains($token|ascii_downcase))) |
     $blocks[$i]] end) as $matches |

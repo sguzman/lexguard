@@ -3,12 +3,13 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48439968796 passed at 424b8ae; 291 groups, 309 norms, 146 named theorems, 30 mapped authorities and 33 validated links.
-- All 15 product captures and candidate segmentations passed, 1394 candidate blocks; 37 general anchors. No full semantic verification.
+- CI 48439968796 passed at 424b8ae; 291 groups, 309 norms, 146 named theorems, 30 authorities and 33 links.
+- Product alignment 48441051796: 86/92 unique, 5 ambiguous, 1 missing; exact candidate evidence persisted. All 15 sources captured/segmented.
+- CI 48441051777 failed at Drive record syntax. Repair pending CI.
 
 ## New
-- 92 keyword-conjunction anchor rules for Play, paid YouTube and Drive with snapshot guard. Targeted live pilot and fixtures pending.
-- Three new payment groups, expected 294 groups/312 norms; seven EFTA named theorems pending CI. Corrected Play recommendation and Drive procedure exceptions. EFTA qualified bank-dispute clause candidate, not established waiver or violation.
+- Refined six anchor rules, scoped YouTube to general paid agreement before addenda. No semantic validation.
+- Expected 294 groups/312 norms and 153 theorems after CI repair. No new current violation established.
 
 ## Next
-Inspect CI and anchor pilot, refine missing/ambiguous matches, map EFTA statutory/regulatory authority, expand paid addenda and complete general clause triage. No human action required.
+Verify repairs and refined anchors; map EFTA §1693e/l and Regulation E; model paid-service addenda and full clause triage. No human action required.

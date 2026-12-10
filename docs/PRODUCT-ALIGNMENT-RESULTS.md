@@ -1,0 +1,5 @@
+# Pilot results — 2026-12-10 UTC
+
+Run 48441051796: 92 rules, 86 unique, five ambiguous, one missing. Play 52/54; Drive 17/17; paid YouTube 17/21. Original exact candidate records retained. Unique candidates may omit other operative paragraphs; no legal validation implied.
+
+Refined family-data to observed block 12 (account data rather than payment obligation block 27). Official Play third-party provisions text uses third party beneficiaries and Third-Party Provisions, not licensors; corrected search. https://play.google.com/intl/en-us/about/play-terms/index.html §4. YouTube general paid-service section ends at ordinal 84 in the captured candidate inventory (9.5); bounded four ambiguous rules to that range to exclude addenda. See https://www.youtube.com/t/terms_paidservice §9.5 and subsequent separate headings. NFL Sunday Ticket installment-dispute clause (§7 payment plan) and its arbitration regime require separate review, not extension of general paid provisions. All six refinements pending live re-run. Snapshot guard retained. Main CI 48441051777 failed at Drive record indentation; repaired using separate let binding. No new violation established.

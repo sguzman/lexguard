@@ -4,9 +4,9 @@ namespace Lexguard.Google.Drive20251022
 
 def entry (id locator : String) (k : NormKind) (actor action : String) : ClauseEntry :=
   let ref : ClauseRef := ⟨"drive-terms", "2025-10-22-en", id, "https://www.google.com/drive/terms-of-service/", none, locator⟩
-  let norm : ContractNorm := { source := ref, kind := k, actor := actor, action := action,
-    exceptions := if id == "drive-notice" || id == "drive-reasons" then
-      ["Harm or liability", "Law or enforcement order", "Compromise investigation", "Service operation, integrity or security"] else [] }
+  let exc : List String := if id == "drive-notice" || id == "drive-reasons" then
+    ["Harm or liability", "Law or enforcement order", "Compromise investigation", "Service operation, integrity or security"] else []
+  let norm : ContractNorm := { source := ref, kind := k, actor := actor, action := action, exceptions := exc }
   { source := ref, status := .unresolved, norms := [norm] }
 
 -- Selected paraphrases; not complete passage review or legal conclusions.
