@@ -1,0 +1,7 @@
+# Residual general paid-service coverage
+
+Previous graph CI 48618648863 passed. Official https://www.youtube.com/t/terms_paidservice effective 2026-02-11 reopened December 10 2026, lines 53, 65, 67, 71, 92, 114, 126. Seven confirmed propositions from six blocks added as separate groups. Distinguish temporary inability to access after failed payment from discretionary termination after notice and reasonable time; distinguish general pricing power from recurring price-change notice. New registry contains expected block metadata, not a new matching result. All 82 IDs checked against model and anchor registry in JS. Historical 75-group graph and test retained as immutable prior evidence; update graph version after successful new live run. New CI and live alignment pending.
+
+The incorporated viewer policy was located directly through §2.5: https://support.google.com/youtube/answer/15333704 . Rendered Android variant retrieved; effective date not shown. Purchased items and promotional bonus items require separate expiry analysis. Age and location eligibility, limits, termination, refund routing, program changes and creator-payment restriction require policy-specific coverage. Inventory dependency as pending capture, not a claim of formalization. No expansion beyond Google. No legal violation established.
+
+Next verify 82-group alignment, merge evidence graph v2 and review remaining source hierarchy/coverage, broaden general Google terms/privacy. Independent validation remains open.

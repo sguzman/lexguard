@@ -3,10 +3,10 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48616008756 passed at cab3c06; 442 groups, 460 norms, 185 named theorems. All 169 selected YouTube paid groups initially reviewed.
-- 277 unique candidate mappings overall; general paid 75/75. 51 authority mappings (37 structurally validated, 14 separate review).
+- CI 48618648863 passed at 397c3fa; 442 groups, 460 norms, 185 named theorems. 75-group evidence graph integrity and mutation tests passed.
+- 277 unique candidate mappings overall; general paid 75/75; all 169 selected paid groups initially reviewed. 51 authority mappings (37 structurally validated, 14 separate review).
 ## New
-- General paid evidence graph: 75 primary links, 36 additional contextual links across 34 groups, 84 block dispositions. All six restriction groups share scope block 56. Source heading sequence reviewed; not hash-equated to rendered source. Graph validation and mutation tests pending CI.
-- Six anchored blocks with residual coverage gaps explicitly inventoried from fresh official source review. No full semantic coverage claim.
+- Seven residual general paid propositions confirmed from official rendered text, modeled and added to anchor registry (82 general paid groups; expected total 449 groups/467 norms). Exact expected block metadata preserved; live verification pending. Historical 75-group graph remains frozen until new live evidence.
+- Incorporated viewer Virtual Items Policy retrieved via official link and inventoried as dependency; capture/version/variant and norm review pending. No independent validation or complete HTML coverage claim.
 ## Next
-Verify graph CI; add confirmed omitted propositions and align; then broaden general Google terms/privacy and independent validation. Actual conduct unverified. No actual violation established. No human action required.
+Verify CI/live anchors and merge graph v2; continue general Google terms/privacy and dependency triage, independent validation. Actual conduct unverified. No actual violation established. No human action required.

@@ -1169,6 +1169,75 @@
           "min": 15,
           "max": 15,
           "declared_section": "1.1"
+        },
+        {
+          "id": "paid-virtual-policy",
+          "all": [
+            "virtual items policy",
+            "updated"
+          ],
+          "min": 30,
+          "max": 30,
+          "declared_section": "2.5"
+        },
+        {
+          "id": "paid-debit-timing",
+          "all": [
+            "withdrawn",
+            "transaction date"
+          ],
+          "min": 36,
+          "max": 36,
+          "declared_section": "3.1"
+        },
+        {
+          "id": "paid-payment-interruption",
+          "all": [
+            "unable to charge",
+            "until you update"
+          ],
+          "min": 36,
+          "max": 36,
+          "declared_section": "3.1"
+        },
+        {
+          "id": "paid-trial-access",
+          "all": [
+            "duration of the trial period"
+          ],
+          "min": 39,
+          "max": 39,
+          "declared_section": "3.2"
+        },
+        {
+          "id": "paid-reserved-ip",
+          "all": [
+            "not expressly granted",
+            "licensors"
+          ],
+          "min": 54,
+          "max": 54,
+          "declared_section": "5"
+        },
+        {
+          "id": "paid-price-power",
+          "all": [
+            "prices",
+            "may change from time to time"
+          ],
+          "min": 71,
+          "max": 71,
+          "declared_section": "7.3"
+        },
+        {
+          "id": "paid-required-definition",
+          "all": [
+            "required under applicable law",
+            "in writing"
+          ],
+          "min": 78,
+          "max": 78,
+          "declared_section": "8.2"
         }
       ]
     },

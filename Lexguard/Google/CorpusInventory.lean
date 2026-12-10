@@ -66,8 +66,8 @@ def totalNorms : Nat :=
   normCount + (products.map (fun e => e.norms.length)).foldl (· + ·) 0
 
 set_option maxRecDepth 8192 in
-example : totalGroups = 442 := by decide
+example : totalGroups = 449 := by decide
 set_option maxRecDepth 8192 in
-example : totalNorms = 460 := by decide
+example : totalNorms = 467 := by decide
 
 end Lexguard.Google.CorpusInventory

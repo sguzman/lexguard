@@ -165,7 +165,21 @@ def corpus : List ClauseEntry :=
   , entry "paid-service-definition" "1" .definition "Paid Service"
       "Paid access to platform features or content for one-time or recurring fees, including rentals, purchases, memberships and subscriptions"
   , entry "paid-provider" "1.1" .definition "Google"
-      "Google LLC identified as service provider, distinct from transaction-specific contracting entity under section 9.4" ]
+      "Google LLC identified as service provider, distinct from transaction-specific contracting entity under section 9.4"
+  , scopedEntry "paid-virtual-policy" "2.5" .effect "User"
+      "Virtual items subject to separately maintained policy that Google may update" [] []
+  , scopedEntry "paid-debit-timing" "3.1" .effect "User"
+      "Electronic funds may leave the payment account on the applicable transaction date" ["Electronic cash payment"] []
+  , scopedEntry "paid-payment-interruption" "3.1" .effect "User"
+      "Access may be unavailable until payment instrument is updated" ["Google unable to charge"] []
+  , scopedEntry "paid-trial-access" "3.2" .right "User"
+      "Access to subscribed service throughout trial period" ["Subscription includes trial"] []
+  , scopedEntry "paid-reserved-ip" "5" .effect "Google and licensors"
+      "Retain rights, title and interests not expressly licensed to user" [] []
+  , scopedEntry "paid-price-power" "7.3" .power "Google"
+      "Change paid-service prices" [] ["Recurring price notice and cancellation provisions apply where relevant"]
+  , scopedEntry "paid-required-definition" "8.2" .definition "Required Communications"
+      "Materials and communications that applicable law requires provider to furnish in writing" [] [] ]
 
 inductive Remedy where
   | refundOrReplacement | discretionary | noRuleTriggered | unresolved
@@ -186,5 +200,5 @@ theorem lateLossDiscretionary :
 theorem uncertainPeriodUnresolved :
     purchaseRemedy .yes .unknown .yes = .unresolved := by rfl
 
-example : corpus.length = 75 := by decide
+example : corpus.length = 82 := by decide
 end Lexguard.Google.YouTubePaid20260211

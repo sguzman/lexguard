@@ -6,13 +6,13 @@
   "scope": "general paid terms only, sections 1–9, selected norm inventory; not complete block-level dispositions",
   "section_counts": {
     "1": 6,
-    "2": 11,
-    "3": 18,
+    "2": 12,
+    "3": 21,
     "4": 6,
-    "5": 2,
+    "5": 3,
     "6": 6,
-    "7": 13,
-    "8": 7,
+    "7": 14,
+    "8": 8,
     "9": 6
   },
   "records": [
@@ -444,6 +444,48 @@
       "section": "1.1",
       "web_source_line": 31,
       "status": "new_definition_pending_live_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-virtual-policy",
+      "section": "2.5",
+      "web_source_line": 53,
+      "status": "text_reviewed_pending_live_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-debit-timing",
+      "section": "3.1",
+      "web_source_line": 65,
+      "status": "text_reviewed_pending_live_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-payment-interruption",
+      "section": "3.1",
+      "web_source_line": 67,
+      "status": "text_reviewed_pending_live_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-trial-access",
+      "section": "3.2",
+      "web_source_line": 71,
+      "status": "text_reviewed_pending_live_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-reserved-ip",
+      "section": "5",
+      "web_source_line": 92,
+      "status": "text_reviewed_pending_live_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-price-power",
+      "section": "7.3",
+      "web_source_line": 114,
+      "status": "text_reviewed_pending_live_alignment_and_independent_review"
+    },
+    {
+      "id": "paid-required-definition",
+      "section": "8.2",
+      "web_source_line": 126,
+      "status": "text_reviewed_pending_live_alignment_and_independent_review"
     }
   ]
 }
