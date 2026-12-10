@@ -1,0 +1,539 @@
+{
+  "schema_version": 1,
+  "scope": "55 selected groups, first lexical candidates only; paragraph/list context may require additional links",
+  "sources": [
+    {
+      "source": "google-us-privacy-20261210",
+      "text_sha256": "d801489bef7406b982df866101f8c68a763c1bc6207397b6510c48f49f8ab71d",
+      "rules": [
+        {
+          "id": "p261210-account-input",
+          "all": [
+            "password",
+            "payment information",
+            "account"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-received-content",
+          "all": [
+            "upload",
+            "receive",
+            "content"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-signed-out",
+          "all": [
+            "not signed in",
+            "unique identifiers"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-device",
+          "all": [
+            "crash reports",
+            "referrer url",
+            "operating system"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-android",
+          "all": [
+            "periodically",
+            "android",
+            "servers"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-activity",
+          "all": [
+            "activity",
+            "recommend",
+            "youtube"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-communications",
+          "all": [
+            "routing information",
+            "call",
+            "message"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-location",
+          "all": [
+            "different types",
+            "location information",
+            "settings"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-external-sources",
+          "all": [
+            "trusted partners",
+            "directory services"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-age-estimation",
+          "all": [
+            "age range",
+            "third parties"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-collection-technology",
+          "all": [
+            "pixel tags",
+            "server logs"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-service-purpose",
+          "all": [
+            "deliver our services",
+            "recipients"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-anonymize-improvement",
+          "all": [
+            "anonymize",
+            "misspelled"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-cross-service",
+          "all": [
+            "accessing service",
+            "photos",
+            "gemini"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-sensitive-ads",
+          "all": [
+            "personalized ads",
+            "sensitive categories"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-content-ads",
+          "all": [
+            "personalized ads",
+            "drive",
+            "gmail",
+            "photos"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-advertiser-identification",
+          "all": [
+            "advertisers",
+            "personally identifies"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-ad-measurement",
+          "all": [
+            "ad campaigns",
+            "measurement"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-new-purpose-consent",
+          "all": [
+            "consent",
+            "purpose",
+            "covered"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-activity-controls",
+          "all": [
+            "history",
+            "personalization controls",
+            "youtube history"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-export-delete",
+          "all": [
+            "export a copy",
+            "delete",
+            "at any time"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-external-consent",
+          "all": [
+            "explicit consent",
+            "sensitive personal information"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-managed-account",
+          "all": [
+            "domain administrator",
+            "resellers"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-processor",
+          "all": [
+            "instructions",
+            "confidentiality",
+            "trusted businesses"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-legal-disclosure",
+          "all": [
+            "good-faith belief",
+            "reasonably necessary"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-partner-tracking",
+          "all": [
+            "specific partners",
+            "cookies",
+            "measurement"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-transaction-notice",
+          "all": [
+            "merger",
+            "confidentiality",
+            "notice"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-security",
+          "all": [
+            "encryption",
+            "in transit"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-retention",
+          "all": [
+            "different periods",
+            "configure your settings"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-deletion-delay",
+          "all": [
+            "active and backup systems",
+            "delays"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-international",
+          "all": [
+            "servers around the world",
+            "same protections"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-ca-no-sale",
+          "all": [
+            "sell your personal information",
+            "ccpa"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-ca-no-sharing",
+          "all": [
+            "share",
+            "california consumer privacy act",
+            "sell"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-ca-sensitive",
+          "all": [
+            "sensitive",
+            "purposes permitted",
+            "ccpa"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-ca-rights",
+          "all": [
+            "discriminated against",
+            "correct",
+            "delete"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-ca-anonymization",
+          "all": [
+            "technical measures",
+            "re-identifying"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-state-requests",
+          "all": [
+            "authorized agent",
+            "reconsider"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-policy-scope",
+          "all": [
+            "affiliates",
+            "separate privacy policies"
+          ],
+          "min": 1,
+          "max": 300
+        },
+        {
+          "id": "p261210-policy-change",
+          "all": [
+            "explicit consent",
+            "reduce",
+            "rights"
+          ],
+          "min": 1,
+          "max": 300
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "text_sha256": "433a2de0baa8bd14120ace54991e573669dc3ce9a32b003220940e3b217615d8",
+      "rules": [
+        {
+          "id": "tos-use-accept",
+          "all": [
+            "accessing or using",
+            "agreeing"
+          ],
+          "min": 1,
+          "max": 100
+        },
+        {
+          "id": "tos-provider",
+          "all": [
+            "contracting with"
+          ],
+          "min": 1,
+          "max": 100
+        },
+        {
+          "id": "tos-age-permission",
+          "all": [
+            "legal guardian",
+            "permission",
+            "account"
+          ],
+          "min": 1,
+          "max": 100
+        },
+        {
+          "id": "tos-parent",
+          "all": [
+            "responsible",
+            "child",
+            "activity"
+          ],
+          "min": 1,
+          "max": 100
+        },
+        {
+          "id": "tos-age-extra",
+          "all": [
+            "additional age requirements"
+          ],
+          "min": 1,
+          "max": 100
+        },
+        {
+          "id": "tos-affiliate-definition",
+          "all": [
+            "google llc",
+            "affiliates",
+            "we"
+          ],
+          "min": 1,
+          "max": 100
+        },
+        {
+          "id": "tos-access-permission",
+          "all": [
+            "permission",
+            "access and use",
+            "agree"
+          ],
+          "min": 1,
+          "max": 100
+        },
+        {
+          "id": "tos-service-scope",
+          "all": [
+            "broad range",
+            "subject to these terms"
+          ],
+          "min": 1,
+          "max": 100
+        },
+        {
+          "id": "tos-service-modification",
+          "all": [
+            "increase or decrease",
+            "limits"
+          ],
+          "min": 1,
+          "max": 100
+        },
+        {
+          "id": "tos-auto-updates",
+          "all": [
+            "automatically",
+            "software",
+            "settings"
+          ],
+          "min": 1,
+          "max": 100
+        },
+        {
+          "id": "tos-extra-terms",
+          "all": [
+            "permission",
+            "continues",
+            "comply"
+          ],
+          "min": 1,
+          "max": 100
+        },
+        {
+          "id": "tos-privacy-application",
+          "all": [
+            "privacy policy",
+            "applies to your use"
+          ],
+          "min": 1,
+          "max": 100
+        },
+        {
+          "id": "tos-service-ip",
+          "all": [
+            "retain",
+            "intellectual property rights",
+            "services"
+          ],
+          "min": 1,
+          "max": 100
+        },
+        {
+          "id": "tos-law-compliance",
+          "all": [
+            "applicable laws",
+            "export control"
+          ],
+          "min": 1,
+          "max": 100
+        },
+        {
+          "id": "tos-rights-respect",
+          "all": [
+            "rights of others",
+            "privacy"
+          ],
+          "min": 1,
+          "max": 100
+        },
+        {
+          "id": "tos-harm",
+          "all": [
+            "threaten",
+            "encourage",
+            "harm"
+          ],
+          "min": 1,
+          "max": 100
+        }
+      ]
+    }
+  ]
+}

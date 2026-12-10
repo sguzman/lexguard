@@ -21,11 +21,12 @@
       "kind": "privacy_notice",
       "locale": "en-US",
       "effective_date": "2026-11-30",
-      "status": "historical_capture_verified_archive_url_retrieval_pending",
+      "status": "historical_archive_capture_verified_different_segmented_hash",
       "capture_evidence": "data/google/capture-evidence-20261209.json",
       "original_capture_url": "https://policies.google.com/privacy?hl=en-US",
       "superseded_on": "2026-12-10",
-      "notes": "Prior pinned hash describes December 9 capture of then-current URL. Archive wrapper may change segmentation; never reuse offsets without hash match."
+      "notes": "Prior pinned hash describes December 9 capture of then-current URL. Archive wrapper may change segmentation; never reuse offsets without hash match.",
+      "archive_capture_evidence": "data/google/general-source-capture-20261210-v2.json"
     },
     {
       "id": "google-tos-archive",
@@ -233,11 +234,11 @@
       "kind": "privacy_notice",
       "locale": "en-US",
       "effective_date": "2026-12-10",
-      "status": "capture_integrity_verified_version_gate_failed",
+      "status": "capture_integrity_and_main_region_version_marker_verified_content_unreviewed",
       "previous_source_id": "google-us-privacy",
       "official_comparison_url": "https://policies.google.com/privacy/archive/20261130-20261210?hl=en-US",
       "expected_version_marker": "Effective December 10, 2026",
-      "capture_evidence": "data/google/privacy-capture-20261210-v1.json"
+      "capture_evidence": "data/google/general-source-capture-20261210-v2.json"
     }
   ],
   "upstream": [

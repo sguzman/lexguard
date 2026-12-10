@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "source_id": "google-us-privacy-20261210",
+      "run_id": 48667421189,
+      "job_id": 149584164282,
+      "raw_sha256": "b42a0c68e5dfbbc431025411c10323ab00e6f8417db4a1076700b951e6df8844",
+      "main_sha256": "527ed42440bc5811555dffb74fdf062868ff0d2162e429ba6db04eb50d36e028",
+      "text_sha256": "d801489bef7406b982df866101f8c68a763c1bc6207397b6510c48f49f8ab71d",
+      "block_count": 471,
+      "version_marker": "Effective December 10, 2026",
+      "status": "main_region_version_marker_matched_content_unreviewed"
+    },
+    {
+      "source_id": "google-us-tos",
+      "run_id": 48667421287,
+      "job_id": 149584163279,
+      "raw_sha256": "1303aac915a6f1576d41eb3bee545dca683116bc862410b5c70aa9445c4cf91e",
+      "main_sha256": "008ca625278aa947021fa3e00f15bc734db34ba387f4cc2a7e7f232cfa089d50",
+      "text_sha256": "433a2de0baa8bd14120ace54991e573669dc3ce9a32b003220940e3b217615d8",
+      "block_count": 249,
+      "status": "same_segmented_hash_as_prior"
+    },
+    {
+      "source_id": "google-us-privacy",
+      "run_id": 48667421287,
+      "job_id": 149584162897,
+      "raw_sha256": "346d9bad0ab2d3cb0127ef73ff35481c6933f93348d42b7fa6cb59905a3ec274",
+      "main_sha256": "cf46d4ed425646364a5cd05e6c3cb913b97fde3009425ef8e7cca6f1418e6739",
+      "text_sha256": "25fb820b6c6d73334244435795507e81c0b84b2748b5fac122d210f9597e9fc6",
+      "block_count": 457,
+      "status": "different_archive_snapshot_do_not_reuse_offsets",
+      "prior_text_sha256": "b1c6371dbd87a96717543d42c1455b399d36d671505a79dda6a196b57508430b"
+    }
+  ]
+}
