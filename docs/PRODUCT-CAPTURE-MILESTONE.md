@@ -1,0 +1,5 @@
+# Product extraction milestone — 2026-12-10 UTC
+
+Run 48435318260 and CI 48435318234 passed. 15/15 product source captures and candidate segmentations; 1394 leaf blocks. All 10 previously segmented sources had identical normalized text hashes on recapture despite raw HTML changes. Five newly segmented sources: Play, YouTube general, YouTube paid, Chrome, Drive. Candidate extraction does not establish complete coverage or source applicability; raw bytes ephemeral. Prior and new evidence retained.
+
+Pinned law authorities located: California Penal Code §§632 and 632.7 and 47 USC §227, structure and Coverage declarations. Six links to narrow existing consent models. Upstream §632(a) contains penalty norms rather than full recording predicate; §632.7 compresses scope and consent into a penalty; the upstream representation is not a substitute for statute and Smith. No new substantive conclusion. New links await CI. Next prioritize clause alignment: Play, YouTube paid and Drive, then general full triage. Preserve ambiguity and missing anchors rather than asserting coverage. No actual violation established.

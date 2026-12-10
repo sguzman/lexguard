@@ -270,6 +270,66 @@
       "coverage_symbol": "States.CA.Rules.Code.Tciv.N17.c_s1798_100",
       "role": "retention necessity and proportionality",
       "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.Recording.assess",
+      "jurisdiction": "ca",
+      "section": "632",
+      "subdivision": "a",
+      "locator": "/us/ca/code/tpen/s632",
+      "coverage_symbol": "States.CA.Rules.Code.Tpen.N20.c_s632",
+      "role": "statutory basis; scope and consent interpreted separately",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.Recording.assess",
+      "jurisdiction": "ca",
+      "section": "632",
+      "subdivision": "c",
+      "locator": "/us/ca/code/tpen/s632",
+      "coverage_symbol": "States.CA.Rules.Code.Tpen.N20.c_s632",
+      "role": "statutory basis; scope and consent interpreted separately",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.Recording.assess",
+      "jurisdiction": "ca",
+      "section": "632.7",
+      "subdivision": "a",
+      "locator": "/us/ca/code/tpen/s632.7",
+      "coverage_symbol": "States.CA.Rules.Code.Tpen.N20.c_s632_7",
+      "role": "statutory basis; scope and consent interpreted separately",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.California.Recording.assess",
+      "jurisdiction": "ca",
+      "section": "632.7",
+      "subdivision": "d",
+      "locator": "/us/ca/code/tpen/s632.7",
+      "coverage_symbol": "States.CA.Rules.Code.Tpen.N20.c_s632_7",
+      "role": "statutory basis; scope and consent interpreted separately",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.Federal.ArtificialVoice.assess",
+      "jurisdiction": "federal",
+      "section": "227",
+      "subdivision": "b/1/A/iii",
+      "locator": "/us/usc/t47/s227",
+      "coverage_symbol": "UsLaw.Rules.Usc.T47.N1.c_s227",
+      "role": "statutory basis; scope and consent interpreted separately",
+      "status": "structurally_resolved_not_semantically_validated"
+    },
+    {
+      "model": "Lexguard.Federal.ArtificialVoice.assess",
+      "jurisdiction": "federal",
+      "section": "227",
+      "subdivision": "b/1/B",
+      "locator": "/us/usc/t47/s227",
+      "coverage_symbol": "UsLaw.Rules.Usc.T47.N1.c_s227",
+      "role": "statutory basis; scope and consent interpreted separately",
+      "status": "structurally_resolved_not_semantically_validated"
     }
   ]
 }

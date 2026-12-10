@@ -130,6 +130,22 @@
       "blob_sha": "30fe51b82857d9d239a99f04c7a7497d21b0e016",
       "norm_constructor_count": 46,
       "unread_item_markers": 0
+    },
+    {
+      "section": "632",
+      "path": "States/CA/Rules/Code/Tpen/N20.lean",
+      "symbol": "States.CA.Rules.Code.Tpen.N20.c_s632",
+      "blob_sha": "b208827b9d6026a750d3571c882825c62087c785",
+      "norm_constructor_count": 7,
+      "unread_item_markers": 0
+    },
+    {
+      "section": "632.7",
+      "path": "States/CA/Rules/Code/Tpen/N20.lean",
+      "symbol": "States.CA.Rules.Code.Tpen.N20.c_s632_7",
+      "blob_sha": "b208827b9d6026a750d3571c882825c62087c785",
+      "norm_constructor_count": 9,
+      "unread_item_markers": 0
     }
   ]
 }

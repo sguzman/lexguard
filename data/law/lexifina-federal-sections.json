@@ -41,6 +41,14 @@
         "8403"
       ],
       "prefix": "/us/usc/t15/s"
+    },
+    {
+      "path": "UsLaw/Usc/T47/S0.lean",
+      "sha": "ffab01e0c3689e663f899c0be8511ecf5a9e233a",
+      "sections": [
+        "227"
+      ],
+      "prefix": "/us/usc/t47/s"
     }
   ]
 }

@@ -1,15 +1,15 @@
-# State — 2026-12-09
+# State — 2026-12-10 UTC
 
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48432227969 passed at 445d20d; 291 groups, 309 norms, 146 named theorems, 27 authorities, 27 validated links.
-- General capture 48432227609 passed; 37 unique mechanical anchors.
-- Product capture 48432227771: 15/15 byte integrity verified, 10/15 candidate segmentations, 919 candidate leaf blocks. Five extraction failures, not access failures. Metadata persisted.
+- CI 48435318234 passed at 6954692; 291 groups, 309 norms, 146 named theorems, 27 authorities and 27 previously validated links.
+- Product capture 48435318260 passed all 15; 1394 candidate leaf blocks; 10/10 prior normalized text hashes unchanged. General probe 48435318213 passed.
+- Three actual YouTube deadline cases; no CLRA holding.
 
 ## New
-- Source-specific candidate selectors for five failed pages; segmentation uses recorded region and checks serialized identity. Regression tests and re-probe pending CI.
-- No new legal conclusions or violation established.
+- Durable v2 product evidence; §632, §632.7 and §227 mappings, six links pending CI. Total 30 mapped authorities and 33 links. No new substantive violation finding.
+- Candidate regions are not full semantic review, source bytes ephemeral, US variant and dated PDF evidence outstanding.
 
 ## Next
-Check CI and re-probe results; resolve remaining failures individually, then align and triage general/product passages. Map outstanding recording/TCPA authorities and review AI credit statutory classification in parallel with coverage, not repeated identical retries. No human action required.
+Check CI, implement source-specific passage alignment for Play/YouTube paid/Drive with actual anchors and hash guard, then full general clause triage. Do not repeat successful capture for its own sake. No human action required.

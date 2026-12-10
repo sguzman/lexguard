@@ -547,6 +547,43 @@
         "i/4",
         "j"
       ]
+    },
+    {
+      "section": "632",
+      "path": "States/CA/Code/Tpen/S16.lean",
+      "locator": "/us/ca/code/tpen/s632",
+      "blob_sha": "799faf25e5f97a37abf6e1ad48fbee4ca066fdc6",
+      "symbol": "States.CA.Code.Tpen.«s632»",
+      "subdivisions": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "e/1",
+        "e/2",
+        "e/3",
+        "f"
+      ]
+    },
+    {
+      "section": "632.7",
+      "path": "States/CA/Code/Tpen/S16.lean",
+      "locator": "/us/ca/code/tpen/s632.7",
+      "blob_sha": "799faf25e5f97a37abf6e1ad48fbee4ca066fdc6",
+      "symbol": "States.CA.Code.Tpen.«s632.7»",
+      "subdivisions": [
+        "a",
+        "b",
+        "b/1",
+        "b/2",
+        "b/3",
+        "c",
+        "d",
+        "d/1",
+        "d/2",
+        "d/3"
+      ]
     }
   ]
 }
