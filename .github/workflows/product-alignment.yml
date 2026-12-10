@@ -1,0 +1,33 @@
+name: Product passage alignment
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/product-alignment.yml'
+      - 'scripts/align-product.sh'
+      - 'data/google/product-anchors-pilot.json'
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [google-play-us, youtube-paid-us, drive-terms]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: cachix/install-nix-action@v31
+      - name: Capture and locate passage candidates
+        env:
+          SOURCE_ID: ${{ matrix.source }}
+        run: nix develop --no-write-lock-file -c bash scripts/probe-product.sh "$SOURCE_ID"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pilot-metadata-${{ matrix.source }}
+          path: local-data/product-probe/
+          if-no-files-found: warn
+          retention-days: 30

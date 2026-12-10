@@ -17,4 +17,6 @@ bash scripts/check-authority-links.sh
 bash -n scripts/align-refined.sh
 bash scripts/test-align-refined.sh
 bash -n scripts/probe-product.sh
+bash -n scripts/align-product.sh
+bash scripts/test-align-product.sh
 lake build

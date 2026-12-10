@@ -1,0 +1,705 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source": "google-play-us",
+      "text_sha256": "7724e76f35eb871e4faf8f15c66dd247ceddbaf15740ce0a7dc57cc4bc6bba04",
+      "rules": [
+        {
+          "id": "play-priority",
+          "all": [
+            "conflict",
+            "prevail"
+          ]
+        },
+        {
+          "id": "play-amendment",
+          "all": [
+            "changes",
+            "30 days",
+            "effective"
+          ]
+        },
+        {
+          "id": "play-decline",
+          "all": [
+            "opportunity",
+            "download",
+            "terminate"
+          ]
+        },
+        {
+          "id": "play-seller",
+          "all": [
+            "sale contract",
+            "seller"
+          ]
+        },
+        {
+          "id": "play-final-sales",
+          "all": [
+            "final",
+            "refund",
+            "returns"
+          ]
+        },
+        {
+          "id": "play-renewal",
+          "all": [
+            "subscription",
+            "billing period",
+            "automatically"
+          ]
+        },
+        {
+          "id": "play-price",
+          "all": [
+            "price",
+            "30 days",
+            "charge"
+          ]
+        },
+        {
+          "id": "play-license",
+          "all": [
+            "non-exclusive",
+            "personal",
+            "commercial"
+          ]
+        },
+        {
+          "id": "play-termination",
+          "all": [
+            "violate",
+            "terminate",
+            "refund"
+          ]
+        },
+        {
+          "id": "play-removal",
+          "all": [
+            "discontinued",
+            "security",
+            "access"
+          ]
+        },
+        {
+          "id": "play-remedy",
+          "all": [
+            "refund",
+            "sole remedy"
+          ]
+        },
+        {
+          "id": "play-access",
+          "all": [
+            "compatibility",
+            "software"
+          ]
+        },
+        {
+          "id": "play-region",
+          "all": [
+            "availability",
+            "countries"
+          ]
+        },
+        {
+          "id": "play-age",
+          "all": [
+            "minor",
+            "guardian"
+          ]
+        },
+        {
+          "id": "play-data-fees",
+          "all": [
+            "third-party fees",
+            "background"
+          ]
+        },
+        {
+          "id": "play-update",
+          "all": [
+            "updates",
+            "automatically"
+          ]
+        },
+        {
+          "id": "play-critical-update",
+          "all": [
+            "critical",
+            "settings",
+            "abuse"
+          ]
+        },
+        {
+          "id": "play-system-data",
+          "all": [
+            "system services",
+            "network",
+            "cellular"
+          ]
+        },
+        {
+          "id": "play-provider-data",
+          "all": [
+            "providers",
+            "transactions",
+            "personal information"
+          ]
+        },
+        {
+          "id": "play-family-data",
+          "all": [
+            "family manager",
+            "purchases"
+          ]
+        },
+        {
+          "id": "play-security",
+          "all": [
+            "account details",
+            "secure"
+          ]
+        },
+        {
+          "id": "play-harvest",
+          "all": [
+            "harvest",
+            "personal data"
+          ]
+        },
+        {
+          "id": "play-disabled",
+          "all": [
+            "disables",
+            "stored"
+          ]
+        },
+        {
+          "id": "play-malware",
+          "all": [
+            "malware",
+            "harmful"
+          ]
+        },
+        {
+          "id": "play-malware-controls",
+          "all": [
+            "disable",
+            "analyzed"
+          ]
+        },
+        {
+          "id": "play-instant",
+          "all": [
+            "instant app",
+            "temporarily"
+          ]
+        },
+        {
+          "id": "play-instant-off",
+          "all": [
+            "disable",
+            "instant apps"
+          ]
+        },
+        {
+          "id": "play-confirmation",
+          "all": [
+            "email",
+            "confirming",
+            "completed"
+          ]
+        },
+        {
+          "id": "play-preorder",
+          "all": [
+            "pre-order",
+            "cancel",
+            "available"
+          ]
+        },
+        {
+          "id": "play-preorder-cancel",
+          "all": [
+            "withdrawn",
+            "price",
+            "pre-order"
+          ]
+        },
+        {
+          "id": "play-family-payment",
+          "all": [
+            "responsible",
+            "family payment method"
+          ]
+        },
+        {
+          "id": "play-payment",
+          "all": [
+            "payments account",
+            "amounts"
+          ]
+        },
+        {
+          "id": "play-payment-method",
+          "all": [
+            "processing methods",
+            "discretion"
+          ]
+        },
+        {
+          "id": "play-carrier",
+          "all": [
+            "identifiers",
+            "network provider"
+          ]
+        },
+        {
+          "id": "play-pricing",
+          "all": [
+            "pricing",
+            "prior to purchase"
+          ]
+        },
+        {
+          "id": "play-tax",
+          "all": [
+            "taxes",
+            "responsible",
+            "reduction"
+          ]
+        },
+        {
+          "id": "play-refund-reversal",
+          "all": [
+            "reversed",
+            "refund"
+          ]
+        },
+        {
+          "id": "play-early-charge",
+          "all": [
+            "48 hours",
+            "billing"
+          ]
+        },
+        {
+          "id": "play-trial",
+          "all": [
+            "trial",
+            "cancel",
+            "charged"
+          ]
+        },
+        {
+          "id": "play-cancel",
+          "all": [
+            "cancellations",
+            "next period"
+          ]
+        },
+        {
+          "id": "play-current-refund",
+          "all": [
+            "refund",
+            "current billing period"
+          ]
+        },
+        {
+          "id": "play-print",
+          "all": [
+            "print",
+            "reduced"
+          ]
+        },
+        {
+          "id": "play-price-consent",
+          "all": [
+            "consent",
+            "new price"
+          ]
+        },
+        {
+          "id": "play-retry",
+          "all": [
+            "backup",
+            "uncollected"
+          ]
+        },
+        {
+          "id": "play-payment-cancel",
+          "all": [
+            "cancel",
+            "unable",
+            "charge"
+          ]
+        },
+        {
+          "id": "play-eula",
+          "all": [
+            "license agreement",
+            "provider"
+          ]
+        },
+        {
+          "id": "play-beneficiary",
+          "all": [
+            "beneficiaries",
+            "licensors"
+          ]
+        },
+        {
+          "id": "play-defect",
+          "all": [
+            "check",
+            "defect",
+            "notify"
+          ]
+        },
+        {
+          "id": "play-removal-notice",
+          "all": [
+            "removal",
+            "notice",
+            "possible"
+          ]
+        },
+        {
+          "id": "play-replacement",
+          "all": [
+            "download",
+            "replacement",
+            "refund"
+          ]
+        },
+        {
+          "id": "play-transfer",
+          "all": [
+            "multiple accounts",
+            "transfer"
+          ]
+        },
+        {
+          "id": "play-device-limit",
+          "all": [
+            "limits",
+            "devices",
+            "software"
+          ]
+        },
+        {
+          "id": "play-dangerous",
+          "all": [
+            "dangerous activities",
+            "nuclear"
+          ]
+        },
+        {
+          "id": "play-tv-rules",
+          "all": [
+            "movies",
+            "usage rules",
+            "restrictions"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "youtube-paid-us",
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "rules": [
+        {
+          "id": "paid-contract",
+          "all": [
+            "separate contract",
+            "order"
+          ]
+        },
+        {
+          "id": "paid-platform",
+          "all": [
+            "governed",
+            "other google product"
+          ]
+        },
+        {
+          "id": "paid-virtual",
+          "all": [
+            "virtual items",
+            "invalid",
+            "terminated"
+          ]
+        },
+        {
+          "id": "paid-payment",
+          "all": [
+            "payment",
+            "taxes",
+            "currency"
+          ]
+        },
+        {
+          "id": "paid-renewal",
+          "all": [
+            "automatically renewing",
+            "first day"
+          ]
+        },
+        {
+          "id": "paid-third-party",
+          "all": [
+            "platform",
+            "refunds",
+            "charge"
+          ]
+        },
+        {
+          "id": "paid-cancel",
+          "all": [
+            "cancellation",
+            "current billing period",
+            "end"
+          ]
+        },
+        {
+          "id": "paid-refund",
+          "all": [
+            "7 working days",
+            "virtual items"
+          ]
+        },
+        {
+          "id": "paid-defect",
+          "all": [
+            "defective",
+            "discretion"
+          ]
+        },
+        {
+          "id": "paid-license",
+          "all": [
+            "non-exclusive",
+            "commercial"
+          ]
+        },
+        {
+          "id": "paid-rental-remedy",
+          "all": [
+            "rentals",
+            "reasonable replacement"
+          ]
+        },
+        {
+          "id": "paid-purchase-remedy",
+          "all": [
+            "purchased content",
+            "five years",
+            "replacement"
+          ]
+        },
+        {
+          "id": "paid-late-remedy",
+          "all": [
+            "purchased content",
+            "download",
+            "partial"
+          ]
+        },
+        {
+          "id": "paid-price",
+          "all": [
+            "reasonable notice",
+            "pricing",
+            "taxes"
+          ]
+        },
+        {
+          "id": "paid-amend",
+          "all": [
+            "materially",
+            "advance notice",
+            "cancel"
+          ]
+        },
+        {
+          "id": "paid-reject",
+          "all": [
+            "previously purchased",
+            "accepted"
+          ]
+        },
+        {
+          "id": "paid-electronic",
+          "all": [
+            "withdraw",
+            "terminate",
+            "required communications"
+          ]
+        },
+        {
+          "id": "paid-priority",
+          "all": [
+            "conflict",
+            "take precedence"
+          ]
+        },
+        {
+          "id": "paid-bank-dispute",
+          "all": [
+            "dispute",
+            "bank",
+            "transactions"
+          ]
+        },
+        {
+          "id": "paid-variable-amount",
+          "all": [
+            "notice",
+            "variance",
+            "currency"
+          ]
+        },
+        {
+          "id": "paid-revoke-payment",
+          "all": [
+            "revoke",
+            "removing",
+            "payment"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "drive-terms",
+      "text_sha256": "26f4d254d71245028d9137f8fa3888e63e90685b32271d39e1f3c1937344d78a",
+      "rules": [
+        {
+          "id": "drive-incorporation",
+          "all": [
+            "accept",
+            "additional terms"
+          ]
+        },
+        {
+          "id": "drive-privacy-status",
+          "all": [
+            "privacy policy",
+            "not a part"
+          ]
+        },
+        {
+          "id": "drive-ownership",
+          "all": [
+            "ownership",
+            "store"
+          ]
+        },
+        {
+          "id": "drive-license",
+          "all": [
+            "license",
+            "operate",
+            "improve"
+          ]
+        },
+        {
+          "id": "drive-control",
+          "all": [
+            "owner",
+            "controls"
+          ]
+        },
+        {
+          "id": "drive-private",
+          "all": [
+            "private",
+            "share"
+          ]
+        },
+        {
+          "id": "drive-transfer",
+          "all": [
+            "transfer control",
+            "share"
+          ]
+        },
+        {
+          "id": "drive-inheritance",
+          "all": [
+            "inherit",
+            "ownership"
+          ]
+        },
+        {
+          "id": "drive-disclosure",
+          "all": [
+            "share",
+            "privacy policy",
+            "files"
+          ]
+        },
+        {
+          "id": "drive-marketing",
+          "all": [
+            "marketing",
+            "promotional"
+          ]
+        },
+        {
+          "id": "drive-review",
+          "all": [
+            "review content",
+            "illegal"
+          ]
+        },
+        {
+          "id": "drive-removal",
+          "all": [
+            "remove",
+            "reasonably"
+          ]
+        },
+        {
+          "id": "drive-no-review-duty",
+          "all": [
+            "review content",
+            "assume"
+          ]
+        },
+        {
+          "id": "drive-notice",
+          "all": [
+            "advance notice",
+            "reasonably"
+          ]
+        },
+        {
+          "id": "drive-reasons",
+          "all": [
+            "reason",
+            "opportunity",
+            "clarify"
+          ]
+        },
+        {
+          "id": "drive-suspend",
+          "all": [
+            "suspend",
+            "terminate",
+            "delete"
+          ]
+        },
+        {
+          "id": "drive-appeal",
+          "all": [
+            "appeal",
+            "error"
+          ]
+        }
+      ]
+    }
+  ]
+}

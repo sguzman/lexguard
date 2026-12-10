@@ -46,7 +46,13 @@ def corpus : List ClauseEntry :=
   , entry "paid-electronic" "8.2" .effect "Google"
       "Reserve termination right upon withdrawal of electronic communications consent"
   , entry "paid-priority" "9.5" .effect "User"
-      "Paid terms prevail over conflicting YouTube general terms" ]
+      "Paid terms prevail over conflicting YouTube general terms"
+  , entry "paid-bank-dispute" "3.1" .prohibition "User"
+      "Restrict bank disputes over scheduled recurring charges that conform to payment terms"
+  , entry "paid-variable-amount" "3.1" .effect "Google"
+      "Limit amount-change notices for electronic cash payment by excluding tax, bank fee and currency fee changes"
+  , entry "paid-revoke-payment" "3.1" .right "User"
+      "Revoke payment-method authorization by removing that method" ]
 
 inductive Remedy where
   | refundOrReplacement | discretionary | noRuleTriggered | unresolved
@@ -67,5 +73,5 @@ theorem lateLossDiscretionary :
 theorem uncertainPeriodUnresolved :
     purchaseRemedy .yes .unknown .yes = .unresolved := by rfl
 
-example : corpus.length = 18 := by decide
+example : corpus.length = 21 := by decide
 end Lexguard.Google.YouTubePaid20260211

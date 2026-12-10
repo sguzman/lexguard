@@ -28,3 +28,8 @@ if ! bash scripts/segment.sh "$dir"; then
 fi
 cp "$dir/segmented/segmentation.json" "$dir/segmented/blocks.jsonl" "$out/"
 stage segmentation candidate
+
+if jq -e --arg id "$id" '.sources | any(.source==$id)' data/google/product-anchors-pilot.json >/dev/null; then
+  bash scripts/align-product.sh "$dir" > "$out/anchors.jsonl"
+  cat "$out/anchors.jsonl"
+fi
