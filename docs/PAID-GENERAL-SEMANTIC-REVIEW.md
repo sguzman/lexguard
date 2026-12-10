@@ -1,0 +1,7 @@
+# General paid-service selected norm review
+
+Official effective February 11 2026 source https://www.youtube.com/t/terms_paidservice, lines 28–136 inspected December 10 2026. All 75 selected groups given initial text dispositions; 34 refined and 41 retained. 75/75 unique pinned lexical candidates confirmed in run 48615475050, job 149399044718. CI 48615475151 passed. Prior evidence retained. New build pending. Registry test now recognizes both constructors; independent JS ID check passed.
+
+Important distinctions: a refund policy exception is not an unrestricted discretionary refund; cancellation of recurring renewal is distinct from payment-instrument revocation; authorization for a conforming scheduled charge does not establish statutory nonwaiver compliance. Electronic notices deemed received by contract are not evidence of actual receipt. The general agreement makes contractual claims, not findings of statutory compliance. See ESign and ElectronicTransfers models.
+
+Remaining coverage concerns: 39 heading candidates are tag-classified but not byte-verified as nonnormative; shared section introduction is needed for all six prohibition groups, and many paragraphs contain multiple legal propositions. Leaf-block extraction can omit prose surrounding nested lists or headings. Rendered text not hash-equated to CI snapshot; reviewed line ranges are transient locators. This is not exhaustive or independent semantic validation. No established violation. Next reconcile full block coverage, then broader general Google terms/privacy audit.
