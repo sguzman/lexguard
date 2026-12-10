@@ -30,4 +30,5 @@ bash -n scripts/probe-general-expansion.sh
 bash scripts/test-general-expansion-registry.sh
 bash -n scripts/align-general-context.sh
 bash scripts/test-general-dom.sh
+bash scripts/check-general-tos-triage.sh
 lake build

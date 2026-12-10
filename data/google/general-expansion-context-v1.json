@@ -659,6 +659,101 @@
           "min": 233,
           "max": 233,
           "exact": false
+        },
+        {
+          "id": "tos-provider--provider_identity",
+          "all": [
+            "google llc",
+            "delaware"
+          ],
+          "min": 50,
+          "max": 50,
+          "exact": false
+        },
+        {
+          "id": "tos-report-abuse--enforcement_process",
+          "all": [
+            "taking action in case of problems"
+          ],
+          "min": 79,
+          "max": 79,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-rights--grant_introduction",
+          "all": [
+            "license allows google"
+          ],
+          "min": 113,
+          "max": 113,
+          "exact": false
+        },
+        {
+          "id": "provisional-license-purpose--purpose_limitation",
+          "all": [
+            "limited purpose"
+          ],
+          "min": 120,
+          "max": 120,
+          "exact": false
+        },
+        {
+          "id": "provisional-business-indemnity--business_scope",
+          "all": [
+            "business user",
+            "organization"
+          ],
+          "min": 178,
+          "max": 178,
+          "exact": false
+        },
+        {
+          "id": "tos-service-scope--definition_apps",
+          "all": [
+            "apps and sites"
+          ],
+          "min": 234,
+          "max": 234,
+          "exact": false
+        },
+        {
+          "id": "tos-service-scope--definition_platforms",
+          "all": [
+            "platforms",
+            "google shopping"
+          ],
+          "min": 235,
+          "max": 235,
+          "exact": false
+        },
+        {
+          "id": "tos-service-scope--definition_integrations",
+          "all": [
+            "integrated services"
+          ],
+          "min": 236,
+          "max": 236,
+          "exact": false
+        },
+        {
+          "id": "tos-service-scope--definition_devices",
+          "all": [
+            "devices",
+            "google nest"
+          ],
+          "min": 237,
+          "max": 237,
+          "exact": false
+        },
+        {
+          "id": "tos-service-scope--definition_content",
+          "all": [
+            "stream",
+            "interact"
+          ],
+          "min": 238,
+          "max": 238,
+          "exact": false
         }
       ]
     }
@@ -701,6 +796,44 @@
             "products and services listed"
           ],
           "expected_ordinal": 233
+        },
+        {
+          "role": "definition_apps",
+          "all": [
+            "apps and sites"
+          ],
+          "expected_ordinal": 234
+        },
+        {
+          "role": "definition_platforms",
+          "all": [
+            "platforms",
+            "google shopping"
+          ],
+          "expected_ordinal": 235
+        },
+        {
+          "role": "definition_integrations",
+          "all": [
+            "integrated services"
+          ],
+          "expected_ordinal": 236
+        },
+        {
+          "role": "definition_devices",
+          "all": [
+            "devices",
+            "google nest"
+          ],
+          "expected_ordinal": 237
+        },
+        {
+          "role": "definition_content",
+          "all": [
+            "stream",
+            "interact"
+          ],
+          "expected_ordinal": 238
         }
       ],
       "min": 58,
@@ -997,6 +1130,13 @@
             "limited purposes"
           ],
           "expected_ordinal": 118
+        },
+        {
+          "role": "grant_introduction",
+          "all": [
+            "license allows google"
+          ],
+          "expected_ordinal": 113
         }
       ]
     },
@@ -1045,6 +1185,13 @@
             "developing new technologies"
           ],
           "expected_ordinal": 125
+        },
+        {
+          "role": "purpose_limitation",
+          "all": [
+            "limited purpose"
+          ],
+          "expected_ordinal": 120
         }
       ]
     },
@@ -1187,6 +1334,14 @@
             "legally exempt"
           ],
           "expected_ordinal": 180
+        },
+        {
+          "role": "business_scope",
+          "all": [
+            "business user",
+            "organization"
+          ],
+          "expected_ordinal": 178
         }
       ]
     },
@@ -1331,6 +1486,39 @@
             "location"
           ],
           "expected_ordinal": 221
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "id": "tos-provider",
+      "primary_context": "supplemental source context",
+      "min": 50,
+      "max": 50,
+      "support": [
+        {
+          "role": "provider_identity",
+          "all": [
+            "google llc",
+            "delaware"
+          ],
+          "expected_ordinal": 50
+        }
+      ]
+    },
+    {
+      "source": "google-us-tos",
+      "id": "tos-report-abuse",
+      "primary_context": "supplemental source context",
+      "min": 79,
+      "max": 79,
+      "support": [
+        {
+          "role": "enforcement_process",
+          "all": [
+            "taking action in case of problems"
+          ],
+          "expected_ordinal": 79
         }
       ]
     }

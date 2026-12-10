@@ -3,10 +3,10 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48671639612 passed at 9cb8dec: 550 version-inclusive groups, 568 norms, 185 named theorems.
-- Alignment 48671639536: 97/101 unique leaf primaries, 23/23 context, three unique supplemental DOM candidates, one oversized excluded. 381 unique leaf primary mappings overall. Full current inventory: 249 ToS, 471 privacy; 123 and 305 unlinked blocks respectively.
+- CI 48671639612 at 9cb8dec passed: 550 version-inclusive groups, 568 norms, 185 named theorems. 381 unique leaf primary candidate mappings; 23 general context matches and three supplemental DOM matches. Full 249/471 leaf inventories.
 ## New
-- Previous three fraud groups and direct-text matcher awaiting live results at initial check (48673214472, CI 48673214406).
-- 45 additional context rules across 15 groups (license, liability, enforcement, definitions); source reopened and expected block ordinals assigned, no live matching claim. 11 glossary definition groups added; refined license purpose and sublicense wording. Expected 564 groups/582 norms, 76 expansion ToS groups and 39 privacy groups. New CI and alignment pending.
+- Earlier runs 48673214472, 48675525259 and CI 48675525295 queued when checked. No new verified totals claimed.
+- Official July 30 terms reopened; six additional groups, ten contextual rules, scoped fraud/enforcement/indemnity refinements. Expected 570 groups/588 norms; 82 ToS expansion groups, 39 current privacy groups, 78 contextual rules. Model IDs checked in JS.
+- Provisional 249-block Terms triage persisted: {"heading_candidate":51,"possible_navigation":30,"possible_explanatory_or_cross_reference":21,"prior_candidate_link":75,"pending_ordinal_candidate":72}. Structural/explanatory guesses remain provisional; no completeness claim. CI guard added.
 ## Next
-Reconcile pending runs, persist validated evidence, classify remaining unlinked blocks and expand privacy; historical comparison, virtual-items dependency, independent validation remain open. Actual conduct unverified; no actual violation established. No human action required.
+Reconcile outstanding CI/live results, validate block triage and refine unresolved items; advance privacy inventory, historical comparison, virtual-items dependency and independent review. No actual violation established. No human action required.

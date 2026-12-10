@@ -473,6 +473,48 @@
       "web_source_line": 359,
       "status": "initial_rendered_review_pending_snapshot_alignment",
       "expected_block_ordinal": 244
+    },
+    {
+      "id": "tos-stream-content",
+      "locator": "Provide a broad range of useful services",
+      "web_source_line": 84,
+      "status": "rendered_text_reviewed_pending_snapshot_alignment",
+      "expected_block_ordinal": 64
+    },
+    {
+      "id": "tos-interoperability",
+      "locator": "Provide a broad range of useful services",
+      "web_source_line": 85,
+      "status": "rendered_text_reviewed_pending_snapshot_alignment",
+      "expected_block_ordinal": 65
+    },
+    {
+      "id": "tos-inservice-instructions",
+      "locator": "Follow these terms and service-specific additional terms",
+      "web_source_line": 102,
+      "status": "rendered_text_reviewed_pending_snapshot_alignment",
+      "expected_block_ordinal": 73
+    },
+    {
+      "id": "tos-report-abuse",
+      "locator": "Respect others",
+      "web_source_line": 112,
+      "status": "rendered_text_reviewed_pending_snapshot_alignment",
+      "expected_block_ordinal": 79
+    },
+    {
+      "id": "tos-content-suitability",
+      "locator": "Your content",
+      "web_source_line": 207,
+      "status": "rendered_text_reviewed_pending_snapshot_alignment",
+      "expected_block_ordinal": 145
+    },
+    {
+      "id": "tos-country-availability",
+      "locator": "About these terms",
+      "web_source_line": 291,
+      "status": "rendered_text_reviewed_pending_snapshot_alignment",
+      "expected_block_ordinal": 202
     }
   ]
 }

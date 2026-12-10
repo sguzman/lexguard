@@ -1,0 +1,4651 @@
+{
+  "schema_version": 1,
+  "source": "google-us-tos",
+  "text_sha256": "433a2de0baa8bd14120ace54991e573669dc3ce9a32b003220940e3b217615d8",
+  "source_url": "https://policies.google.com/terms?hl=en-US",
+  "rendered_review_date": "2026-12-10",
+  "basis": "Persisted leaf metadata, prior candidate links and official rendered section sequence. Ordinal-only explanatory classifications are provisional.",
+  "stats": {
+    "heading_candidate": 51,
+    "possible_navigation": 30,
+    "possible_explanatory_or_cross_reference": 21,
+    "prior_candidate_link": 75,
+    "pending_ordinal_candidate": 72
+  },
+  "records": [
+    {
+      "block": {
+        "id": "block-2-d9390aa052fca16a65b1cef3ca8b5098041199ff45092336f4cf9f5ae13b0f27",
+        "tag": "h2",
+        "ordinal": 2,
+        "sha256": "d9390aa052fca16a65b1cef3ca8b5098041199ff45092336f4cf9f5ae13b0f27",
+        "start_byte": 0,
+        "end_byte_exclusive": 15,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-3-d4b1ea5708dd532930a85188b45aff6f0a3ed458500c7577e0127a538eb0d100",
+        "tag": "li",
+        "ordinal": 3,
+        "sha256": "d4b1ea5708dd532930a85188b45aff6f0a3ed458500c7577e0127a538eb0d100",
+        "start_byte": 16,
+        "end_byte_exclusive": 24,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-4-506ff394621596dd88138642eddfc1e41833b3ae92d95e5c77c94327098abd9a",
+        "tag": "li",
+        "ordinal": 4,
+        "sha256": "506ff394621596dd88138642eddfc1e41833b3ae92d95e5c77c94327098abd9a",
+        "start_byte": 25,
+        "end_byte_exclusive": 39,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-5-4afa55bf7aec7ddc5dfb904271f881be278e7629ce258675bf4b62f460017abb",
+        "tag": "li",
+        "ordinal": 5,
+        "sha256": "4afa55bf7aec7ddc5dfb904271f881be278e7629ce258675bf4b62f460017abb",
+        "start_byte": 40,
+        "end_byte_exclusive": 56,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-6-6b9fa95d1e4cd1abcc6bf3c03184cd38d97b825dd2c730ae19cb78a8180aaa14",
+        "tag": "li",
+        "ordinal": 6,
+        "sha256": "6b9fa95d1e4cd1abcc6bf3c03184cd38d97b825dd2c730ae19cb78a8180aaa14",
+        "start_byte": 57,
+        "end_byte_exclusive": 69,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-7-dbc468a14b601d5d9240aeb72b9fcd2f8aed2f4e30932876edf8d16ec313846b",
+        "tag": "li",
+        "ordinal": 7,
+        "sha256": "dbc468a14b601d5d9240aeb72b9fcd2f8aed2f4e30932876edf8d16ec313846b",
+        "start_byte": 70,
+        "end_byte_exclusive": 73,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-8-4ba1d2046cdc0e84c8f06cf42ff610ac0bf398613d1cd557e5a798441c74f619",
+        "tag": "li",
+        "ordinal": 8,
+        "sha256": "4ba1d2046cdc0e84c8f06cf42ff610ac0bf398613d1cd557e5a798441c74f619",
+        "start_byte": 74,
+        "end_byte_exclusive": 88,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-9-d4b1ea5708dd532930a85188b45aff6f0a3ed458500c7577e0127a538eb0d100",
+        "tag": "li",
+        "ordinal": 9,
+        "sha256": "d4b1ea5708dd532930a85188b45aff6f0a3ed458500c7577e0127a538eb0d100",
+        "start_byte": 89,
+        "end_byte_exclusive": 97,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-10-506ff394621596dd88138642eddfc1e41833b3ae92d95e5c77c94327098abd9a",
+        "tag": "li",
+        "ordinal": 10,
+        "sha256": "506ff394621596dd88138642eddfc1e41833b3ae92d95e5c77c94327098abd9a",
+        "start_byte": 98,
+        "end_byte_exclusive": 112,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-11-4afa55bf7aec7ddc5dfb904271f881be278e7629ce258675bf4b62f460017abb",
+        "tag": "li",
+        "ordinal": 11,
+        "sha256": "4afa55bf7aec7ddc5dfb904271f881be278e7629ce258675bf4b62f460017abb",
+        "start_byte": 113,
+        "end_byte_exclusive": 129,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-12-6b9fa95d1e4cd1abcc6bf3c03184cd38d97b825dd2c730ae19cb78a8180aaa14",
+        "tag": "li",
+        "ordinal": 12,
+        "sha256": "6b9fa95d1e4cd1abcc6bf3c03184cd38d97b825dd2c730ae19cb78a8180aaa14",
+        "start_byte": 130,
+        "end_byte_exclusive": 142,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-13-dbc468a14b601d5d9240aeb72b9fcd2f8aed2f4e30932876edf8d16ec313846b",
+        "tag": "li",
+        "ordinal": 13,
+        "sha256": "dbc468a14b601d5d9240aeb72b9fcd2f8aed2f4e30932876edf8d16ec313846b",
+        "start_byte": 143,
+        "end_byte_exclusive": 146,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-15-d9390aa052fca16a65b1cef3ca8b5098041199ff45092336f4cf9f5ae13b0f27",
+        "tag": "h1",
+        "ordinal": 15,
+        "sha256": "d9390aa052fca16a65b1cef3ca8b5098041199ff45092336f4cf9f5ae13b0f27",
+        "start_byte": 147,
+        "end_byte_exclusive": 162,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-16-d4b1ea5708dd532930a85188b45aff6f0a3ed458500c7577e0127a538eb0d100",
+        "tag": "li",
+        "ordinal": 16,
+        "sha256": "d4b1ea5708dd532930a85188b45aff6f0a3ed458500c7577e0127a538eb0d100",
+        "start_byte": 163,
+        "end_byte_exclusive": 171,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-17-506ff394621596dd88138642eddfc1e41833b3ae92d95e5c77c94327098abd9a",
+        "tag": "li",
+        "ordinal": 17,
+        "sha256": "506ff394621596dd88138642eddfc1e41833b3ae92d95e5c77c94327098abd9a",
+        "start_byte": 172,
+        "end_byte_exclusive": 186,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-18-22e2bada8f1c65cd83f4ba976f0027c5dd7cb81d5d2199cd1b0130792841eef4",
+        "tag": "li",
+        "ordinal": 18,
+        "sha256": "22e2bada8f1c65cd83f4ba976f0027c5dd7cb81d5d2199cd1b0130792841eef4",
+        "start_byte": 187,
+        "end_byte_exclusive": 194,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-19-8775bbb39cb0805e30a731b00808ae5b246fcde24b445f1734656bf34ac5e2af",
+        "tag": "li",
+        "ordinal": 19,
+        "sha256": "8775bbb39cb0805e30a731b00808ae5b246fcde24b445f1734656bf34ac5e2af",
+        "start_byte": 195,
+        "end_byte_exclusive": 206,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-20-c1ce18a944ec69f7654e81e4fe4fa0c84e6dc39073a873f962178eb7aea6dc6e",
+        "tag": "li",
+        "ordinal": 20,
+        "sha256": "c1ce18a944ec69f7654e81e4fe4fa0c84e6dc39073a873f962178eb7aea6dc6e",
+        "start_byte": 207,
+        "end_byte_exclusive": 259,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-21-72d27358ec6d300fe708251bff90cf339450b20306722b53a39957e5049b8f55",
+        "tag": "li",
+        "ordinal": 21,
+        "sha256": "72d27358ec6d300fe708251bff90cf339450b20306722b53a39957e5049b8f55",
+        "start_byte": 260,
+        "end_byte_exclusive": 319,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-22-6b9fa95d1e4cd1abcc6bf3c03184cd38d97b825dd2c730ae19cb78a8180aaa14",
+        "tag": "li",
+        "ordinal": 22,
+        "sha256": "6b9fa95d1e4cd1abcc6bf3c03184cd38d97b825dd2c730ae19cb78a8180aaa14",
+        "start_byte": 320,
+        "end_byte_exclusive": 332,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-23-dbc468a14b601d5d9240aeb72b9fcd2f8aed2f4e30932876edf8d16ec313846b",
+        "tag": "li",
+        "ordinal": 23,
+        "sha256": "dbc468a14b601d5d9240aeb72b9fcd2f8aed2f4e30932876edf8d16ec313846b",
+        "start_byte": 333,
+        "end_byte_exclusive": 336,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-24-b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
+        "tag": "li",
+        "ordinal": 24,
+        "sha256": "b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
+        "start_byte": 337,
+        "end_byte_exclusive": 349,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-25-6d7301312a52bfef7bda9af6fdc5fce3dbdf036b69972acf8e2afee774af5d31",
+        "tag": "li",
+        "ordinal": 25,
+        "sha256": "6d7301312a52bfef7bda9af6fdc5fce3dbdf036b69972acf8e2afee774af5d31",
+        "start_byte": 350,
+        "end_byte_exclusive": 379,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-26-e4906eab7b929ab968d303fa3744b63036d09b489307761244ecb07a225a360c",
+        "tag": "li",
+        "ordinal": 26,
+        "sha256": "e4906eab7b929ab968d303fa3744b63036d09b489307761244ecb07a225a360c",
+        "start_byte": 380,
+        "end_byte_exclusive": 401,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-27-f5418ffddd98728a1ae7261d1a76e78c09e25f312c03fe5cb51e0da77f8b0b0f",
+        "tag": "li",
+        "ordinal": 27,
+        "sha256": "f5418ffddd98728a1ae7261d1a76e78c09e25f312c03fe5cb51e0da77f8b0b0f",
+        "start_byte": 402,
+        "end_byte_exclusive": 428,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-28-fe2c500267f72a7470af0c3c72d70d6d3f8eb864d1a90bf1702d06e8ca8c2353",
+        "tag": "li",
+        "ordinal": 28,
+        "sha256": "fe2c500267f72a7470af0c3c72d70d6d3f8eb864d1a90bf1702d06e8ca8c2353",
+        "start_byte": 429,
+        "end_byte_exclusive": 456,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-29-4dcbc54b90edc99518166cd5733c8e7d5a9645126e1ff88928fa373197b16ff4",
+        "tag": "li",
+        "ordinal": 29,
+        "sha256": "4dcbc54b90edc99518166cd5733c8e7d5a9645126e1ff88928fa373197b16ff4",
+        "start_byte": 457,
+        "end_byte_exclusive": 493,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-30-6916fabd49b75790db1ff394dfb124cb5d684ddf49b7ab8902d11839ba8074e4",
+        "tag": "li",
+        "ordinal": 30,
+        "sha256": "6916fabd49b75790db1ff394dfb124cb5d684ddf49b7ab8902d11839ba8074e4",
+        "start_byte": 494,
+        "end_byte_exclusive": 511,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-31-22e2bada8f1c65cd83f4ba976f0027c5dd7cb81d5d2199cd1b0130792841eef4",
+        "tag": "li",
+        "ordinal": 31,
+        "sha256": "22e2bada8f1c65cd83f4ba976f0027c5dd7cb81d5d2199cd1b0130792841eef4",
+        "start_byte": 512,
+        "end_byte_exclusive": 519,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-32-8775bbb39cb0805e30a731b00808ae5b246fcde24b445f1734656bf34ac5e2af",
+        "tag": "li",
+        "ordinal": 32,
+        "sha256": "8775bbb39cb0805e30a731b00808ae5b246fcde24b445f1734656bf34ac5e2af",
+        "start_byte": 520,
+        "end_byte_exclusive": 531,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-33-c1ce18a944ec69f7654e81e4fe4fa0c84e6dc39073a873f962178eb7aea6dc6e",
+        "tag": "li",
+        "ordinal": 33,
+        "sha256": "c1ce18a944ec69f7654e81e4fe4fa0c84e6dc39073a873f962178eb7aea6dc6e",
+        "start_byte": 532,
+        "end_byte_exclusive": 584,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-34-72d27358ec6d300fe708251bff90cf339450b20306722b53a39957e5049b8f55",
+        "tag": "li",
+        "ordinal": 34,
+        "sha256": "72d27358ec6d300fe708251bff90cf339450b20306722b53a39957e5049b8f55",
+        "start_byte": 585,
+        "end_byte_exclusive": 644,
+        "status": "unreviewed"
+      },
+      "category": "possible_navigation",
+      "note": "Before apparent main agreement title; confirm wrapper role from captured DOM.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-35-32f378c4cabd3481b12b2fab6050c4db923405477615d8c37ff2fe177f6485f2",
+        "tag": "h1",
+        "ordinal": 35,
+        "sha256": "32f378c4cabd3481b12b2fab6050c4db923405477615d8c37ff2fe177f6485f2",
+        "start_byte": 645,
+        "end_byte_exclusive": 668,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-36-c71fd7875c6c1f67b77a6123c88fbf11dc47a05bf7135c3798fc5de2113cade8",
+        "tag": "p",
+        "ordinal": 36,
+        "sha256": "c71fd7875c6c1f67b77a6123c88fbf11dc47a05bf7135c3798fc5de2113cade8",
+        "start_byte": 669,
+        "end_byte_exclusive": 727,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "version_or_country_label; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-37-fe90cdd6661d28d8c95e6c4a90c2cb3d4180d514e95ff4e8319231d2fd3ae3c7",
+        "tag": "p",
+        "ordinal": 37,
+        "sha256": "fe90cdd6661d28d8c95e6c4a90c2cb3d4180d514e95ff4e8319231d2fd3ae3c7",
+        "start_byte": 728,
+        "end_byte_exclusive": 758,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "version_or_country_label; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-38-63d95061bea21401feab446827354cffd2a50e2baf85cebc1afe48467d24f8ac",
+        "tag": "h2",
+        "ordinal": 38,
+        "sha256": "63d95061bea21401feab446827354cffd2a50e2baf85cebc1afe48467d24f8ac",
+        "start_byte": 759,
+        "end_byte_exclusive": 795,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-39-48d586737c0ed892d41b9fed189bb37d349e2405e60cf7918cb19ac84bed962a",
+        "tag": "h3",
+        "ordinal": 39,
+        "sha256": "48d586737c0ed892d41b9fed189bb37d349e2405e60cf7918cb19ac84bed962a",
+        "start_byte": 796,
+        "end_byte_exclusive": 980,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-40-a4916851f036c99074b70035aa13d93023ed0c534bdcd957194c8df7c39c15f2",
+        "tag": "p",
+        "ordinal": 40,
+        "sha256": "a4916851f036c99074b70035aa13d93023ed0c534bdcd957194c8df7c39c15f2",
+        "start_byte": 981,
+        "end_byte_exclusive": 1331,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "introductory_overview; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-41-c36e38510cf18fe2aec3c3cfa6eeacf113843b2dfab46b176e209c8dd7bcb117",
+        "tag": "li",
+        "ordinal": 41,
+        "sha256": "c36e38510cf18fe2aec3c3cfa6eeacf113843b2dfab46b176e209c8dd7bcb117",
+        "start_byte": 1332,
+        "end_byte_exclusive": 1416,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "introductory_topic_outline; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-42-58cfff0fa6821edd17b085d49e36b22c90d20bf0763aef8e6080182b57f39843",
+        "tag": "li",
+        "ordinal": 42,
+        "sha256": "58cfff0fa6821edd17b085d49e36b22c90d20bf0763aef8e6080182b57f39843",
+        "start_byte": 1417,
+        "end_byte_exclusive": 1496,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "introductory_topic_outline; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-43-3612638a01fc36b906e07c80167532566495c92c9c75b0d3fe7a5b05c2fc5878",
+        "tag": "li",
+        "ordinal": 43,
+        "sha256": "3612638a01fc36b906e07c80167532566495c92c9c75b0d3fe7a5b05c2fc5878",
+        "start_byte": 1497,
+        "end_byte_exclusive": 1677,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "introductory_topic_outline; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-44-be1ab52b2d743a412c3ea84c6ad9621043d46a27c9b62e0ff3dec606d0815bd0",
+        "tag": "li",
+        "ordinal": 44,
+        "sha256": "be1ab52b2d743a412c3ea84c6ad9621043d46a27c9b62e0ff3dec606d0815bd0",
+        "start_byte": 1678,
+        "end_byte_exclusive": 1816,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "introductory_topic_outline; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-45-a857caa100848a4d2d32eaf08cd1c417162a288baf2f2539716448e790db6b33",
+        "tag": "p",
+        "ordinal": 45,
+        "sha256": "a857caa100848a4d2d32eaf08cd1c417162a288baf2f2539716448e790db6b33",
+        "start_byte": 1817,
+        "end_byte_exclusive": 2000,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-use-accept",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-46-b65ef2b6c89f4e2273733989abd506081f62be413ccd377a71942b85076a4a23",
+        "tag": "p",
+        "ordinal": 46,
+        "sha256": "b65ef2b6c89f4e2273733989abd506081f62be413ccd377a71942b85076a4a23",
+        "start_byte": 2001,
+        "end_byte_exclusive": 2169,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "privacy_policy_reading_guidance; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-47-ede5489964834a514b61c7a4a8370be2452dd4a7d807180f14991ccc11ad2430",
+        "tag": "h1",
+        "ordinal": 47,
+        "sha256": "ede5489964834a514b61c7a4a8370be2452dd4a7d807180f14991ccc11ad2430",
+        "start_byte": 2170,
+        "end_byte_exclusive": 2175,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-48-6deb8eb0a31924f85cb34357828ba335f62706889d00f2471d9ba65f21522f55",
+        "tag": "h2",
+        "ordinal": 48,
+        "sha256": "6deb8eb0a31924f85cb34357828ba335f62706889d00f2471d9ba65f21522f55",
+        "start_byte": 2176,
+        "end_byte_exclusive": 2192,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-49-1b175a5b14d9c2c8aded55d2d47e519d33acadc78c4cf8f14ce1f0d6921f9db6",
+        "tag": "p",
+        "ordinal": 49,
+        "sha256": "1b175a5b14d9c2c8aded55d2d47e519d33acadc78c4cf8f14ce1f0d6921f9db6",
+        "start_byte": 2193,
+        "end_byte_exclusive": 2261,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-provider",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-50-639a4eee2a7b6860322635a9dd98d06317d42e4c6d164d9c1f0d2cfea02569f2",
+        "tag": "p",
+        "ordinal": 50,
+        "sha256": "639a4eee2a7b6860322635a9dd98d06317d42e4c6d164d9c1f0d2cfea02569f2",
+        "start_byte": 2262,
+        "end_byte_exclusive": 2426,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-provider--provider_identity",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-51-38d72992542a7e11aeb77f849767b56c6aa123734cff65ab05cf0ebacba18e97",
+        "tag": "h2",
+        "ordinal": 51,
+        "sha256": "38d72992542a7e11aeb77f849767b56c6aa123734cff65ab05cf0ebacba18e97",
+        "start_byte": 2427,
+        "end_byte_exclusive": 2443,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-52-4cf25f719e2ee2aa3cc61c194960e93ed6e6eb04a816f6f1f93fb2371db0fb22",
+        "tag": "p",
+        "ordinal": 52,
+        "sha256": "4cf25f719e2ee2aa3cc61c194960e93ed6e6eb04a816f6f1f93fb2371db0fb22",
+        "start_byte": 2444,
+        "end_byte_exclusive": 2676,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-age-permission",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-53-3f4629776ba60ee818bfb8faf175e97879fb4abe641c0b354909422017decff7",
+        "tag": "p",
+        "ordinal": 53,
+        "sha256": "3f4629776ba60ee818bfb8faf175e97879fb4abe641c0b354909422017decff7",
+        "start_byte": 2677,
+        "end_byte_exclusive": 2877,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-parent",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-54-d3e90a94324da461853a18abc2052b3e8ade768f14620fdfa9b1fed592547062",
+        "tag": "p",
+        "ordinal": 54,
+        "sha256": "d3e90a94324da461853a18abc2052b3e8ade768f14620fdfa9b1fed592547062",
+        "start_byte": 2878,
+        "end_byte_exclusive": 3001,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-age-extra",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": [
+        {
+          "id": "tos-age-extra",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-55-437aea62a5bd6ad4762e494c81b88532809a231477c82bdecf6fd6636908b7ab",
+        "tag": "h2",
+        "ordinal": 55,
+        "sha256": "437aea62a5bd6ad4762e494c81b88532809a231477c82bdecf6fd6636908b7ab",
+        "start_byte": 3002,
+        "end_byte_exclusive": 3010,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-56-6d7301312a52bfef7bda9af6fdc5fce3dbdf036b69972acf8e2afee774af5d31",
+        "tag": "h1",
+        "ordinal": 56,
+        "sha256": "6d7301312a52bfef7bda9af6fdc5fce3dbdf036b69972acf8e2afee774af5d31",
+        "start_byte": 3011,
+        "end_byte_exclusive": 3040,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-57-d78e920ab9de28a17ce7b8948f816d53f4f1847b1b51bcd677797802e7072e05",
+        "tag": "p",
+        "ordinal": 57,
+        "sha256": "d78e920ab9de28a17ce7b8948f816d53f4f1847b1b51bcd677797802e7072e05",
+        "start_byte": 3041,
+        "end_byte_exclusive": 3422,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-affiliate-definition",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        },
+        {
+          "id": "tos-access-permission",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-58-c126577ee8a03977a969f3b48e59aca34ade018e77811ce94c540b0a673be6c1",
+        "tag": "h2",
+        "ordinal": 58,
+        "sha256": "c126577ee8a03977a969f3b48e59aca34ade018e77811ce94c540b0a673be6c1",
+        "start_byte": 3423,
+        "end_byte_exclusive": 3450,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-59-f1825287f831fb7c9bc3c4218b0b070047125d93a5b51d07091d820976588c39",
+        "tag": "h3",
+        "ordinal": 59,
+        "sha256": "f1825287f831fb7c9bc3c4218b0b070047125d93a5b51d07091d820976588c39",
+        "start_byte": 3451,
+        "end_byte_exclusive": 3491,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-60-40cb1b2152b8e4cbf6850307cf29acd6c3a89d222c957dd7f570218bfb8fe17f",
+        "tag": "li",
+        "ordinal": 60,
+        "sha256": "40cb1b2152b8e4cbf6850307cf29acd6c3a89d222c957dd7f570218bfb8fe17f",
+        "start_byte": 3492,
+        "end_byte_exclusive": 3529,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-service-scope--scope_apps",
+          "role": "prior_expansion_context",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-61-6d5d4be4daa18e57ca840c418fa3b809a22f3cbef2be46bea0bd2d923c6e8618",
+        "tag": "li",
+        "ordinal": 61,
+        "sha256": "6d5d4be4daa18e57ca840c418fa3b809a22f3cbef2be46bea0bd2d923c6e8618",
+        "start_byte": 3530,
+        "end_byte_exclusive": 3562,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-service-scope--scope_platforms",
+          "role": "prior_expansion_context",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-62-995f76245fa28778989ca6bebdf9f78b2a7991bbaaa1cd150af28ab3331d0e4c",
+        "tag": "li",
+        "ordinal": 62,
+        "sha256": "995f76245fa28778989ca6bebdf9f78b2a7991bbaaa1cd150af28ab3331d0e4c",
+        "start_byte": 3563,
+        "end_byte_exclusive": 3644,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-service-scope--scope_integrations",
+          "role": "prior_expansion_context",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-63-6bab507daac112724460cf8401046f169ccd10e0acecd32e86ebcdbbd3ac0239",
+        "tag": "li",
+        "ordinal": 63,
+        "sha256": "6bab507daac112724460cf8401046f169ccd10e0acecd32e86ebcdbbd3ac0239",
+        "start_byte": 3645,
+        "end_byte_exclusive": 3681,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-service-scope--scope_devices",
+          "role": "prior_expansion_context",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-64-6fd9ab1d27a34b16980ab43ff3bb136ba3634394b89e33b436c723475d7168bd",
+        "tag": "p",
+        "ordinal": 64,
+        "sha256": "6fd9ab1d27a34b16980ab43ff3bb136ba3634394b89e33b436c723475d7168bd",
+        "start_byte": 3682,
+        "end_byte_exclusive": 3763,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-stream-content",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-65-1f3bcd25374dd7bd3697888239273540bc623d168037b47bddc5bfd661a6d34a",
+        "tag": "p",
+        "ordinal": 65,
+        "sha256": "1f3bcd25374dd7bd3697888239273540bc623d168037b47bddc5bfd661a6d34a",
+        "start_byte": 3764,
+        "end_byte_exclusive": 3998,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-interoperability",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-66-e0a28db313db2f3491ad7934044a179cf5b29f2401cb332bd6609f048a9375b7",
+        "tag": "h3",
+        "ordinal": 66,
+        "sha256": "e0a28db313db2f3491ad7934044a179cf5b29f2401cb332bd6609f048a9375b7",
+        "start_byte": 3999,
+        "end_byte_exclusive": 4043,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-67-5564fd9f4bd12bf1d6174751cd4b9b23589bc8c7deccbf1a64339e1f576c8017",
+        "tag": "p",
+        "ordinal": 67,
+        "sha256": "5564fd9f4bd12bf1d6174751cd4b9b23589bc8c7deccbf1a64339e1f576c8017",
+        "start_byte": 4044,
+        "end_byte_exclusive": 4732,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-service-modification",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        },
+        {
+          "id": "tos-auto-updates",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-68-a0852f89d307e13550ca2aca10238ecec6cb1c914aa38f2b6f8f94b4145bf068",
+        "tag": "p",
+        "ordinal": 68,
+        "sha256": "a0852f89d307e13550ca2aca10238ecec6cb1c914aa38f2b6f8f94b4145bf068",
+        "start_byte": 4733,
+        "end_byte_exclusive": 5194,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "provisional-service-change-notice",
+          "role": "earlier_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-69-50f63dc153a809b0b8ca218c3778bebf616f1d841e9c3ab5a416e1ea67143ed4",
+        "tag": "h2",
+        "ordinal": 69,
+        "sha256": "50f63dc153a809b0b8ca218c3778bebf616f1d841e9c3ab5a416e1ea67143ed4",
+        "start_byte": 5195,
+        "end_byte_exclusive": 5218,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-70-9751b81d8d270abe6b85f376ce03f92f94f22624ec50115a24a76e9bec09519c",
+        "tag": "h3",
+        "ordinal": 70,
+        "sha256": "9751b81d8d270abe6b85f376ce03f92f94f22624ec50115a24a76e9bec09519c",
+        "start_byte": 5219,
+        "end_byte_exclusive": 5275,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-71-a759953e136bb22a39034d3d020237cb22b18c86c82c25e943d8306e3115de7d",
+        "tag": "li",
+        "ordinal": 71,
+        "sha256": "a759953e136bb22a39034d3d020237cb22b18c86c82c25e943d8306e3115de7d",
+        "start_byte": 5276,
+        "end_byte_exclusive": 5287,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-extra-terms--general_terms",
+          "role": "prior_expansion_context",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-72-f3e10337019d6e7a492ae970430a356d6597f84688904ba93b5a58cb28d07ef3",
+        "tag": "li",
+        "ordinal": 72,
+        "sha256": "f3e10337019d6e7a492ae970430a356d6597f84688904ba93b5a58cb28d07ef3",
+        "start_byte": 5288,
+        "end_byte_exclusive": 5396,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-extra-terms--additional_terms",
+          "role": "prior_expansion_context",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-73-84cd437cb9ed1e6877852a44a7318b20a6b7277b568471b731a58c94be67315f",
+        "tag": "p",
+        "ordinal": 73,
+        "sha256": "84cd437cb9ed1e6877852a44a7318b20a6b7277b568471b731a58c94be67315f",
+        "start_byte": 5397,
+        "end_byte_exclusive": 5848,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-privacy-application",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": [
+        {
+          "id": "tos-inservice-instructions",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-74-91f1aa01ad178fd4ce622255176f818627e9de131a0624d9f6816c2a7fa3d488",
+        "tag": "p",
+        "ordinal": 74,
+        "sha256": "91f1aa01ad178fd4ce622255176f818627e9de131a0624d9f6816c2a7fa3d488",
+        "start_byte": 5849,
+        "end_byte_exclusive": 5969,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-service-ip",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-75-e3cd8e22e403726c92a7affe445f06cd435d79dfa537ab93b9c545f429e36455",
+        "tag": "h3",
+        "ordinal": 75,
+        "sha256": "e3cd8e22e403726c92a7affe445f06cd435d79dfa537ab93b9c545f429e36455",
+        "start_byte": 5970,
+        "end_byte_exclusive": 5984,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-76-b9711d5cb32047f1eabb34c6df5dbaa2df5080f0b9c67d9466a4afd5a39b5495",
+        "tag": "li",
+        "ordinal": 76,
+        "sha256": "b9711d5cb32047f1eabb34c6df5dbaa2df5080f0b9c67d9466a4afd5a39b5495",
+        "start_byte": 5985,
+        "end_byte_exclusive": 6077,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-law-compliance",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-77-654b238e59ed9b6f153b26df3c2800057fad359f8321a28d4071740f3e06a2a0",
+        "tag": "li",
+        "ordinal": 77,
+        "sha256": "654b238e59ed9b6f153b26df3c2800057fad359f8321a28d4071740f3e06a2a0",
+        "start_byte": 6078,
+        "end_byte_exclusive": 6158,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-rights-respect",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-78-0bfea1123a80b3827e192fd9b1c4a5b9d751455352bc4954baf811466e52fd1a",
+        "tag": "li",
+        "ordinal": 78,
+        "sha256": "0bfea1123a80b3827e192fd9b1c4a5b9d751455352bc4954baf811466e52fd1a",
+        "start_byte": 6159,
+        "end_byte_exclusive": 6374,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-harm",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-79-008b5f1716dff30cf995c80a67055614ff8854c91f9bf865ec6e321e84d4f0bc",
+        "tag": "p",
+        "ordinal": 79,
+        "sha256": "008b5f1716dff30cf995c80a67055614ff8854c91f9bf865ec6e321e84d4f0bc",
+        "start_byte": 6375,
+        "end_byte_exclusive": 6805,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-report-abuse",
+          "role": "primary"
+        },
+        {
+          "id": "tos-report-abuse--enforcement_process",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-80-7367832c0d45da777e9ae3dae6b6061b1f1661eb3fe87827fc8c46bc3be75f7e",
+        "tag": "h3",
+        "ordinal": 80,
+        "sha256": "7367832c0d45da777e9ae3dae6b6061b1f1661eb3fe87827fc8c46bc3be75f7e",
+        "start_byte": 6806,
+        "end_byte_exclusive": 6837,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-81-17058a8f1b6b72d49f78a960f0d6afd5466a303b4006f84b93266856b25087b2",
+        "tag": "p",
+        "ordinal": 81,
+        "sha256": "17058a8f1b6b72d49f78a960f0d6afd5466a303b4006f84b93266856b25087b2",
+        "start_byte": 6838,
+        "end_byte_exclusive": 7120,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "abuse_section_rationale; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-82-45f40e86fb1c66076d06f6825b5c7516dbe2437b64b8e046af264d620b497a36",
+        "tag": "li",
+        "ordinal": 82,
+        "sha256": "45f40e86fb1c66076d06f6825b5c7516dbe2437b64b8e046af264d620b497a36",
+        "start_byte": 7121,
+        "end_byte_exclusive": 7140,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-malware",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-83-2871cf9ad00c3b9abddb14cafd82c807ce53c1f85235b937941f115105ac5b56",
+        "tag": "li",
+        "ordinal": 83,
+        "sha256": "2871cf9ad00c3b9abddb14cafd82c807ce53c1f85235b937941f115105ac5b56",
+        "start_byte": 7141,
+        "end_byte_exclusive": 7207,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-bypass",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-84-6ab13b1742ea25a994e39e2bac49feb7371b5fa59aa753aa60d2b48b52cddd4f",
+        "tag": "li",
+        "ordinal": 84,
+        "sha256": "6ab13b1742ea25a994e39e2bac49feb7371b5fa59aa753aa60d2b48b52cddd4f",
+        "start_byte": 7208,
+        "end_byte_exclusive": 7319,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-ai-safety",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-85-13ecafa8853f2a48eb79b7e445bb5127f92100254e4f85dca9f14ccdd005b00f",
+        "tag": "li",
+        "ordinal": 85,
+        "sha256": "13ecafa8853f2a48eb79b7e445bb5127f92100254e4f85dca9f14ccdd005b00f",
+        "start_byte": 7320,
+        "end_byte_exclusive": 7404,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-fraud",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-86-2ce4ce947f548d483889bf6b6c4731ebd50a8f8e48fc7b84373c5cc4cf1d35b3",
+        "tag": "li",
+        "ordinal": 86,
+        "sha256": "2ce4ce947f548d483889bf6b6c4731ebd50a8f8e48fc7b84373c5cc4cf1d35b3",
+        "start_byte": 7405,
+        "end_byte_exclusive": 7413,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-phishing",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-87-b731257f7a8affdf5beffde3469238b42b2f517703c30eb486649d727b97c74b",
+        "tag": "li",
+        "ordinal": 87,
+        "sha256": "b731257f7a8affdf5beffde3469238b42b2f517703c30eb486649d727b97c74b",
+        "start_byte": 7414,
+        "end_byte_exclusive": 7471,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-fake-content",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-88-d4d3b1b9d6b166a09d0639f0a6a09b57010cc5d8e84d15cac0417f9b81f67c45",
+        "tag": "li",
+        "ordinal": 88,
+        "sha256": "d4d3b1b9d6b166a09d0639f0a6a09b57010cc5d8e84d15cac0417f9b81f67c45",
+        "start_byte": 7472,
+        "end_byte_exclusive": 7553,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-ai-provenance",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-89-cb20a9f69524e85cf11fc25ff283a03784f960c700db5c70c27939ced91c4947",
+        "tag": "li",
+        "ordinal": 89,
+        "sha256": "cb20a9f69524e85cf11fc25ff283a03784f960c700db5c70c27939ced91c4947",
+        "start_byte": 7554,
+        "end_byte_exclusive": 7661,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-origin",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-90-ef3506d998e84f5d6de699ff8a7adee0ffe38df276b624257d467c12f409ab67",
+        "tag": "li",
+        "ordinal": 90,
+        "sha256": "ef3506d998e84f5d6de699ff8a7adee0ffe38df276b624257d467c12f409ab67",
+        "start_byte": 7662,
+        "end_byte_exclusive": 7730,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-false-google",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-91-a0984d4758b01978b803b6ff4f625ba1c9a0b8c05036533a2b69893a918f213d",
+        "tag": "li",
+        "ordinal": 91,
+        "sha256": "a0984d4758b01978b803b6ff4f625ba1c9a0b8c05036533a2b69893a918f213d",
+        "start_byte": 7731,
+        "end_byte_exclusive": 7875,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-rights-violation",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-92-b0346235d48d7453a5714002cbf695f9f8fc2fa7a327844cdc9a453169ca537e",
+        "tag": "li",
+        "ordinal": 92,
+        "sha256": "b0346235d48d7453a5714002cbf695f9f8fc2fa7a327844cdc9a453169ca537e",
+        "start_byte": 7876,
+        "end_byte_exclusive": 8066,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-reverse-engineering",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-93-f7e41355841185d669fdd3a5cc0d909f40e0238e39266883fa0532fe611d4d3f",
+        "tag": "li",
+        "ordinal": 93,
+        "sha256": "f7e41355841185d669fdd3a5cc0d909f40e0238e39266883fa0532fe611d4d3f",
+        "start_byte": 8067,
+        "end_byte_exclusive": 8284,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-automation",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-94-b838a87a91dc74a93961afb7bbf4c3f6c1f429aab5cfbc85e5629e64305f09e6",
+        "tag": "li",
+        "ordinal": 94,
+        "sha256": "b838a87a91dc74a93961afb7bbf4c3f6c1f429aab5cfbc85e5629e64305f09e6",
+        "start_byte": 8285,
+        "end_byte_exclusive": 8389,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-ai-training",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-95-466bf33d2c6013e05d0960c6a49a79626910ef56c6920e352621daabc95ae268",
+        "tag": "li",
+        "ordinal": 95,
+        "sha256": "466bf33d2c6013e05d0960c6a49a79626910ef56c6920e352621daabc95ae268",
+        "start_byte": 8390,
+        "end_byte_exclusive": 8459,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-identity",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-96-70b0477b16fb5f0ca03a10b070d9084206b0ca5028f39a03380cd7c3a10a0c6f",
+        "tag": "li",
+        "ordinal": 96,
+        "sha256": "70b0477b16fb5f0ca03a10b070d9084206b0ca5028f39a03380cd7c3a10a0c6f",
+        "start_byte": 8460,
+        "end_byte_exclusive": 8523,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-encourage-breach",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-97-a5821fe401c0314835eae46fa1405b248a3ef4ad5565a5fd19239053d9d6f8d9",
+        "tag": "h3",
+        "ordinal": 97,
+        "sha256": "a5821fe401c0314835eae46fa1405b248a3ef4ad5565a5fd19239053d9d6f8d9",
+        "start_byte": 8524,
+        "end_byte_exclusive": 8554,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-98-8307f055aa93c5d5c57e81c1f4cd344b4f82bc0732448d57238235607403944e",
+        "tag": "p",
+        "ordinal": 98,
+        "sha256": "8307f055aa93c5d5c57e81c1f4cd344b4f82bc0732448d57238235607403944e",
+        "start_byte": 8555,
+        "end_byte_exclusive": 8923,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-content-voluntary",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        },
+        {
+          "id": "tos-upload-rights",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-99-c011d6097bfbc8e936280addcf2e3e7d06ea2223ffd596973191b800a7035c32",
+        "tag": "h2",
+        "ordinal": 99,
+        "sha256": "c011d6097bfbc8e936280addcf2e3e7d06ea2223ffd596973191b800a7035c32",
+        "start_byte": 8924,
+        "end_byte_exclusive": 8931,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-100-60e2eb2ba5d7a9dcd1d12f74f549d768cd2386ab298b888e5806805bc9674c4a",
+        "tag": "p",
+        "ordinal": 100,
+        "sha256": "60e2eb2ba5d7a9dcd1d12f74f549d768cd2386ab298b888e5806805bc9674c4a",
+        "start_byte": 8932,
+        "end_byte_exclusive": 9283,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-ownership--ownership",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-101-13cb424286b85a6e48cb68c293cce15a4ebfac19ec1901f36f90039ac6e0564a",
+        "tag": "p",
+        "ordinal": 101,
+        "sha256": "13cb424286b85a6e48cb68c293cce15a4ebfac19ec1901f36f90039ac6e0564a",
+        "start_byte": 9284,
+        "end_byte_exclusive": 9440,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "provisional-license-ownership",
+          "role": "earlier_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-102-2327cf1581a199674d9c692d5e1a272ab03ce04cebdc75f83480e10fba631e66",
+        "tag": "h3",
+        "ordinal": 102,
+        "sha256": "2327cf1581a199674d9c692d5e1a272ab03ce04cebdc75f83480e10fba631e66",
+        "start_byte": 9441,
+        "end_byte_exclusive": 9462,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-103-acf7deb40ff419818da5564189f07f9b67182ec8b74df53ac1febc728568adbe",
+        "tag": "p",
+        "ordinal": 103,
+        "sha256": "acf7deb40ff419818da5564189f07f9b67182ec8b74df53ac1febc728568adbe",
+        "start_byte": 9463,
+        "end_byte_exclusive": 9557,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-ownership--protected_content",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-104-5c05f40696bfee09e50ea048fbc361ec75c2ea99b7309c4690f7c8ed10024df1",
+        "tag": "h3",
+        "ordinal": 104,
+        "sha256": "5c05f40696bfee09e50ea048fbc361ec75c2ea99b7309c4690f7c8ed10024df1",
+        "start_byte": 9558,
+        "end_byte_exclusive": 9583,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "provisional-license-exclusions",
+          "role": "earlier_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-105-bb856145cb65ca37828c930b6c747819f302ddc076f78fe8116278c0d40ffec4",
+        "tag": "li",
+        "ordinal": 105,
+        "sha256": "bb856145cb65ca37828c930b6c747819f302ddc076f78fe8116278c0d40ffec4",
+        "start_byte": 9584,
+        "end_byte_exclusive": 9704,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-exclusions--privacy",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-106-07298c1363c67cc0e37bfc8134bd743aa86fc57efe10a9f62a3f0c0e1f1cec80",
+        "tag": "li",
+        "ordinal": 106,
+        "sha256": "07298c1363c67cc0e37bfc8134bd743aa86fc57efe10a9f62a3f0c0e1f1cec80",
+        "start_byte": 9705,
+        "end_byte_exclusive": 9951,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-exclusions--public_facts",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-107-d186d3ed3f86b992178dd91876cf08e447807ed7ba0fd3551e3956921aa3d2ff",
+        "tag": "li",
+        "ordinal": 107,
+        "sha256": "d186d3ed3f86b992178dd91876cf08e447807ed7ba0fd3551e3956921aa3d2ff",
+        "start_byte": 9952,
+        "end_byte_exclusive": 10094,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-exclusions--feedback",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-108-b073f6c68ef8721107fd9815b19b2c35ec111d526b75c2123d1111ba64424000",
+        "tag": "h3",
+        "ordinal": 108,
+        "sha256": "b073f6c68ef8721107fd9815b19b2c35ec111d526b75c2123d1111ba64424000",
+        "start_byte": 10095,
+        "end_byte_exclusive": 10100,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-109-3687d77d69982747f9e8cc62b8e59446dc1a35e8968513564f15ccaf3468fdc2",
+        "tag": "li",
+        "ordinal": 109,
+        "sha256": "3687d77d69982747f9e8cc62b8e59446dc1a35e8968513564f15ccaf3468fdc2",
+        "start_byte": 10101,
+        "end_byte_exclusive": 10163,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-scope--worldwide",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-110-bf599f52c77d144f25b34ec87e4fb6c3e3068cbac15ef9322f39a8c403200f7d",
+        "tag": "li",
+        "ordinal": 110,
+        "sha256": "bf599f52c77d144f25b34ec87e4fb6c3e3068cbac15ef9322f39a8c403200f7d",
+        "start_byte": 10164,
+        "end_byte_exclusive": 10229,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-scope--nonexclusive",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-111-570529df6191a42fa8f51b0a5a289c97c12bb6c7a831ca3f3bbb853255e5e136",
+        "tag": "li",
+        "ordinal": 111,
+        "sha256": "570529df6191a42fa8f51b0a5a289c97c12bb6c7a831ca3f3bbb853255e5e136",
+        "start_byte": 10230,
+        "end_byte_exclusive": 10299,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "provisional-license-scope",
+          "role": "earlier_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-112-2aeb052830593a0918e2467a4d0332106712e14050a654a397e64f424b579b2c",
+        "tag": "h3",
+        "ordinal": 112,
+        "sha256": "2aeb052830593a0918e2467a4d0332106712e14050a654a397e64f424b579b2c",
+        "start_byte": 10300,
+        "end_byte_exclusive": 10306,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "provisional-license-rights",
+          "role": "earlier_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-113-442766e5d9312e4d0f7af4aca0b43ef4c2792be97229f1e05cd8ec305805aeb7",
+        "tag": "p",
+        "ordinal": 113,
+        "sha256": "442766e5d9312e4d0f7af4aca0b43ef4c2792be97229f1e05cd8ec305805aeb7",
+        "start_byte": 10307,
+        "end_byte_exclusive": 10337,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-rights--grant_introduction",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-114-a991039c484105a49c1237ccdc3cabc1248a571b8a1e593403fd4b20d0bc6568",
+        "tag": "li",
+        "ordinal": 114,
+        "sha256": "a991039c484105a49c1237ccdc3cabc1248a571b8a1e593403fd4b20d0bc6568",
+        "start_byte": 10338,
+        "end_byte_exclusive": 10502,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-rights--core_use",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-115-b83e858c6bbf5d175491c30e7fde8a25e2805e2dead6aecda20a476e25c0051d",
+        "tag": "li",
+        "ordinal": 115,
+        "sha256": "b83e858c6bbf5d175491c30e7fde8a25e2805e2dead6aecda20a476e25c0051d",
+        "start_byte": 10503,
+        "end_byte_exclusive": 10606,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-rights--public_visibility",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-116-8a2c87d3e6f6e71a37341ab009440223e756882166ed3b35a08ac4f411d49f7b",
+        "tag": "li",
+        "ordinal": 116,
+        "sha256": "8a2c87d3e6f6e71a37341ab009440223e756882166ed3b35a08ac4f411d49f7b",
+        "start_byte": 10607,
+        "end_byte_exclusive": 10703,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-rights--derivatives",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-117-38f4c48ca34588d79d001e67a85fac8a07c9f911a4c8499669efc0f7c43c4818",
+        "tag": "li",
+        "ordinal": 117,
+        "sha256": "38f4c48ca34588d79d001e67a85fac8a07c9f911a4c8499669efc0f7c43c4818",
+        "start_byte": 10704,
+        "end_byte_exclusive": 10818,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-rights--other_users",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-118-5a2123579ae62a78b79e9120d8656727f3f644071e195bdd63f7cba2229d7577",
+        "tag": "li",
+        "ordinal": 118,
+        "sha256": "5a2123579ae62a78b79e9120d8656727f3f644071e195bdd63f7cba2229d7577",
+        "start_byte": 10819,
+        "end_byte_exclusive": 10981,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-rights--contractors",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-119-d4e8830a71c73edffe0115b8abad16b0b5cb2e121047c64cd01995203cfad062",
+        "tag": "h3",
+        "ordinal": 119,
+        "sha256": "d4e8830a71c73edffe0115b8abad16b0b5cb2e121047c64cd01995203cfad062",
+        "start_byte": 10982,
+        "end_byte_exclusive": 10989,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "provisional-license-purpose",
+          "role": "earlier_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-120-a194fc44e20063c67caaa02c839fbabfcf346d2b9bb2b0e95f29179358298e1b",
+        "tag": "p",
+        "ordinal": 120,
+        "sha256": "a194fc44e20063c67caaa02c839fbabfcf346d2b9bb2b0e95f29179358298e1b",
+        "start_byte": 10990,
+        "end_byte_exclusive": 11033,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-purpose--purpose_limitation",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-121-0d41b016a0919e7f539f5d6f236c99b27159a835e6dbc7d92428e7a4a56d357d",
+        "tag": "li",
+        "ordinal": 121,
+        "sha256": "0d41b016a0919e7f539f5d6f236c99b27159a835e6dbc7d92428e7a4a56d357d",
+        "start_byte": 11034,
+        "end_byte_exclusive": 11072,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-purpose--safety_analysis",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-122-f34cf5a2147426e060af630a8414c1bedd882a92719433127d2cbefe3b79b916",
+        "tag": "li",
+        "ordinal": 122,
+        "sha256": "f34cf5a2147426e060af630a8414c1bedd882a92719433127d2cbefe3b79b916",
+        "start_byte": 11073,
+        "end_byte_exclusive": 11200,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-purpose--pattern_analysis",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-123-1f55626bcfe20bcbf7d4b57012c0552581c20cdb97d680da1d3b2e3b9e268332",
+        "tag": "li",
+        "ordinal": 123,
+        "sha256": "1f55626bcfe20bcbf7d4b57012c0552581c20cdb97d680da1d3b2e3b9e268332",
+        "start_byte": 11201,
+        "end_byte_exclusive": 11370,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-purpose--personalization",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-124-808f16f10685b1eae18290675c2daa90a381c717d9b66ee81ab7a1bf50966a8f",
+        "tag": "li",
+        "ordinal": 124,
+        "sha256": "808f16f10685b1eae18290675c2daa90a381c717d9b66ee81ab7a1bf50966a8f",
+        "start_byte": 11371,
+        "end_byte_exclusive": 11606,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-purpose--public_promotion",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-125-d7219211e820fa0bf6041fb4aba6a842a2960c60174736cdcd72b775a7f87103",
+        "tag": "li",
+        "ordinal": 125,
+        "sha256": "d7219211e820fa0bf6041fb4aba6a842a2960c60174736cdcd72b775a7f87103",
+        "start_byte": 11607,
+        "end_byte_exclusive": 11686,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-purpose--development",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-126-4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+        "tag": "h3",
+        "ordinal": 126,
+        "sha256": "4fc52a3c4c558b517c463b22d86d0e3b9cfd4255c98fe3510f9075b37ab419c9",
+        "start_byte": 11687,
+        "end_byte_exclusive": 11695,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "provisional-license-duration",
+          "role": "earlier_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-127-9879446e99dd80df00f95d8c41386e483a3f1c1b6ffb595ed07b896a86a5f120",
+        "tag": "p",
+        "ordinal": 127,
+        "sha256": "9879446e99dd80df00f95d8c41386e483a3f1c1b6ffb595ed07b896a86a5f120",
+        "start_byte": 11696,
+        "end_byte_exclusive": 11788,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-duration--ip_duration",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-128-847eacbb1158e82731428a1733a4ca2b2ee49f4128ad66feac4ba70fcc7f4a6f",
+        "tag": "p",
+        "ordinal": 128,
+        "sha256": "847eacbb1158e82731428a1733a4ca2b2ee49f4128ad66feac4ba70fcc7f4a6f",
+        "start_byte": 11789,
+        "end_byte_exclusive": 11995,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-duration--public_removal",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-129-070c92ee9fc8204d5d108ebdb9acc7169538f721a9bdf697ab8bb4e6a4444ed8",
+        "tag": "li",
+        "ordinal": 129,
+        "sha256": "070c92ee9fc8204d5d108ebdb9acc7169538f721a9bdf697ab8bb4e6a4444ed8",
+        "start_byte": 11996,
+        "end_byte_exclusive": 12288,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-duration--shared_copies",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-130-d56df782ffe1023125caf8d5bdfd0c1f916d4c9f49e1d79008d053ec0261b919",
+        "tag": "li",
+        "ordinal": 130,
+        "sha256": "d56df782ffe1023125caf8d5bdfd0c1f916d4c9f49e1d79008d053ec0261b919",
+        "start_byte": 12289,
+        "end_byte_exclusive": 12512,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-license-duration--external_search",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-131-e4906eab7b929ab968d303fa3744b63036d09b489307761244ecb07a225a360c",
+        "tag": "h1",
+        "ordinal": 131,
+        "sha256": "e4906eab7b929ab968d303fa3744b63036d09b489307761244ecb07a225a360c",
+        "start_byte": 12513,
+        "end_byte_exclusive": 12534,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-132-90dc04f79d91a5732d193436e764abb969b351013c6b885fa68f80222e36c6d4",
+        "tag": "h2",
+        "ordinal": 132,
+        "sha256": "90dc04f79d91a5732d193436e764abb969b351013c6b885fa68f80222e36c6d4",
+        "start_byte": 12535,
+        "end_byte_exclusive": 12554,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-133-eaaf436dfe0d708a69a05f03a0fe57c7ad27ef644f81a70445a7a601b55f6fd5",
+        "tag": "p",
+        "ordinal": 133,
+        "sha256": "eaaf436dfe0d708a69a05f03a0fe57c7ad27ef644f81a70445a7a601b55f6fd5",
+        "start_byte": 12555,
+        "end_byte_exclusive": 12832,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-account-eligibility",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        },
+        {
+          "id": "tos-account-required",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-134-eab60e562fb23b18336f906f0ce535a45332d19e0cc93d177dfa3a8ef808f945",
+        "tag": "p",
+        "ordinal": 134,
+        "sha256": "eab60e562fb23b18336f906f0ce535a45332d19e0cc93d177dfa3a8ef808f945",
+        "start_byte": 12833,
+        "end_byte_exclusive": 13030,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-account-security",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-135-3a7698328be360c402da75da164d3e064d519228d9f2377280294a35b7641bf3",
+        "tag": "h2",
+        "ordinal": 135,
+        "sha256": "3a7698328be360c402da75da164d3e064d519228d9f2377280294a35b7641bf3",
+        "start_byte": 13031,
+        "end_byte_exclusive": 13093,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-136-ed1d0750035cd13fe6d2ea885f947a64cefdb8013708395a862a84706804bdb1",
+        "tag": "li",
+        "ordinal": 136,
+        "sha256": "ed1d0750035cd13fe6d2ea885f947a64cefdb8013708395a862a84706804bdb1",
+        "start_byte": 13094,
+        "end_byte_exclusive": 13169,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-org-accept",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-137-922017aa1631b681d1ccf34e2fcf4d01119faa0a323751e7d5e6901d67e1659a",
+        "tag": "li",
+        "ordinal": 137,
+        "sha256": "922017aa1631b681d1ccf34e2fcf4d01119faa0a323751e7d5e6901d67e1659a",
+        "start_byte": 13170,
+        "end_byte_exclusive": 13368,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-org-admin",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-138-c94205912f995f959842e1236e3e4efef55f28397430ae208175e639eceaa1dd",
+        "tag": "h2",
+        "ordinal": 138,
+        "sha256": "c94205912f995f959842e1236e3e4efef55f28397430ae208175e639eceaa1dd",
+        "start_byte": 13369,
+        "end_byte_exclusive": 13399,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-139-e5a4a171ec5a8b4be6ac6107615304805464e3dde3eedb21e33329a2ff09a475",
+        "tag": "p",
+        "ordinal": 139,
+        "sha256": "e5a4a171ec5a8b4be6ac6107615304805464e3dde3eedb21e33329a2ff09a475",
+        "start_byte": 13400,
+        "end_byte_exclusive": 13585,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-service-notices",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-140-496dcd269e9a65cabeac0d6675c00b2d7ceb881b01aadf875ba468dc49569953",
+        "tag": "p",
+        "ordinal": 140,
+        "sha256": "496dcd269e9a65cabeac0d6675c00b2d7ceb881b01aadf875ba468dc49569953",
+        "start_byte": 13586,
+        "end_byte_exclusive": 13720,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-feedback",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-141-dc39269e2d0e60350beb9bb96de96048ea80f2245ff364959573a66b7dcdc976",
+        "tag": "h2",
+        "ordinal": 141,
+        "sha256": "dc39269e2d0e60350beb9bb96de96048ea80f2245ff364959573a66b7dcdc976",
+        "start_byte": 13721,
+        "end_byte_exclusive": 13772,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-142-97de9e21c90438d89fef4ed30fcc5062c5e577c87c26fe948fa42dae293f9b46",
+        "tag": "p",
+        "ordinal": 142,
+        "sha256": "97de9e21c90438d89fef4ed30fcc5062c5e577c87c26fe948fa42dae293f9b46",
+        "start_byte": 13773,
+        "end_byte_exclusive": 14463,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-network-use",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        },
+        {
+          "id": "tos-network-cost",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-143-f5418ffddd98728a1ae7261d1a76e78c09e25f312c03fe5cb51e0da77f8b0b0f",
+        "tag": "h1",
+        "ordinal": 143,
+        "sha256": "f5418ffddd98728a1ae7261d1a76e78c09e25f312c03fe5cb51e0da77f8b0b0f",
+        "start_byte": 14464,
+        "end_byte_exclusive": 14490,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-144-902de6ab8d9ac1bb86b08ce0fc0a121919bf8369d449e5b265a8962b4852640d",
+        "tag": "h2",
+        "ordinal": 144,
+        "sha256": "902de6ab8d9ac1bb86b08ce0fc0a121919bf8369d449e5b265a8962b4852640d",
+        "start_byte": 14491,
+        "end_byte_exclusive": 14503,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-145-c2fb2c0a664038d5f2c938371cbb7002439ab8f4fbc8da937ad349a4f342bb9c",
+        "tag": "p",
+        "ordinal": 145,
+        "sha256": "c2fb2c0a664038d5f2c938371cbb7002439ab8f4fbc8da937ad349a4f342bb9c",
+        "start_byte": 14504,
+        "end_byte_exclusive": 14666,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-generated-ownership",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": [
+        {
+          "id": "tos-content-suitability",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-146-0fb61d492a0cc498465b7fc2553925c9c189d4075d639d9c0235f867a6ff619f",
+        "tag": "p",
+        "ordinal": 146,
+        "sha256": "0fb61d492a0cc498465b7fc2553925c9c189d4075d639d9c0235f867a6ff619f",
+        "start_byte": 14667,
+        "end_byte_exclusive": 14886,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "user_content_publication_example; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-147-8086946f1c138c0f9b5507c97e2c25361ae29fc179b321c9f4607fc07e5b749d",
+        "tag": "li",
+        "ordinal": 147,
+        "sha256": "8086946f1c138c0f9b5507c97e2c25361ae29fc179b321c9f4607fc07e5b749d",
+        "start_byte": 14887,
+        "end_byte_exclusive": 15022,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "cross_reference_content_license; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-148-8a714f678393d8fb7277059cfdf3c31440707027157e36cd35c69d7fcee194b7",
+        "tag": "li",
+        "ordinal": 148,
+        "sha256": "8a714f678393d8fb7277059cfdf3c31440707027157e36cd35c69d7fcee194b7",
+        "start_byte": 15023,
+        "end_byte_exclusive": 15138,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "cross_reference_content_removal; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-149-7143016c60a6e5a7881423282f142b546e4f2018ceb7a1e929a68e4e903b3930",
+        "tag": "p",
+        "ordinal": 149,
+        "sha256": "7143016c60a6e5a7881423282f142b546e4f2018ceb7a1e929a68e4e903b3930",
+        "start_byte": 15139,
+        "end_byte_exclusive": 15420,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-ip-notice",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        },
+        {
+          "id": "tos-repeat-infringers",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-150-da9302060aa3d4907d5a1c2847f27cec0472a8673213ef022821f35881623d14",
+        "tag": "h2",
+        "ordinal": 150,
+        "sha256": "da9302060aa3d4907d5a1c2847f27cec0472a8673213ef022821f35881623d14",
+        "start_byte": 15421,
+        "end_byte_exclusive": 15435,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-151-a7772b5e88ad6bd0c439e04c64aa548ac6a1846480c854dcfbd67c83a1502f86",
+        "tag": "p",
+        "ordinal": 151,
+        "sha256": "a7772b5e88ad6bd0c439e04c64aa548ac6a1846480c854dcfbd67c83a1502f86",
+        "start_byte": 15436,
+        "end_byte_exclusive": 15928,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-google-content",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        },
+        {
+          "id": "tos-branding",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": [
+        {
+          "id": "tos-google-content",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-152-0f8d9a2c864001b5c6492122310ba2a1346db67609fe815c070cab8a548ce27f",
+        "tag": "h2",
+        "ordinal": 152,
+        "sha256": "0f8d9a2c864001b5c6492122310ba2a1346db67609fe815c070cab8a548ce27f",
+        "start_byte": 15929,
+        "end_byte_exclusive": 15942,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-153-541cee01bf9774487d0be9f949cb0c234ad7192c6300ce9912927bbc7f2443d3",
+        "tag": "p",
+        "ordinal": 153,
+        "sha256": "541cee01bf9774487d0be9f949cb0c234ad7192c6300ce9912927bbc7f2443d3",
+        "start_byte": 15943,
+        "end_byte_exclusive": 16433,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-other-content",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        },
+        {
+          "id": "tos-third-party-views",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": [
+        {
+          "id": "tos-third-party-views",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-154-fe2c500267f72a7470af0c3c72d70d6d3f8eb864d1a90bf1702d06e8ca8c2353",
+        "tag": "h1",
+        "ordinal": 154,
+        "sha256": "fe2c500267f72a7470af0c3c72d70d6d3f8eb864d1a90bf1702d06e8ca8c2353",
+        "start_byte": 16434,
+        "end_byte_exclusive": 16461,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-155-60b85765af9201b5629cd178a93793fefd2094a74efb7255df5bd70eeea63a29",
+        "tag": "p",
+        "ordinal": 155,
+        "sha256": "60b85765af9201b5629cd178a93793fefd2094a74efb7255df5bd70eeea63a29",
+        "start_byte": 16462,
+        "end_byte_exclusive": 16595,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-software-use",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-156-3687d77d69982747f9e8cc62b8e59446dc1a35e8968513564f15ccaf3468fdc2",
+        "tag": "li",
+        "ordinal": 156,
+        "sha256": "3687d77d69982747f9e8cc62b8e59446dc1a35e8968513564f15ccaf3468fdc2",
+        "start_byte": 16596,
+        "end_byte_exclusive": 16658,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-software-license--worldwide",
+          "role": "prior_expansion_context",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-157-8117e1f3685a40f942165d41e2eae6f0b3254c2f95ebc7789517bab6e279c312",
+        "tag": "li",
+        "ordinal": 157,
+        "sha256": "8117e1f3685a40f942165d41e2eae6f0b3254c2f95ebc7789517bab6e279c312",
+        "start_byte": 16659,
+        "end_byte_exclusive": 16728,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-software-license--nonexclusive",
+          "role": "prior_expansion_context",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-158-570529df6191a42fa8f51b0a5a289c97c12bb6c7a831ca3f3bbb853255e5e136",
+        "tag": "li",
+        "ordinal": 158,
+        "sha256": "570529df6191a42fa8f51b0a5a289c97c12bb6c7a831ca3f3bbb853255e5e136",
+        "start_byte": 16729,
+        "end_byte_exclusive": 16798,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-software-license--royalty_free",
+          "role": "prior_expansion_context",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-159-971fa1b54dd131631acbbf72640ebf1824aae09ec6923500559ec49cf644f345",
+        "tag": "li",
+        "ordinal": 159,
+        "sha256": "971fa1b54dd131631acbbf72640ebf1824aae09ec6923500559ec49cf644f345",
+        "start_byte": 16799,
+        "end_byte_exclusive": 16860,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-software-license--personal",
+          "role": "prior_expansion_context",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-160-57c4a481bf387188dc1c2f23f69aea8e24918ff0f427eabccea4c80449a64f8a",
+        "tag": "li",
+        "ordinal": 160,
+        "sha256": "57c4a481bf387188dc1c2f23f69aea8e24918ff0f427eabccea4c80449a64f8a",
+        "start_byte": 16861,
+        "end_byte_exclusive": 16951,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-software-license--nonassignable",
+          "role": "prior_expansion_context",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-161-480f4f8eab97bb761fa1d4ce4e5125f6c51a1c534e5f240b4ff2767b20deaf16",
+        "tag": "p",
+        "ordinal": 161,
+        "sha256": "480f4f8eab97bb761fa1d4ce4e5125f6c51a1c534e5f240b4ff2767b20deaf16",
+        "start_byte": 16952,
+        "end_byte_exclusive": 17221,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-open-source-priority",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-162-4ee1a8f88f857474d64bb4ea761f558e509d694751d30a11ea944eb8a2c52900",
+        "tag": "p",
+        "ordinal": 162,
+        "sha256": "4ee1a8f88f857474d64bb4ea761f558e509d694751d30a11ea944eb8a2c52900",
+        "start_byte": 17222,
+        "end_byte_exclusive": 17312,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-software-restrictions",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-163-4dcbc54b90edc99518166cd5733c8e7d5a9645126e1ff88928fa373197b16ff4",
+        "tag": "h1",
+        "ordinal": 163,
+        "sha256": "4dcbc54b90edc99518166cd5733c8e7d5a9645126e1ff88928fa373197b16ff4",
+        "start_byte": 17313,
+        "end_byte_exclusive": 17349,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-164-e8143fc4b13055f347d9917ee6a5a40c4bfda9177cd323c3a4418328f2f1f992",
+        "tag": "h2",
+        "ordinal": 164,
+        "sha256": "e8143fc4b13055f347d9917ee6a5a40c4bfda9177cd323c3a4418328f2f1f992",
+        "start_byte": 17350,
+        "end_byte_exclusive": 17369,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "provisional-warranty-disclaimer",
+          "role": "earlier_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-165-e3aa5c96b8502411575469b9327033deab2fde0a4e92c2451dd6d0e236d9c8a1",
+        "tag": "p",
+        "ordinal": 165,
+        "sha256": "e3aa5c96b8502411575469b9327033deab2fde0a4e92c2451dd6d0e236d9c8a1",
+        "start_byte": 17370,
+        "end_byte_exclusive": 17813,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-warranty-disclaimer--additional_terms",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-166-ea64a201b8f49638f7bf888e853ad83d29317dff2d5f2bd840f835cacd68d61c",
+        "tag": "p",
+        "ordinal": 166,
+        "sha256": "ea64a201b8f49638f7bf888e853ad83d29317dff2d5f2bd840f835cacd68d61c",
+        "start_byte": 17814,
+        "end_byte_exclusive": 18230,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-warranty-disclaimer--disclaimer",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-167-84c8a91a1d26d2ec80a893d8bcbf7aa07871e76daf231c77c01e12b18b5a0bf3",
+        "tag": "p",
+        "ordinal": 167,
+        "sha256": "84c8a91a1d26d2ec80a893d8bcbf7aa07871e76daf231c77c01e12b18b5a0bf3",
+        "start_byte": 18231,
+        "end_byte_exclusive": 18589,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-professional-reliance",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-168-526b05cbee90011b2df28c34a1170884d4fecc5946243ab8a3b50ea3df61c04f",
+        "tag": "h2",
+        "ordinal": 168,
+        "sha256": "526b05cbee90011b2df28c34a1170884d4fecc5946243ab8a3b50ea3df61c04f",
+        "start_byte": 18590,
+        "end_byte_exclusive": 18601,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-169-6c539f1f18209592b63efb95f5a847960f8228352750b7aec1a39a6276a5dce3",
+        "tag": "h3",
+        "ordinal": 169,
+        "sha256": "6c539f1f18209592b63efb95f5a847960f8228352750b7aec1a39a6276a5dce3",
+        "start_byte": 18602,
+        "end_byte_exclusive": 18615,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "provisional-liability-all-users",
+          "role": "earlier_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-170-bfd081dd930c96ebfe3443572e8e7f1b6cc813e9b309ba85c3ab548dec3bb2d7",
+        "tag": "p",
+        "ordinal": 170,
+        "sha256": "bfd081dd930c96ebfe3443572e8e7f1b6cc813e9b309ba85c3ab548dec3bb2d7",
+        "start_byte": 18616,
+        "end_byte_exclusive": 18877,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "liability_section_rationale; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-171-9f514ef1b09631b529403bf629981cc8a0af23d863525a053e81ad74a0e7659e",
+        "tag": "p",
+        "ordinal": 171,
+        "sha256": "9f514ef1b09631b529403bf629981cc8a0af23d863525a053e81ad74a0e7659e",
+        "start_byte": 18878,
+        "end_byte_exclusive": 19036,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-liability-all-users--mandatory_limits",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-172-b16e104b0dbee485458b17063fa2e4a94566772bcaa9c204410e7dd04368e880",
+        "tag": "li",
+        "ordinal": 172,
+        "sha256": "b16e104b0dbee485458b17063fa2e4a94566772bcaa9c204410e7dd04368e880",
+        "start_byte": 19037,
+        "end_byte_exclusive": 19138,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-liability-all-users--breach_scope",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-173-21a34583591553750393b231d4838cb2d85bf01a9ebb787332a87d070fc4dda7",
+        "tag": "li",
+        "ordinal": 173,
+        "sha256": "21a34583591553750393b231d4838cb2d85bf01a9ebb787332a87d070fc4dda7",
+        "start_byte": 19139,
+        "end_byte_exclusive": 19222,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-liability-all-users--economic_losses",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-174-775affb640c8fc2744bdedaa632228598f20adedd7d9d3be8ed5bafa959f8dee",
+        "tag": "li",
+        "ordinal": 174,
+        "sha256": "775affb640c8fc2744bdedaa632228598f20adedd7d9d3be8ed5bafa959f8dee",
+        "start_byte": 19223,
+        "end_byte_exclusive": 19255,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-liability-all-users--indirect_losses",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-175-9d77173021073340c47a249e242f79305cf0e2acb54fd555ae3aeca46b4098ae",
+        "tag": "li",
+        "ordinal": 175,
+        "sha256": "9d77173021073340c47a249e242f79305cf0e2acb54fd555ae3aeca46b4098ae",
+        "start_byte": 19256,
+        "end_byte_exclusive": 19272,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-liability-all-users--punitive_damages",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-176-1b0b84c1a6440a3844a07416dccdb34e2afd225cd3b601762549b1a648f81a04",
+        "tag": "li",
+        "ordinal": 176,
+        "sha256": "1b0b84c1a6440a3844a07416dccdb34e2afd225cd3b601762549b1a648f81a04",
+        "start_byte": 19273,
+        "end_byte_exclusive": 19470,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-liability-all-users--nominal_cap",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-177-ea3c94b23b58a82ba5c92dd4b9e218e33211bb1edb1c02ffa9b8df7521a096fa",
+        "tag": "h3",
+        "ordinal": 177,
+        "sha256": "ea3c94b23b58a82ba5c92dd4b9e218e33211bb1edb1c02ffa9b8df7521a096fa",
+        "start_byte": 19471,
+        "end_byte_exclusive": 19512,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "provisional-business-indemnity",
+          "role": "earlier_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-178-d5611eb7b8136e0db7c8749329902493c723adea40e09555298f0500af6d30dd",
+        "tag": "p",
+        "ordinal": 178,
+        "sha256": "d5611eb7b8136e0db7c8749329902493c723adea40e09555298f0500af6d30dd",
+        "start_byte": 19513,
+        "end_byte_exclusive": 19562,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-business-indemnity--business_scope",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-179-f19f24434cb18c5a1c33656c2a9b5b63968a8052800312f00b9c85b277808af7",
+        "tag": "li",
+        "ordinal": 179,
+        "sha256": "f19f24434cb18c5a1c33656c2a9b5b63968a8052800312f00b9c85b277808af7",
+        "start_byte": 19563,
+        "end_byte_exclusive": 20041,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-business-indemnity--indemnity_scope",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-180-4e16310b3202698f03a78a076fff77ccbc37e11a33c8d6c20a612042fead13c7",
+        "tag": "li",
+        "ordinal": 180,
+        "sha256": "4e16310b3202698f03a78a076fff77ccbc37e11a33c8d6c20a612042fead13c7",
+        "start_byte": 20042,
+        "end_byte_exclusive": 20341,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-business-indemnity--legal_exemption",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-181-a726bfdd83e088ea24d492b626181264dc232ac396dd427ccc05496f185ee3c2",
+        "tag": "h2",
+        "ordinal": 181,
+        "sha256": "a726bfdd83e088ea24d492b626181264dc232ac396dd427ccc05496f185ee3c2",
+        "start_byte": 20342,
+        "end_byte_exclusive": 20375,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-182-1376ea4ba186d1c0445e9b56ca2242127d1b4784b759ffa251e2273fb641fd07",
+        "tag": "p",
+        "ordinal": 182,
+        "sha256": "1376ea4ba186d1c0445e9b56ca2242127d1b4784b759ffa251e2273fb641fd07",
+        "start_byte": 20376,
+        "end_byte_exclusive": 20611,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "provisional-enforcement-procedure",
+          "role": "earlier_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-183-7caa7bb0eabbddc632676552550aa234844ecab6ebb19bf486a69a0b7849ddd8",
+        "tag": "li",
+        "ordinal": 183,
+        "sha256": "7caa7bb0eabbddc632676552550aa234844ecab6ebb19bf486a69a0b7849ddd8",
+        "start_byte": 20612,
+        "end_byte_exclusive": 20669,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-enforcement-procedure--harm",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-184-0981111ce59bf0c7ee93b43078e532cd775195e9e66b39aae713fec1b7ed8078",
+        "tag": "li",
+        "ordinal": 184,
+        "sha256": "0981111ce59bf0c7ee93b43078e532cd775195e9e66b39aae713fec1b7ed8078",
+        "start_byte": 20670,
+        "end_byte_exclusive": 20733,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-enforcement-procedure--legal_order",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-185-3309194b53d3ea592796ba86386cfc4508439ea884a2e160e8a98dc60787e720",
+        "tag": "li",
+        "ordinal": 185,
+        "sha256": "3309194b53d3ea592796ba86386cfc4508439ea884a2e160e8a98dc60787e720",
+        "start_byte": 20734,
+        "end_byte_exclusive": 20761,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-enforcement-procedure--investigation",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-186-f8b44e12064ff24c912ea6590444e876a6ba88a781b2f3b32cda97f4aab61839",
+        "tag": "li",
+        "ordinal": 186,
+        "sha256": "f8b44e12064ff24c912ea6590444e876a6ba88a781b2f3b32cda97f4aab61839",
+        "start_byte": 20762,
+        "end_byte_exclusive": 20826,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-enforcement-procedure--security",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-187-d4fad4a9985bb8a20ea8993d759c5576d40e52bc50d560fdca68d9ded378c79c",
+        "tag": "h3",
+        "ordinal": 187,
+        "sha256": "d4fad4a9985bb8a20ea8993d759c5576d40e52bc50d560fdca68d9ded378c79c",
+        "start_byte": 20827,
+        "end_byte_exclusive": 20848,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "provisional-content-removal",
+          "role": "earlier_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-188-2c26c65468f488bb810fdb788a228a8df676b9778e370dee375afeb6544f242b",
+        "tag": "p",
+        "ordinal": 188,
+        "sha256": "2c26c65468f488bb810fdb788a228a8df676b9778e370dee375afeb6544f242b",
+        "start_byte": 20849,
+        "end_byte_exclusive": 21323,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-content-removal--removal_grounds",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-189-a9420f25cdfcd53b7f78369795bdf0938173ec752660cb7935898bb974f3d6f9",
+        "tag": "h3",
+        "ordinal": 189,
+        "sha256": "a9420f25cdfcd53b7f78369795bdf0938173ec752660cb7935898bb974f3d6f9",
+        "start_byte": 21324,
+        "end_byte_exclusive": 21380,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "provisional-account-suspension",
+          "role": "earlier_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-190-7a1b60d829c3545fae11436431ef7cba2d4c2c292e3abfa971af8bce84fdc916",
+        "tag": "p",
+        "ordinal": 190,
+        "sha256": "7a1b60d829c3545fae11436431ef7cba2d4c2c292e3abfa971af8bce84fdc916",
+        "start_byte": 21381,
+        "end_byte_exclusive": 21543,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-account-suspension--reserved_power",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-191-e7f2528172ea63eac9b7b7057d429f5a24b9aac9bdd42ff41a019233dea5b616",
+        "tag": "li",
+        "ordinal": 191,
+        "sha256": "e7f2528172ea63eac9b7b7057d429f5a24b9aac9bdd42ff41a019233dea5b616",
+        "start_byte": 21544,
+        "end_byte_exclusive": 21639,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-account-suspension--breach",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-192-e1c93c7b2f5e682bf26159c206f8dc4a0eff41653fdebfe89851c854cd692f0d",
+        "tag": "li",
+        "ordinal": 192,
+        "sha256": "e1c93c7b2f5e682bf26159c206f8dc4a0eff41653fdebfe89851c854cd692f0d",
+        "start_byte": 21640,
+        "end_byte_exclusive": 21722,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-account-suspension--legal_requirement",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-193-54aa9bcb334c647ad6b97db587c858239f140bd4444304eaf6b892c2f55f98cf",
+        "tag": "li",
+        "ordinal": 193,
+        "sha256": "54aa9bcb334c647ad6b97db587c858239f140bd4444304eaf6b892c2f55f98cf",
+        "start_byte": 21723,
+        "end_byte_exclusive": 21932,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "provisional-account-suspension--harm",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-194-e994532db153008edf573ce83a55a9938b0a8963d8493cb13fe3e18349649f90",
+        "tag": "p",
+        "ordinal": 194,
+        "sha256": "e994532db153008edf573ce83a55a9938b0a8963d8493cb13fe3e18349649f90",
+        "start_byte": 21933,
+        "end_byte_exclusive": 22133,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "provisional-account-appeal",
+          "role": "earlier_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-195-d970fc029cd5a106b498b5531262a994826ae0ded710de840f98d47c0133fb13",
+        "tag": "p",
+        "ordinal": 195,
+        "sha256": "d970fc029cd5a106b498b5531262a994826ae0ded710de840f98d47c0133fb13",
+        "start_byte": 22134,
+        "end_byte_exclusive": 22325,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-stop-use",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-196-058adf4f0f2b9c4d03a7c0cf50dbfaf969d4d3f274541895d20ea0d777302c86",
+        "tag": "h2",
+        "ordinal": 196,
+        "sha256": "058adf4f0f2b9c4d03a7c0cf50dbfaf969d4d3f274541895d20ea0d777302c86",
+        "start_byte": 22326,
+        "end_byte_exclusive": 22370,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-197-7e22a198a06963e42755536182478b72a8321a81d9afa2c956077e16fd928263",
+        "tag": "p",
+        "ordinal": 197,
+        "sha256": "7e22a198a06963e42755536182478b72a8321a81d9afa2c956077e16fd928263",
+        "start_byte": 22371,
+        "end_byte_exclusive": 22446,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "contact_information; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-198-ef25a1db1e105659b9cc42e679e841863ff75a461f0262db0406c8133623312a",
+        "tag": "p",
+        "ordinal": 198,
+        "sha256": "ef25a1db1e105659b9cc42e679e841863ff75a461f0262db0406c8133623312a",
+        "start_byte": 22447,
+        "end_byte_exclusive": 22831,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "provisional-governing-law",
+          "role": "earlier_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-199-6916fabd49b75790db1ff394dfb124cb5d684ddf49b7ab8902d11839ba8074e4",
+        "tag": "h1",
+        "ordinal": 199,
+        "sha256": "6916fabd49b75790db1ff394dfb124cb5d684ddf49b7ab8902d11839ba8074e4",
+        "start_byte": 22832,
+        "end_byte_exclusive": 22849,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-200-3411d72a3fbf41a70ff9e0eb4b847a3081a95087c84d14dd1c8d9ebcd5f9f571",
+        "tag": "p",
+        "ordinal": 200,
+        "sha256": "3411d72a3fbf41a70ff9e0eb4b847a3081a95087c84d14dd1c8d9ebcd5f9f571",
+        "start_byte": 22850,
+        "end_byte_exclusive": 23014,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "provisional-nonwaivable-rights",
+          "role": "earlier_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-201-12c69f52cd0d128bdaa5c3074328d6827f8de7a03789ab625e9ab61d81db2628",
+        "tag": "p",
+        "ordinal": 201,
+        "sha256": "12c69f52cd0d128bdaa5c3074328d6827f8de7a03789ab625e9ab61d81db2628",
+        "start_byte": 23015,
+        "end_byte_exclusive": 23218,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-third-party-beneficiary",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-202-ea98cca0cebecb1a1b601136992b8eaa00651f7b60ce65d4464a284e5b1dc004",
+        "tag": "p",
+        "ordinal": 202,
+        "sha256": "ea98cca0cebecb1a1b601136992b8eaa00651f7b60ce65d4464a284e5b1dc004",
+        "start_byte": 23219,
+        "end_byte_exclusive": 23380,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-country-availability",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-203-0ff45ad65a49e250644f3bd7d9c5ac3602d8667b84f7a737485a762d6a2be9c6",
+        "tag": "p",
+        "ordinal": 203,
+        "sha256": "0ff45ad65a49e250644f3bd7d9c5ac3602d8667b84f7a737485a762d6a2be9c6",
+        "start_byte": 23381,
+        "end_byte_exclusive": 23499,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-product-priority",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": [
+        {
+          "id": "tos-product-priority",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-204-a3b3e5e9e208819d4ff3ae5370e4df9c652e8fff01bf99bd83c3553f375ed907",
+        "tag": "p",
+        "ordinal": 204,
+        "sha256": "a3b3e5e9e208819d4ff3ae5370e4df9c652e8fff01bf99bd83c3553f375ed907",
+        "start_byte": 23500,
+        "end_byte_exclusive": 23605,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-severability",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-205-471669191745ddf25a4e82b28caa448c06e857d0e65d8a2d178818d49ab0caa7",
+        "tag": "p",
+        "ordinal": 205,
+        "sha256": "471669191745ddf25a4e82b28caa448c06e857d0e65d8a2d178818d49ab0caa7",
+        "start_byte": 23606,
+        "end_byte_exclusive": 23844,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-nonwaiver",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-206-c5bc93e1bf20e82fb3cc8eaffcd841c79ebbff34c0649b6f4184ac6fdf072dc1",
+        "tag": "p",
+        "ordinal": 206,
+        "sha256": "c5bc93e1bf20e82fb3cc8eaffcd841c79ebbff34c0649b6f4184ac6fdf072dc1",
+        "start_byte": 23845,
+        "end_byte_exclusive": 24165,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-amend-power",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-207-83de83114ea05c04ad9a9ce1ab8be10fab686203491031bdadff17ff53673795",
+        "tag": "p",
+        "ordinal": 207,
+        "sha256": "83de83114ea05c04ad9a9ce1ab8be10fab686203491031bdadff17ff53673795",
+        "start_byte": 24166,
+        "end_byte_exclusive": 24849,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-amend-reject",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        },
+        {
+          "id": "tos-close-account",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        },
+        {
+          "id": "tos-post-close",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        },
+        {
+          "id": "provisional-terms-amendment-notice",
+          "role": "earlier_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-208-8775bbb39cb0805e30a731b00808ae5b246fcde24b445f1734656bf34ac5e2af",
+        "tag": "h1",
+        "ordinal": 208,
+        "sha256": "8775bbb39cb0805e30a731b00808ae5b246fcde24b445f1734656bf34ac5e2af",
+        "start_byte": 24850,
+        "end_byte_exclusive": 24861,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-209-3e6f3ef30c9311c7086582f5a7f015c3485ba4d2cbccbb059c19122e2c6ea359",
+        "tag": "h3",
+        "ordinal": 209,
+        "sha256": "3e6f3ef30c9311c7086582f5a7f015c3485ba4d2cbccbb059c19122e2c6ea359",
+        "start_byte": 24862,
+        "end_byte_exclusive": 24871,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-210-b85c6eae2ac0f6b9b1201c3191e6a7c24ab11a198342197696047dbea7dbac92",
+        "tag": "p",
+        "ordinal": 210,
+        "sha256": "b85c6eae2ac0f6b9b1201c3191e6a7c24ab11a198342197696047dbea7dbac92",
+        "start_byte": 24872,
+        "end_byte_exclusive": 25121,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-affiliate-definition--definition",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-211-5282440d70ae9affefad9b2a973e18f52331a76c9887b65f71d796ebb940f77d",
+        "tag": "h3",
+        "ordinal": 211,
+        "sha256": "5282440d70ae9affefad9b2a973e18f52331a76c9887b65f71d796ebb940f77d",
+        "start_byte": 25122,
+        "end_byte_exclusive": 25135,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-212-0ca199d21b1f41114a75bd07435fe99207e541a4ff205c9333a1e8d940615026",
+        "tag": "p",
+        "ordinal": 212,
+        "sha256": "0ca199d21b1f41114a75bd07435fe99207e541a4ff205c9333a1e8d940615026",
+        "start_byte": 25136,
+        "end_byte_exclusive": 25197,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-def-business",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-213-6bfbd709d5fdc0618ab5ea71913d552464b1fad43b2fc34cf25e96f3d2a904dc",
+        "tag": "h3",
+        "ordinal": 213,
+        "sha256": "6bfbd709d5fdc0618ab5ea71913d552464b1fad43b2fc34cf25e96f3d2a904dc",
+        "start_byte": 25198,
+        "end_byte_exclusive": 25206,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-214-ceb12de3295e3e1755ae0b73377e54d34ebb2af568271872ff51eed58165ef5c",
+        "tag": "p",
+        "ordinal": 214,
+        "sha256": "ceb12de3295e3e1755ae0b73377e54d34ebb2af568271872ff51eed58165ef5c",
+        "start_byte": 25207,
+        "end_byte_exclusive": 25359,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-def-consumer",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-215-c2fca2aa3a976ccd7b980318e0416b0de4120f989284cb7d5e93672622407bbc",
+        "tag": "h3",
+        "ordinal": 215,
+        "sha256": "c2fca2aa3a976ccd7b980318e0416b0de4120f989284cb7d5e93672622407bbc",
+        "start_byte": 25360,
+        "end_byte_exclusive": 25369,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-216-e4f2dbcdb3cda49d9633bd1cc2ebac549d7cfbf6bde62282a118ebc4a026d8f2",
+        "tag": "p",
+        "ordinal": 216,
+        "sha256": "e4f2dbcdb3cda49d9633bd1cc2ebac549d7cfbf6bde62282a118ebc4a026d8f2",
+        "start_byte": 25370,
+        "end_byte_exclusive": 25640,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-def-copyright",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-217-21e2d16405ab0753826710f4f2d383069611df0508a80d53fc630bc18d12f938",
+        "tag": "h3",
+        "ordinal": 217,
+        "sha256": "21e2d16405ab0753826710f4f2d383069611df0508a80d53fc630bc18d12f938",
+        "start_byte": 25641,
+        "end_byte_exclusive": 25656,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-218-3a1c1c546c7d9fb8a9a06adfa48d6cb70474fe209ba8712719a988832e34b4d4",
+        "tag": "p",
+        "ordinal": 218,
+        "sha256": "3a1c1c546c7d9fb8a9a06adfa48d6cb70474fe209ba8712719a988832e34b4d4",
+        "start_byte": 25657,
+        "end_byte_exclusive": 25768,
+        "status": "unreviewed"
+      },
+      "category": "prior_candidate_link",
+      "note": "Preserve prior same-hash candidate evidence; not an independent interpretation.",
+      "prior_refs": [
+        {
+          "id": "tos-country-version",
+          "role": "prior_expansion_primary",
+          "status": "anchor_matched_unreviewed"
+        }
+      ],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-219-72e5a99c06eab8230a54c303e5199849e0508f623bcd9a7f71022132aefb2919",
+        "tag": "li",
+        "ordinal": 219,
+        "sha256": "72e5a99c06eab8230a54c303e5199849e0508f623bcd9a7f71022132aefb2919",
+        "start_byte": 25769,
+        "end_byte_exclusive": 25883,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-country-version--provider",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-220-a3c144883707ae9e2c721c603ff7218050eca1b07f77fa81c8fb93b81f568a70",
+        "tag": "li",
+        "ordinal": 220,
+        "sha256": "a3c144883707ae9e2c721c603ff7218050eca1b07f77fa81c8fb93b81f568a70",
+        "start_byte": 25884,
+        "end_byte_exclusive": 25937,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-country-version--terms_version",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-221-c3c1a2ae5b4869864aebb2082ee90ff1f6641200f0f6477014696f79dbd09545",
+        "tag": "p",
+        "ordinal": 221,
+        "sha256": "c3c1a2ae5b4869864aebb2082ee90ff1f6641200f0f6477014696f79dbd09545",
+        "start_byte": 25938,
+        "end_byte_exclusive": 26162,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-country-version--signed_out",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-222-c9479b65293d6205cccfaf3cf186adcc6b181651b90f866b98a462ac9a62d67f",
+        "tag": "h3",
+        "ordinal": 222,
+        "sha256": "c9479b65293d6205cccfaf3cf186adcc6b181651b90f866b98a462ac9a62d67f",
+        "start_byte": 26163,
+        "end_byte_exclusive": 26173,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-223-aa653d09494680ed6509e882435ed2e88e7071087d2fb941accb4c0a375c4236",
+        "tag": "p",
+        "ordinal": 223,
+        "sha256": "aa653d09494680ed6509e882435ed2e88e7071087d2fb941accb4c0a375c4236",
+        "start_byte": 26174,
+        "end_byte_exclusive": 26238,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-def-disclaimer",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-224-50ed674fb1cc2ffb212886842ab5e28c4097bf7446a29a314edd3307571c3833",
+        "tag": "h3",
+        "ordinal": 224,
+        "sha256": "50ed674fb1cc2ffb212886842ab5e28c4097bf7446a29a314edd3307571c3833",
+        "start_byte": 26239,
+        "end_byte_exclusive": 26261,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-225-ea523d6680b596b329360fcd7b110eed26e96cdd5295896594d65e293c59848a",
+        "tag": "p",
+        "ordinal": 225,
+        "sha256": "ea523d6680b596b329360fcd7b110eed26e96cdd5295896594d65e293c59848a",
+        "start_byte": 26262,
+        "end_byte_exclusive": 26436,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-def-indemnity",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-226-b2f75d2e33c5e41c8374c7df505b8d2c862b6f79c092837bc4d5d3154fb6d923",
+        "tag": "h3",
+        "ordinal": 226,
+        "sha256": "b2f75d2e33c5e41c8374c7df505b8d2c862b6f79c092837bc4d5d3154fb6d923",
+        "start_byte": 26437,
+        "end_byte_exclusive": 26477,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-227-9a8b66da12706c72eba1b5c31eaca0cac13e442f8c8ceef7801b15df7ebea072",
+        "tag": "p",
+        "ordinal": 227,
+        "sha256": "9a8b66da12706c72eba1b5c31eaca0cac13e442f8c8ceef7801b15df7ebea072",
+        "start_byte": 26478,
+        "end_byte_exclusive": 26763,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-def-ip",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-228-c5fd94b8c335618802e86694c5bfc293a5bc68c6200fe46c550cf2b24ac595f3",
+        "tag": "h3",
+        "ordinal": 228,
+        "sha256": "c5fd94b8c335618802e86694c5bfc293a5bc68c6200fe46c550cf2b24ac595f3",
+        "start_byte": 26764,
+        "end_byte_exclusive": 26773,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-229-0ba0d1a820aa962745d57e429d5befad32f0264cd9c2b04d65748a616ff6b3ea",
+        "tag": "p",
+        "ordinal": 229,
+        "sha256": "0ba0d1a820aa962745d57e429d5befad32f0264cd9c2b04d65748a616ff6b3ea",
+        "start_byte": 26774,
+        "end_byte_exclusive": 26982,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-def-liability",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-230-af3a1bb312bf8430055d0f513e3a27c4c54c776603c80ffc73917abc0094e211",
+        "tag": "h3",
+        "ordinal": 230,
+        "sha256": "af3a1bb312bf8430055d0f513e3a27c4c54c776603c80ffc73917abc0094e211",
+        "start_byte": 26983,
+        "end_byte_exclusive": 26995,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-231-2cd88c2d101c8ab262fb2cbab28acd8460a0db0d8db7e5c57fb42ddf097a6a91",
+        "tag": "p",
+        "ordinal": 231,
+        "sha256": "2cd88c2d101c8ab262fb2cbab28acd8460a0db0d8db7e5c57fb42ddf097a6a91",
+        "start_byte": 26996,
+        "end_byte_exclusive": 27087,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-def-organization",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-232-ef1c4b45f2ed763283f8de890730defb2e7d1f8f0cc4214b740dd8cc5f10364d",
+        "tag": "h3",
+        "ordinal": 232,
+        "sha256": "ef1c4b45f2ed763283f8de890730defb2e7d1f8f0cc4214b740dd8cc5f10364d",
+        "start_byte": 27088,
+        "end_byte_exclusive": 27096,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-233-5115d06b84d033aab4e62b3ada0413f8ba4814b9010405d6af656c36514f4083",
+        "tag": "p",
+        "ordinal": 233,
+        "sha256": "5115d06b84d033aab4e62b3ada0413f8ba4814b9010405d6af656c36514f4083",
+        "start_byte": 27097,
+        "end_byte_exclusive": 27251,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-service-scope--formal_service_definition",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-234-40cb1b2152b8e4cbf6850307cf29acd6c3a89d222c957dd7f570218bfb8fe17f",
+        "tag": "li",
+        "ordinal": 234,
+        "sha256": "40cb1b2152b8e4cbf6850307cf29acd6c3a89d222c957dd7f570218bfb8fe17f",
+        "start_byte": 27252,
+        "end_byte_exclusive": 27289,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-service-scope--definition_apps",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-235-6d5d4be4daa18e57ca840c418fa3b809a22f3cbef2be46bea0bd2d923c6e8618",
+        "tag": "li",
+        "ordinal": 235,
+        "sha256": "6d5d4be4daa18e57ca840c418fa3b809a22f3cbef2be46bea0bd2d923c6e8618",
+        "start_byte": 27290,
+        "end_byte_exclusive": 27322,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-service-scope--definition_platforms",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-236-995f76245fa28778989ca6bebdf9f78b2a7991bbaaa1cd150af28ab3331d0e4c",
+        "tag": "li",
+        "ordinal": 236,
+        "sha256": "995f76245fa28778989ca6bebdf9f78b2a7991bbaaa1cd150af28ab3331d0e4c",
+        "start_byte": 27323,
+        "end_byte_exclusive": 27404,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-service-scope--definition_integrations",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-237-87ab986507fe231a24debd8a5fbdfd7de34ca57bd664b1e1ea38b5ef415d72de",
+        "tag": "li",
+        "ordinal": 237,
+        "sha256": "87ab986507fe231a24debd8a5fbdfd7de34ca57bd664b1e1ea38b5ef415d72de",
+        "start_byte": 27405,
+        "end_byte_exclusive": 27447,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-service-scope--definition_devices",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-238-6fd9ab1d27a34b16980ab43ff3bb136ba3634394b89e33b436c723475d7168bd",
+        "tag": "p",
+        "ordinal": 238,
+        "sha256": "6fd9ab1d27a34b16980ab43ff3bb136ba3634394b89e33b436c723475d7168bd",
+        "start_byte": 27448,
+        "end_byte_exclusive": 27529,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-service-scope--definition_content",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-239-40f41af6e6a817c86a9d2d04d4e17abcfcb6740a9aba1287447c95350740c025",
+        "tag": "h3",
+        "ordinal": 239,
+        "sha256": "40f41af6e6a817c86a9d2d04d4e17abcfcb6740a9aba1287447c95350740c025",
+        "start_byte": 27530,
+        "end_byte_exclusive": 27539,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-240-18224b99ee56c32a50ff4bf6d76fc59da0c8da77ccdd5ba2b7da59dfad0e5e89",
+        "tag": "p",
+        "ordinal": 240,
+        "sha256": "18224b99ee56c32a50ff4bf6d76fc59da0c8da77ccdd5ba2b7da59dfad0e5e89",
+        "start_byte": 27540,
+        "end_byte_exclusive": 27697,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-def-trademark",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-241-9ba5d957f2837308c84622384f0bcf6d66b8f48a3278dc87474a641fd6957bd5",
+        "tag": "h3",
+        "ordinal": 241,
+        "sha256": "9ba5d957f2837308c84622384f0bcf6d66b8f48a3278dc87474a641fd6957bd5",
+        "start_byte": 27698,
+        "end_byte_exclusive": 27706,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-242-07c64d08c761cde6a55c90cfb2337c0174a77168bcc13e37fa34503ae3cc5c3e",
+        "tag": "p",
+        "ordinal": 242,
+        "sha256": "07c64d08c761cde6a55c90cfb2337c0174a77168bcc13e37fa34503ae3cc5c3e",
+        "start_byte": 27707,
+        "end_byte_exclusive": 27781,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-def-warranty",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-243-baca6a6db216faf43b107e5f00e20eaf22edc75e922de5ccc08c16b91b9eb3bd",
+        "tag": "h3",
+        "ordinal": 243,
+        "sha256": "baca6a6db216faf43b107e5f00e20eaf22edc75e922de5ccc08c16b91b9eb3bd",
+        "start_byte": 27782,
+        "end_byte_exclusive": 27794,
+        "status": "unreviewed"
+      },
+      "category": "heading_candidate",
+      "note": "Structural heading; role not independently validated.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-244-a24d65216423533bb57e9d118e303a3539d8040082c00885fec8a4c03f8960f1",
+        "tag": "p",
+        "ordinal": 244,
+        "sha256": "a24d65216423533bb57e9d118e303a3539d8040082c00885fec8a4c03f8960f1",
+        "start_byte": 27795,
+        "end_byte_exclusive": 27894,
+        "status": "unreviewed"
+      },
+      "category": "pending_ordinal_candidate",
+      "note": "At least one pending rule targets this ordinal; token matching and semantic review still required.",
+      "prior_refs": [],
+      "pending_rules": [
+        {
+          "id": "tos-def-user-content",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "block": {
+        "id": "block-245-d551e89ffa79df06d32efbd907a1b40435e317ba739b8ed1635247fad0bc4237",
+        "tag": "li",
+        "ordinal": 245,
+        "sha256": "d551e89ffa79df06d32efbd907a1b40435e317ba739b8ed1635247fad0bc4237",
+        "start_byte": 27895,
+        "end_byte_exclusive": 27930,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "user_content_example; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-246-f578d6fdf35f4f9a3d1584d5e6e111ee5ddc8e4cd7bef724e79681faf25bd637",
+        "tag": "li",
+        "ordinal": 246,
+        "sha256": "f578d6fdf35f4f9a3d1584d5e6e111ee5ddc8e4cd7bef724e79681faf25bd637",
+        "start_byte": 27931,
+        "end_byte_exclusive": 27968,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "user_content_example; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-247-d7c939954cd616ce4eeab8678b21618db85502c69abd54e8b1a7c162d7bc6b01",
+        "tag": "li",
+        "ordinal": 247,
+        "sha256": "d7c939954cd616ce4eeab8678b21618db85502c69abd54e8b1a7c162d7bc6b01",
+        "start_byte": 27969,
+        "end_byte_exclusive": 28000,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "user_content_example; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-248-11186a6b7a8a903bf97ef480d6036d2dcc3a3f6343747ae923987863a986c2ff",
+        "tag": "li",
+        "ordinal": 248,
+        "sha256": "11186a6b7a8a903bf97ef480d6036d2dcc3a3f6343747ae923987863a986c2ff",
+        "start_byte": 28001,
+        "end_byte_exclusive": 28026,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "user_content_example; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-249-99be3e27f40fb586a07642f653931c404beb5b50390be52e4b8645d097d977b9",
+        "tag": "li",
+        "ordinal": 249,
+        "sha256": "99be3e27f40fb586a07642f653931c404beb5b50390be52e4b8645d097d977b9",
+        "start_byte": 28027,
+        "end_byte_exclusive": 28068,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "user_content_example; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-250-57ab54d429087ca1c68dfd3fda29889fa803a359333ec9f9bbe35b95f034ecc7",
+        "tag": "li",
+        "ordinal": 250,
+        "sha256": "57ab54d429087ca1c68dfd3fda29889fa803a359333ec9f9bbe35b95f034ecc7",
+        "start_byte": 28069,
+        "end_byte_exclusive": 28115,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "user_content_example; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    },
+    {
+      "block": {
+        "id": "block-251-1b0493a0adfa7d0a22d16e11bfae1c5ab5ec4bb0b1773f34a6a0674efd5889f9",
+        "tag": "li",
+        "ordinal": 251,
+        "sha256": "1b0493a0adfa7d0a22d16e11bfae1c5ab5ec4bb0b1773f34a6a0674efd5889f9",
+        "start_byte": 28116,
+        "end_byte_exclusive": 28161,
+        "status": "unreviewed"
+      },
+      "category": "possible_explanatory_or_cross_reference",
+      "note": "user_content_example; inferred from rendered order, not byte-linked text.",
+      "prior_refs": [],
+      "pending_rules": []
+    }
+  ]
+}

@@ -18,7 +18,7 @@ def norms : List ContractNorm :=
   , { source := liability, kind := .effect, actor := "Google", action := "Restrict responsibility to breaches of applicable contractual terms", exceptions := ["Applicable law", "Gross negligence", "Willful misconduct"] }
   , { source := liability, kind := .effect, actor := "Google", action := "Exclude specified economic, consequential and punitive losses", exceptions := ["Applicable law", "Gross negligence", "Willful misconduct"] }
   , { source := liability, kind := .effect, actor := "Google", action := "Cap aggregate liability at greater of USD 200 or relevant service fees in preceding 12 months", exceptions := ["Applicable law", "Gross negligence", "Willful misconduct"] }
-  , { source := business, kind := .duty, actor := "Business user or organization", action := "Indemnify for specified third-party proceedings arising from unlawful use or contractual breach", exceptions := ["Applicable law", "Legal exemptions"], conditions := ["Business user or organization"] } ]
+  , { source := business, kind := .duty, actor := "Business user or organization", action := "Indemnify Google and its directors, officers, employees and contractors for covered third-party proceedings, including government actions, and resulting liability or expense from unlawful service use or breach of general or additional terms", exceptions := ["Applicable law", "Legal exemptions"], conditions := ["Business user or organization"] } ]
 
 -- Cents avoid rounding or floating point assumptions.
 def nominalCap (feesCents : Nat) : Nat := max 20000 feesCents

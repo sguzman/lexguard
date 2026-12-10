@@ -1077,6 +1077,55 @@
           ],
           "min": 244,
           "max": 244
+        },
+        {
+          "id": "tos-stream-content",
+          "all": [
+            "stream",
+            "interact"
+          ],
+          "min": 64,
+          "max": 64
+        },
+        {
+          "id": "tos-interoperability",
+          "all": [
+            "designed to work together"
+          ],
+          "min": 65,
+          "max": 65
+        },
+        {
+          "id": "tos-inservice-instructions",
+          "all": [
+            "instructions and warnings"
+          ],
+          "min": 73,
+          "max": 73
+        },
+        {
+          "id": "tos-report-abuse",
+          "all": [
+            "report abuse"
+          ],
+          "min": 79,
+          "max": 79
+        },
+        {
+          "id": "tos-content-suitability",
+          "all": [
+            "not be suitable for everyone"
+          ],
+          "min": 145,
+          "max": 145
+        },
+        {
+          "id": "tos-country-availability",
+          "all": [
+            "available in your country"
+          ],
+          "min": 202,
+          "max": 202
         }
       ]
     }
