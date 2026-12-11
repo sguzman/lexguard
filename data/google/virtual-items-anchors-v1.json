@@ -286,6 +286,73 @@
         82
       ],
       "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-hype-paid",
+      "locator": "Hype powered by Jewels",
+      "all": [
+        "beyond the 3 per week limit"
+      ],
+      "rendered_android_lines": [
+        190,
+        190
+      ],
+      "status": "candidate_pending_capture",
+      "qualification": "Rendered passage observed; byte alignment pending."
+    },
+    {
+      "id": "vi-hype-recognition",
+      "locator": "Hype powered by Jewels",
+      "all": [
+        "recognition section"
+      ],
+      "rendered_android_lines": [
+        192,
+        192
+      ],
+      "status": "candidate_pending_capture",
+      "qualification": "Rendered passage observed; byte alignment pending."
+    },
+    {
+      "id": "vi-hype-eligibility",
+      "locator": "Hype with Jewels eligibility",
+      "all": [
+        "less than 500k subscribers"
+      ],
+      "rendered_android_lines": [
+        206,
+        208
+      ],
+      "status": "candidate_pending_capture",
+      "qualification": "Primary token locates subscriber threshold; separate upload and opt-in blocks also required."
+    },
+    {
+      "id": "vi-hype-us",
+      "locator": "Hype with Jewels availability",
+      "all": [
+        "brazil",
+        "united states"
+      ],
+      "rendered_android_lines": [
+        211,
+        211
+      ],
+      "status": "candidate_pending_capture",
+      "qualification": "Rendered passage observed; byte alignment pending."
+    },
+    {
+      "id": "vi-hype-topup",
+      "locator": "How to Hype with Jewels",
+      "all": [
+        "do not have sufficient jewels",
+        "hype"
+      ],
+      "rendered_android_lines": [
+        200,
+        200
+      ],
+      "status": "candidate_pending_capture",
+      "qualification": "Rendered passage observed; byte alignment pending."
     }
   ]
 }

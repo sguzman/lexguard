@@ -10,6 +10,7 @@ import Lexguard.Google.Play20261117
 import Lexguard.Google.YouTube20231215
 import Lexguard.Google.YouTubePaid20260211
 import Lexguard.Google.VirtualItemsObserved20261211
+import Lexguard.Google.YouTubeHypeRefundObserved20261211
 
 import Lexguard.Google.Chrome20250930
 import Lexguard.Google.Drive20251022
@@ -64,7 +65,7 @@ def products : List ClauseEntry :=
     SundayTicket20260211.corpus ++
     YouTubeTV20260211.corpus ++
     Primetime20260211.corpus ++
-    Premium20260211.corpus ++ VirtualItemsObserved20261211.corpus
+    Premium20260211.corpus ++ VirtualItemsObserved20261211.corpus ++ YouTubeHypeRefundObserved20261211.corpus
 
 -- Version-inclusive totals, not unique current legal propositions.
 def currentPrivacyGroups : Nat := Privacy20261210.corpus.length
@@ -77,8 +78,8 @@ def totalNorms : Nat :=
   normCount + (products.map (fun e => e.norms.length)).foldl (· + ·) 0
 
 set_option maxRecDepth 16384 in
-example : totalGroups = 665 := by decide
+example : totalGroups = 679 := by decide
 set_option maxRecDepth 16384 in
-example : totalNorms = 683 := by decide
+example : totalNorms = 697 := by decide
 
 end Lexguard.Google.CorpusInventory

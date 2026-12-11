@@ -1,0 +1,27 @@
+name: Hype and refund policy evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/hype-refund-evidence.yml'
+      - 'scripts/probe-hype-refund.sh'
+      - 'data/google/youtube-hype-refund-anchors-v1.json'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: cachix/install-nix-action@v31
+      - name: Retrieve related Help policy evidence
+        run: nix develop --no-write-lock-file -c bash scripts/probe-hype-refund.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hype-refund-metadata
+          path: local-data/hype-refund/
+          if-no-files-found: warn
+          retention-days: 30

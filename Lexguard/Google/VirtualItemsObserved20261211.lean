@@ -29,9 +29,14 @@ def corpus : List ClauseEntry :=
   , entry "vi-expiry-notice" "Promotional Jewels and usage" .representation "Google" "Advance notice of bonus expiration" ["Bonus units expire"] []
   , entry "vi-gift-identity" "Gifts powered by Jewels" .representation "Google" "Gifting may display viewer identity publicly" ["Gift sent"] []
   , entry "vi-default-bundle" "Using Jewels to send Gifts" .representation "Google" "Default top-up bundle is the lowest-priced sufficient option" ["Insufficient units for selected gift"] []
-  , entry "vi-gift-eligibility" "Eligible live streams" .effect "Viewer" "Gift-enabled streams require eligible creators and activation" [] [] ]
+  , entry "vi-gift-eligibility" "Eligible live streams" .effect "Viewer" "Gift-enabled streams require eligible creators and activation" [] []
+  , entry "vi-hype-paid" "Hype powered by Jewels" .effect "Viewer" "Jewels allow additional Hype beyond the weekly free allowance" [] []
+  , entry "vi-hype-recognition" "Hype powered by Jewels" .representation "Google" "Add the viewer handle to video-description recognition for qualifying paid Hype" ["Within first seven days"] []
+  , entry "vi-hype-eligibility" "Hype with Jewels eligibility" .effect "Viewer" "Paid Hype requires recent upload, creator below 500000 subscribers and creator opt-in" [] []
+  , entry "vi-hype-us" "Hype with Jewels availability" .representation "Google" "US is included among paid Hype territories" [] []
+  , entry "vi-hype-topup" "How to Hype with Jewels" .procedure "Viewer" "Offer Jewels purchase when balance cannot cover chosen Hype" ["Insufficient balance"] [] ]
 
-example : corpus.length = 22 := by decide
+example : corpus.length = 27 := by decide
 
 -- Policy-only USD ceilings; inputs are post-transaction totals across covered categories.
 -- A true result does not establish eligibility or legal permission.

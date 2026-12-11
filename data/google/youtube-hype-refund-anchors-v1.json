@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "observed_on": "2026-12-11",
+  "effective_date": null,
+  "qualification": "Selected rendered statements, no byte-equivalence claim. Help text is not a statutory entitlement or deadline.",
+  "sources": [
+    {
+      "source": "youtube-hype-help",
+      "url": "https://support.google.com/youtube/answer/15333273?hl=en",
+      "rules": [
+        {
+          "id": "yh-free-quota",
+          "locator": "Hype availability",
+          "all": [
+            "monday mornings"
+          ],
+          "rendered_line_range": [
+            137,
+            139
+          ]
+        },
+        {
+          "id": "yh-free-eligibility",
+          "locator": "Eligibility",
+          "all": [
+            "500 to 500,000 subscribers"
+          ],
+          "rendered_line_range": [
+            134,
+            134
+          ]
+        }
+      ]
+    },
+    {
+      "source": "youtube-hype-refunds",
+      "url": "https://support.google.com/youtube/answer/15604097?hl=en",
+      "rules": [
+        {
+          "id": "yh-voluntary-final",
+          "locator": "Refunds for hyped videos",
+          "all": [
+            "voluntary",
+            "non-refundable"
+          ],
+          "rendered_line_range": [
+            21,
+            21
+          ]
+        },
+        {
+          "id": "yh-unauthorized-report",
+          "locator": "Refunds for hyped videos",
+          "all": [
+            "unauthorized hyped video charge"
+          ],
+          "rendered_line_range": [
+            21,
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "source": "youtube-paid-refund-help",
+      "url": "https://support.google.com/youtube/answer/1286015",
+      "rules": [
+        {
+          "id": "yr-defect-eligibility",
+          "locator": "Request a refund for YouTube paid products",
+          "all": [
+            "may be eligible for a refund"
+          ],
+          "rendered_line_range": [
+            19,
+            19
+          ]
+        },
+        {
+          "id": "yr-granted-refund",
+          "locator": "Request a refund for YouTube paid products",
+          "all": [
+            "remove access",
+            "returned"
+          ],
+          "rendered_line_range": [
+            21,
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "source": "youtube-apple-refund-help",
+      "url": "https://support.google.com/youtube/answer/12015912?hl=en",
+      "rules": [
+        {
+          "id": "yr-apple-route",
+          "locator": "Refunds for YouTube purchases made through Apple",
+          "all": [
+            "authorization from apple"
+          ],
+          "rendered_line_range": [
+            22,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "source": "youtube-unauthorized-charge-help",
+      "url": "https://support.google.com/youtube/answer/9545212?hl=en",
+      "rules": [
+        {
+          "id": "yr-unauthorized-window",
+          "locator": "Report an unauthorized charge",
+          "all": [
+            "within 120 days"
+          ],
+          "rendered_line_range": [
+            20,
+            36
+          ]
+        },
+        {
+          "id": "yr-accidental-refund",
+          "locator": "Report an unauthorized charge",
+          "all": [
+            "accidental",
+            "act of fraud"
+          ],
+          "rendered_line_range": [
+            33,
+            33
+          ]
+        }
+      ]
+    }
+  ]
+}

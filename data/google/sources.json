@@ -272,6 +272,56 @@
       "version_date": null,
       "status": "rendered_variant_observed_capture_pending",
       "parent_source_id": "youtube-virtual-items-viewers"
+    },
+    {
+      "id": "youtube-hype-help",
+      "url": "https://support.google.com/youtube/answer/15333273?hl=en",
+      "kind": "help_policy",
+      "locale": "en",
+      "observed_on": "2026-12-11",
+      "version_date": null,
+      "status": "rendered_selected_passages_observed_capture_pending",
+      "notes": "Virtual items Help navigation; general free Hype description"
+    },
+    {
+      "id": "youtube-hype-refunds",
+      "url": "https://support.google.com/youtube/answer/15604097?hl=en",
+      "kind": "help_policy",
+      "locale": "en",
+      "observed_on": "2026-12-11",
+      "version_date": null,
+      "status": "rendered_selected_passages_observed_capture_pending",
+      "notes": "Virtual items Help navigation; Hype refund description"
+    },
+    {
+      "id": "youtube-paid-refund-help",
+      "url": "https://support.google.com/youtube/answer/1286015",
+      "kind": "help_policy",
+      "locale": "en",
+      "observed_on": "2026-12-11",
+      "version_date": null,
+      "status": "rendered_selected_passages_observed_capture_pending",
+      "notes": "Directly linked by virtual items policy; redirected to topic/12013284 on retrieval"
+    },
+    {
+      "id": "youtube-apple-refund-help",
+      "url": "https://support.google.com/youtube/answer/12015912?hl=en",
+      "kind": "help_policy",
+      "locale": "en",
+      "observed_on": "2026-12-11",
+      "version_date": null,
+      "status": "rendered_selected_passages_observed_capture_pending",
+      "notes": "Linked by general refund page"
+    },
+    {
+      "id": "youtube-unauthorized-charge-help",
+      "url": "https://support.google.com/youtube/answer/9545212?hl=en",
+      "kind": "help_policy",
+      "locale": "en",
+      "observed_on": "2026-12-11",
+      "version_date": null,
+      "status": "rendered_selected_passages_observed_capture_pending",
+      "notes": "Linked by general refund page"
     }
   ],
   "upstream": [
