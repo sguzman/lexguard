@@ -252,6 +252,26 @@
       "parent_source_id": "youtube-paid-us",
       "parent_clause": "paid-virtual-policy",
       "notes": "English Android variant rendered; US listed for gifts and hype. Device variants, effective date and capture hash remain unverified."
+    },
+    {
+      "id": "youtube-virtual-items-desktop",
+      "url": "https://support.google.com/youtube/answer/15333704?co=GENIE.Platform%3DDesktop",
+      "kind": "incorporated_policy_variant",
+      "locale": "en",
+      "observed_on": "2026-12-11",
+      "version_date": null,
+      "status": "rendered_variant_observed_capture_pending",
+      "parent_source_id": "youtube-virtual-items-viewers"
+    },
+    {
+      "id": "youtube-virtual-items-ios",
+      "url": "https://support.google.com/youtube/answer/15333704?co=GENIE.Platform%3DiOS",
+      "kind": "incorporated_policy_variant",
+      "locale": "en",
+      "observed_on": "2026-12-11",
+      "version_date": null,
+      "status": "rendered_variant_observed_capture_pending",
+      "parent_source_id": "youtube-virtual-items-viewers"
     }
   ],
   "upstream": [

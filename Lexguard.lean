@@ -56,3 +56,5 @@ import Lexguard.Google.SundayTicketAudit
 import Lexguard.Federal.ESign
 import Lexguard.Google.TermsExpansion20260730
 import Lexguard.Google.Privacy20261210
+
+import Lexguard.Google.VirtualItemsObserved20261211

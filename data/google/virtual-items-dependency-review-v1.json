@@ -26,7 +26,7 @@
     }
   ],
   "status": "rendered_parent_link_followed_target_observed_pinned_capture_pending",
-  "qualification": "Rendered link and target confirmed; separately verify pinned parent href and capture target before claiming hash-backed alignment.",
+  "qualification": "Rendered core passages compared in three variants; pinned href and target captures pending. No effective date observed.",
   "observation": {
     "parent_url": "https://www.youtube.com/t/terms_paidservice",
     "parent_effective_date": "2026-02-11",
@@ -36,5 +36,28 @@
     "target_variant": "Android phone & tablet",
     "observed_date_utc": "2026-12-11",
     "qualification": "Direct rendered link followed; not yet matched to pinned HTML href. No effective date observed."
-  }
+  },
+  "variants": [
+    {
+      "source_id": "youtube-virtual-items-viewers",
+      "url": "https://support.google.com/youtube/answer/15333704",
+      "device": "Android phone & tablet",
+      "observed_on": "2026-12-11",
+      "status": "rendered_selected_passages_compared_capture_pending"
+    },
+    {
+      "source_id": "youtube-virtual-items-desktop",
+      "url": "https://support.google.com/youtube/answer/15333704?co=GENIE.Platform%3DDesktop",
+      "device": "Computer",
+      "observed_on": "2026-12-11",
+      "status": "rendered_selected_passages_compared_capture_pending"
+    },
+    {
+      "source_id": "youtube-virtual-items-ios",
+      "url": "https://support.google.com/youtube/answer/15333704?co=GENIE.Platform%3DiOS",
+      "device": "iPhone & iPad",
+      "observed_on": "2026-12-11",
+      "status": "rendered_selected_passages_compared_capture_pending"
+    }
+  ]
 }

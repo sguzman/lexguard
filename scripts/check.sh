@@ -38,4 +38,5 @@ bash -n scripts/probe-virtual-items-dependency.sh
 bash scripts/test-compare-privacy-blocks.sh
 bash scripts/check-privacy-direct-spot-check.sh
 bash -n scripts/probe-virtual-items-target.sh
+bash scripts/check-virtual-items-registry.sh
 lake build

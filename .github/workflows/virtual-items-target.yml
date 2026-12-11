@@ -6,21 +6,28 @@ on:
     paths:
       - '.github/workflows/virtual-items-target.yml'
       - 'scripts/probe-virtual-items-target.sh'
+      - 'data/google/virtual-items-anchors-v1.json'
 permissions:
   contents: read
 jobs:
   capture:
     runs-on: ubuntu-latest
     timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [youtube-virtual-items-viewers, youtube-virtual-items-desktop, youtube-virtual-items-ios]
     steps:
       - uses: actions/checkout@v4
       - uses: cachix/install-nix-action@v31
       - name: Capture incorporated policy
-        run: nix develop --no-write-lock-file -c bash scripts/probe-virtual-items-target.sh
+        env:
+          SOURCE_ID: ${{ matrix.source }}
+        run: nix develop --no-write-lock-file -c bash scripts/probe-virtual-items-target.sh "$SOURCE_ID"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: virtual-items-target-metadata
+          name: virtual-items-target-${{ matrix.source }}
           path: local-data/virtual-items-target/
           if-no-files-found: warn
           retention-days: 30

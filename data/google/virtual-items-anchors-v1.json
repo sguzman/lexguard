@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "observed_on": "2026-12-11",
+  "effective_date": null,
+  "source": "youtube-virtual-items-viewers",
+  "variant_sources": [
+    "youtube-virtual-items-viewers",
+    "youtube-virtual-items-desktop",
+    "youtube-virtual-items-ios"
+  ],
+  "status": "rendered_candidate_interpretations_pending_hash_alignment",
+  "records": [
+    {
+      "id": "vi-jewels",
+      "locator": "What are Jewels?",
+      "all": [
+        "virtual items",
+        "gifts and hype"
+      ],
+      "rendered_android_lines": [
+        22,
+        22
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-age-location",
+      "locator": "Buy Jewels",
+      "all": [
+        "18 years old",
+        "available locations"
+      ],
+      "rendered_android_lines": [
+        25,
+        25
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-account-loss",
+      "locator": "Purchase & amount limits",
+      "all": [
+        "deleted or terminated",
+        "new account"
+      ],
+      "rendered_android_lines": [
+        28,
+        28
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-combined-cap",
+      "locator": "Purchase & amount limits",
+      "all": [
+        "$2000",
+        "$8,000"
+      ],
+      "rendered_android_lines": [
+        30,
+        34
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-balance-cap",
+      "locator": "Purchase & amount limits",
+      "all": [
+        "120,000"
+      ],
+      "rendered_android_lines": [
+        31,
+        31
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-change",
+      "locator": "Purchase & amount limits",
+      "all": [
+        "bundle sizes",
+        "prices"
+      ],
+      "rendered_android_lines": [
+        36,
+        36
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-bonus-expiry",
+      "locator": "Jewels with expiration dates",
+      "all": [
+        "bonus jewels",
+        "expiration dates"
+      ],
+      "rendered_android_lines": [
+        39,
+        39
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-redemption-order",
+      "locator": "Jewels with expiration dates",
+      "all": [
+        "closest expiration",
+        "oldest jewels"
+      ],
+      "rendered_android_lines": [
+        39,
+        39
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-history",
+      "locator": "Jewels with expiration dates",
+      "all": [
+        "purchase history",
+        "unused jewels"
+      ],
+      "rendered_android_lines": [
+        41,
+        41
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-refund",
+      "locator": "Refunds for Jewels",
+      "all": [
+        "jewels are non-refundable"
+      ],
+      "rendered_android_lines": [
+        44,
+        47
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-discontinuation-support",
+      "locator": "Refunds for Jewels",
+      "all": [
+        "materially impacts",
+        "support"
+      ],
+      "rendered_android_lines": [
+        46,
+        46
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-refund-route",
+      "locator": "Refunds for Jewels",
+      "all": [
+        "android",
+        "apple support"
+      ],
+      "rendered_android_lines": [
+        47,
+        47
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-law",
+      "locator": "Jewels program requirements",
+      "all": [
+        "applicable laws"
+      ],
+      "rendered_android_lines": [
+        50,
+        50
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-account",
+      "locator": "Jewels program requirements",
+      "all": [
+        "active google account"
+      ],
+      "rendered_android_lines": [
+        50,
+        50
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-creator-payment",
+      "locator": "Jewels program requirements",
+      "all": [
+        "payment or monetary value"
+      ],
+      "rendered_android_lines": [
+        51,
+        51
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-termination",
+      "locator": "Jewels program requirements",
+      "all": [
+        "immediately terminate",
+        "sole discretion"
+      ],
+      "rendered_android_lines": [
+        51,
+        51
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-revenue-share",
+      "locator": "Jewels program requirements",
+      "all": [
+        "portion of our revenue"
+      ],
+      "rendered_android_lines": [
+        52,
+        52
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-promotion-terms",
+      "locator": "Promotional Jewels and usage",
+      "all": [
+        "additional terms of the promotion"
+      ],
+      "rendered_android_lines": [
+        55,
+        55
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-expiry-notice",
+      "locator": "Promotional Jewels and usage",
+      "all": [
+        "notified in advance"
+      ],
+      "rendered_android_lines": [
+        57,
+        57
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-gift-identity",
+      "locator": "Gifts powered by Jewels",
+      "all": [
+        "username and profile photo",
+        "publicly displayed"
+      ],
+      "rendered_android_lines": [
+        62,
+        62
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-default-bundle",
+      "locator": "Using Jewels to send Gifts",
+      "all": [
+        "cheapest bundle"
+      ],
+      "rendered_android_lines": [
+        71,
+        77
+      ],
+      "status": "candidate_pending_capture"
+    },
+    {
+      "id": "vi-gift-eligibility",
+      "locator": "Eligible live streams",
+      "all": [
+        "eligible creators",
+        "enabled gifts"
+      ],
+      "rendered_android_lines": [
+        82,
+        82
+      ],
+      "status": "candidate_pending_capture"
+    }
+  ]
+}
