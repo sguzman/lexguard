@@ -1,0 +1,3 @@
+# Bounded direct review
+
+Retrieved the current US English policy directly on 2026-12-11 UTC: https://policies.google.com/privacy?hl=en-US (effective December 10, 2026, visible line 30). Inspected lines 152–154, 177, 298–299, 311, 314–318, 433, 529–531 and 536–545. Eleven specific model interpretations checked against rendered text; three refined and eight retained. Record preserves corresponding earlier verified primary candidate metadata and actual rendered line ranges. This is a first-party spot check, not independent validation or byte equivalence. No corpus size change or finding of actual conduct. CI guard checks the recorded candidate metadata against the pinned evidence, not the truth of interpretation. Historical/dependency jobs remain queued at inspection.

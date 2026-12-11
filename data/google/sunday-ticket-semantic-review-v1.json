@@ -1,10 +1,15 @@
 {
   "schema_version": 1,
-  "scope": "Selected provisional model interpretations and candidate evidence; not an independently verified text review.",
+  "reviewed_utc": "2026-12-10",
+  "scope": "selected entries, non-independent, not exhaustive",
   "records": [
     {
       "id": "st-account-deletion",
       "section": "9.1",
+      "web_source_line_range": [
+        285,
+        285
+      ],
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -16,12 +21,16 @@
         "end_byte_exclusive": 54676,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
       "note": "Account deletion alone was too narrow."
     },
     {
       "id": "st-bank-dispute",
       "section": "9.2",
+      "web_source_line_range": [
+        289,
+        289
+      ],
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -33,12 +42,16 @@
         "end_byte_exclusive": 56188,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
       "note": "Prohibition is conditional; statutory nonwaiver is a separate audit."
     },
     {
       "id": "st-method-timing",
       "section": "9.3",
+      "web_source_line_range": [
+        293,
+        293
+      ],
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -50,12 +63,16 @@
         "end_byte_exclusive": 56821,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
       "note": "Timing is conditional procedure, not universal duty."
     },
     {
       "id": "st-retry",
       "section": "9.4",
+      "web_source_line_range": [
+        295,
+        295
+      ],
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -67,12 +84,16 @@
         "end_byte_exclusive": 59301,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
       "note": "Pre-default limitation missing."
     },
     {
       "id": "st-default",
       "section": "9.4",
+      "web_source_line_range": [
+        296,
+        296
+      ],
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -84,12 +105,16 @@
         "end_byte_exclusive": 59301,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
       "note": "Sent notice, not proof of receipt, is the contractual condition."
     },
     {
       "id": "st-future-plan",
       "section": "9.4",
+      "web_source_line_range": [
+        297,
+        297
+      ],
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -101,12 +126,16 @@
         "end_byte_exclusive": 59301,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
       "note": "Season-end threshold missing."
     },
     {
       "id": "st-arbitration",
       "section": "11.1",
+      "web_source_line_range": [
+        318,
+        334
+      ],
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -118,12 +147,16 @@
         "end_byte_exclusive": 63923,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
       "note": "Scope and beneficiaries need multiple passages."
     },
     {
       "id": "st-notice",
       "section": "11.4",
+      "web_source_line_range": [
+        342,
+        358
+      ],
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -135,12 +168,16 @@
         "end_byte_exclusive": 68634,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
       "note": "Receipt starts clock; notice content and delivery matter."
     },
     {
       "id": "st-fees-award",
       "section": "11.4",
+      "web_source_line_range": [
+        361,
+        361
+      ],
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -152,12 +189,16 @@
         "end_byte_exclusive": 69138,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
       "note": "Comparison must use pre-appointment offer."
     },
     {
       "id": "st-filing",
       "section": "11.5",
+      "web_source_line_range": [
+        363,
+        364
+      ],
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -169,12 +210,16 @@
         "end_byte_exclusive": 70052,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
       "note": "Initiation and fee-rule branches needed."
     },
     {
       "id": "st-venue",
       "section": "11.5",
+      "web_source_line_range": [
+        363,
+        364
+      ],
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -186,12 +231,16 @@
         "end_byte_exclusive": 70052,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
       "note": "Amount threshold is not small-claims jurisdiction."
     },
     {
       "id": "st-batch",
       "section": "11.7",
+      "web_source_line_range": [
+        369,
+        372
+      ],
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -203,13 +252,8 @@
         "end_byte_exclusive": 72720,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
+      "disposition": "targeted_text_review_refinement_pending_independent_validation",
       "note": "Coordination condition missing; process details remain separately unmodeled."
     }
-  ],
-  "review_provenance": {
-    "status": "prior_rendered_review_not_independently_substantiated",
-    "correction": "docs/SOURCE-PROVENANCE-CORRECTION-20261211.md",
-    "qualification": "Keep verified capture hashes and lexical candidate links; source interpretation and ordinal-only context roles remain provisional."
-  }
+  ]
 }

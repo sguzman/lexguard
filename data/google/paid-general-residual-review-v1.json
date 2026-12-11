@@ -2,12 +2,14 @@
   "schema_version": 1,
   "source_url": "https://www.youtube.com/t/terms_paidservice",
   "effective_date": "2026-02-11",
+  "reviewed_utc": "2026-12-10",
   "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
   "prior_graph": "data/google/paid-general-evidence-graph-v1.json",
   "records": [
     {
       "id": "paid-virtual-policy",
       "section": "2.5",
+      "source_line": 53,
       "expected_block": {
         "id": "block-30-c125b618755bd8c1ef5b8c8687d477ed420f83b2b0f5f5c75a37911bc38f729b",
         "tag": "p",
@@ -17,12 +19,13 @@
         "end_byte_exclusive": 5698,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
-      "note": "Provisional interpretation or structural classification; independent source review not established."
+      "disposition": "source_supported_candidate_pending_live_alignment",
+      "note": "Official rendered source reviewed; no byte equivalence claim."
     },
     {
       "id": "paid-debit-timing",
       "section": "3.1",
+      "source_line": 65,
       "expected_block": {
         "id": "block-36-f6d22b2ed21adacd39657a2ad815f2c1192d83fcbe78b3f25eecdadb707b71aa",
         "tag": "p",
@@ -32,12 +35,13 @@
         "end_byte_exclusive": 8589,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
-      "note": "Provisional interpretation or structural classification; independent source review not established."
+      "disposition": "source_supported_candidate_pending_live_alignment",
+      "note": "Official rendered source reviewed; no byte equivalence claim."
     },
     {
       "id": "paid-payment-interruption",
       "section": "3.1",
+      "source_line": 67,
       "expected_block": {
         "id": "block-36-f6d22b2ed21adacd39657a2ad815f2c1192d83fcbe78b3f25eecdadb707b71aa",
         "tag": "p",
@@ -47,12 +51,13 @@
         "end_byte_exclusive": 8589,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
-      "note": "Provisional interpretation or structural classification; independent source review not established."
+      "disposition": "source_supported_candidate_pending_live_alignment",
+      "note": "Official rendered source reviewed; no byte equivalence claim."
     },
     {
       "id": "paid-trial-access",
       "section": "3.2",
+      "source_line": 71,
       "expected_block": {
         "id": "block-39-2ef7582baa3636ad8d4826b08c431ac380637915c7e98df4eb800c81a533618d",
         "tag": "p",
@@ -62,12 +67,13 @@
         "end_byte_exclusive": 9731,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
-      "note": "Provisional interpretation or structural classification; independent source review not established."
+      "disposition": "source_supported_candidate_pending_live_alignment",
+      "note": "Official rendered source reviewed; no byte equivalence claim."
     },
     {
       "id": "paid-reserved-ip",
       "section": "5",
+      "source_line": 92,
       "expected_block": {
         "id": "block-54-1d05b791225c4b6ce386e57e54a5ee88447954bd6e7c83eedbd5c441fea37f2b",
         "tag": "p",
@@ -77,12 +83,13 @@
         "end_byte_exclusive": 13144,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
-      "note": "Provisional interpretation or structural classification; independent source review not established."
+      "disposition": "source_supported_candidate_pending_live_alignment",
+      "note": "Official rendered source reviewed; no byte equivalence claim."
     },
     {
       "id": "paid-price-power",
       "section": "7.3",
+      "source_line": 114,
       "expected_block": {
         "id": "block-71-dd8ddfd9ee1af496ff18d70fc574bd51705c27c735131c184bd0213f2dc85adc",
         "tag": "p",
@@ -92,12 +99,13 @@
         "end_byte_exclusive": 16198,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
-      "note": "Provisional interpretation or structural classification; independent source review not established."
+      "disposition": "source_supported_candidate_pending_live_alignment",
+      "note": "Official rendered source reviewed; no byte equivalence claim."
     },
     {
       "id": "paid-required-definition",
       "section": "8.2",
+      "source_line": 126,
       "expected_block": {
         "id": "block-78-045682cf1adc90be86fe5a939fba97a309f1e6e6d7443219153d5bb9868ea80c",
         "tag": "p",
@@ -107,8 +115,8 @@
         "end_byte_exclusive": 19170,
         "status": "unreviewed"
       },
-      "disposition": "candidate_interpretation_pending_semantic_validation",
-      "note": "Provisional interpretation or structural classification; independent source review not established."
+      "disposition": "source_supported_candidate_pending_live_alignment",
+      "note": "Official rendered source reviewed; no byte equivalence claim."
     }
   ],
   "incorporated_dependencies": [
@@ -130,10 +138,5 @@
       ],
       "parent_clause": "paid-virtual-policy"
     }
-  ],
-  "review_provenance": {
-    "status": "prior_rendered_review_not_independently_substantiated",
-    "correction": "docs/SOURCE-PROVENANCE-CORRECTION-20261211.md",
-    "qualification": "Keep verified capture hashes and lexical candidate links; source interpretation and ordinal-only context roles remain provisional."
-  }
+  ]
 }

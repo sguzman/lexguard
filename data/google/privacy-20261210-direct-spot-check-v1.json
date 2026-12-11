@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "scope": "Eleven selected current privacy representations; direct rendered source spot check, not independent validation",
+  "alignment_evidence": "data/google/general-expansion-alignment-evidence-v6.json",
+  "records": [
+    {
+      "id": "p261210-cross-device",
+      "rendered_locator": {
+        "url": "https://policies.google.com/privacy?hl=en-US",
+        "observed_effective_date": "2026-12-10",
+        "line_range": [
+          177,
+          177
+        ],
+        "retrieval_date_utc": "2026-12-11"
+      },
+      "primary_candidate": {
+        "id": "block-112-df5c6cbadb38dd32f1b8805d4aed03eef6314e2f615c6bf32e7d2a5883a37287",
+        "tag": "p",
+        "ordinal": 112,
+        "sha256": "df5c6cbadb38dd32f1b8805d4aed03eef6314e2f615c6bf32e7d2a5883a37287",
+        "start_byte": 14276,
+        "end_byte_exclusive": 14769,
+        "status": "unreviewed"
+      },
+      "text_sha256": "d801489bef7406b982df866101f8c68a763c1bc6207397b6510c48f49f8ab71d",
+      "disposition": "refined",
+      "note": "Settings qualification applies to examples and partner linkage; not all cross-device processing.",
+      "validation_status": "direct_rendered_spot_check_not_independent_or_byte_equated"
+    },
+    {
+      "id": "p261210-location-history-granularity",
+      "rendered_locator": {
+        "url": "https://policies.google.com/privacy?hl=en-US",
+        "observed_effective_date": "2026-12-10",
+        "line_range": [
+          529,
+          531
+        ],
+        "retrieval_date_utc": "2026-12-11"
+      },
+      "primary_candidate": {
+        "id": "block-337-6894e8e785ac797b2a5a47730250648eb87fa05e80b322eb2f4eb709e603f312",
+        "tag": "p",
+        "ordinal": 337,
+        "sha256": "6894e8e785ac797b2a5a47730250648eb87fa05e80b322eb2f4eb709e603f312",
+        "start_byte": 47519,
+        "end_byte_exclusive": 48060,
+        "status": "unreviewed"
+      },
+      "text_sha256": "d801489bef7406b982df866101f8c68a763c1bc6207397b6510c48f49f8ab71d",
+      "disposition": "refined",
+      "note": "Limit to specified signed-in history settings; not a general location collection limit.",
+      "validation_status": "direct_rendered_spot_check_not_independent_or_byte_equated"
+    },
+    {
+      "id": "p261210-content-ads",
+      "rendered_locator": {
+        "url": "https://policies.google.com/privacy?hl=en-US",
+        "observed_effective_date": "2026-12-10",
+        "line_range": [
+          153,
+          153
+        ],
+        "retrieval_date_utc": "2026-12-11"
+      },
+      "primary_candidate": {
+        "id": "block-102-f8668cbed36ba687df6ae270f6777e04297542630f9b18eaccfd6288a6ea18ac",
+        "tag": "li",
+        "ordinal": 102,
+        "sha256": "f8668cbed36ba687df6ae270f6777e04297542630f9b18eaccfd6288a6ea18ac",
+        "start_byte": 11742,
+        "end_byte_exclusive": 11959,
+        "status": "unreviewed"
+      },
+      "text_sha256": "d801489bef7406b982df866101f8c68a763c1bc6207397b6510c48f49f8ab71d",
+      "disposition": "retained",
+      "note": "Preserves the user-enabled cross-service exception.",
+      "validation_status": "direct_rendered_spot_check_not_independent_or_byte_equated"
+    },
+    {
+      "id": "p261210-sensitive-ads",
+      "rendered_locator": {
+        "url": "https://policies.google.com/privacy?hl=en-US",
+        "observed_effective_date": "2026-12-10",
+        "line_range": [
+          152,
+          152
+        ],
+        "retrieval_date_utc": "2026-12-11"
+      },
+      "primary_candidate": {
+        "id": "block-101-aff9933eef704eab67d28ce7cca8684b3b1f83c13fece1bd7bd11e1fdecf71d5",
+        "tag": "li",
+        "ordinal": 101,
+        "sha256": "aff9933eef704eab67d28ce7cca8684b3b1f83c13fece1bd7bd11e1fdecf71d5",
+        "start_byte": 11614,
+        "end_byte_exclusive": 11741,
+        "status": "unreviewed"
+      },
+      "text_sha256": "d801489bef7406b982df866101f8c68a763c1bc6207397b6510c48f49f8ab71d",
+      "disposition": "retained",
+      "note": "Restricts targeting basis, not all sensitive data processing.",
+      "validation_status": "direct_rendered_spot_check_not_independent_or_byte_equated"
+    },
+    {
+      "id": "p261210-advertiser-identification",
+      "rendered_locator": {
+        "url": "https://policies.google.com/privacy?hl=en-US",
+        "observed_effective_date": "2026-12-10",
+        "line_range": [
+          154,
+          154
+        ],
+        "retrieval_date_utc": "2026-12-11"
+      },
+      "primary_candidate": {
+        "id": "block-103-30d224b077fbd882c04d442451990eef8ae6dd0c4cbf051f4d603e77a694aa07",
+        "tag": "li",
+        "ordinal": 103,
+        "sha256": "30d224b077fbd882c04d442451990eef8ae6dd0c4cbf051f4d603e77a694aa07",
+        "start_byte": 11960,
+        "end_byte_exclusive": 12281,
+        "status": "unreviewed"
+      },
+      "text_sha256": "d801489bef7406b982df866101f8c68a763c1bc6207397b6510c48f49f8ab71d",
+      "disposition": "retained",
+      "note": "Preserves user-request exception.",
+      "validation_status": "direct_rendered_spot_check_not_independent_or_byte_equated"
+    },
+    {
+      "id": "p261210-external-consent",
+      "rendered_locator": {
+        "url": "https://policies.google.com/privacy?hl=en-US",
+        "observed_effective_date": "2026-12-10",
+        "line_range": [
+          298,
+          299
+        ],
+        "retrieval_date_utc": "2026-12-11"
+      },
+      "primary_candidate": {
+        "id": "block-173-d1ad98aba6fa96e531b3cfaaa280182a5fff83f0438950716fb22023c7be602c",
+        "tag": "p",
+        "ordinal": 173,
+        "sha256": "d1ad98aba6fa96e531b3cfaaa280182a5fff83f0438950716fb22023c7be602c",
+        "start_byte": 21703,
+        "end_byte_exclusive": 22353,
+        "status": "unreviewed"
+      },
+      "text_sha256": "d801489bef7406b982df866101f8c68a763c1bc6207397b6510c48f49f8ab71d",
+      "disposition": "retained",
+      "note": "Separate explicit-consent threshold for sensitive information.",
+      "validation_status": "direct_rendered_spot_check_not_independent_or_byte_equated"
+    },
+    {
+      "id": "p261210-legal-disclosure",
+      "rendered_locator": {
+        "url": "https://policies.google.com/privacy?hl=en-US",
+        "observed_effective_date": "2026-12-10",
+        "line_range": [
+          314,
+          318
+        ],
+        "retrieval_date_utc": "2026-12-11"
+      },
+      "primary_candidate": {
+        "id": "block-185-0e7be602a746c492bf76793ee342b845aaa5411d5ea6359423e94442a65ff411",
+        "tag": "p",
+        "ordinal": 185,
+        "sha256": "0e7be602a746c492bf76793ee342b845aaa5411d5ea6359423e94442a65ff411",
+        "start_byte": 23705,
+        "end_byte_exclusive": 23851,
+        "status": "unreviewed"
+      },
+      "text_sha256": "d801489bef7406b982df866101f8c68a763c1bc6207397b6510c48f49f8ab71d",
+      "disposition": "retained",
+      "note": "Preserves reasonable necessity and good-faith threshold.",
+      "validation_status": "direct_rendered_spot_check_not_independent_or_byte_equated"
+    },
+    {
+      "id": "p261210-processor-audio",
+      "rendered_locator": {
+        "url": "https://policies.google.com/privacy?hl=en-US",
+        "observed_effective_date": "2026-12-10",
+        "line_range": [
+          311,
+          311
+        ],
+        "retrieval_date_utc": "2026-12-11"
+      },
+      "primary_candidate": {
+        "id": "block-183-8a9331564336e61eece3be2db6da5e0c6cacade33696db583b87b63edf650db4",
+        "tag": "p",
+        "ordinal": 183,
+        "sha256": "8a9331564336e61eece3be2db6da5e0c6cacade33696db583b87b63edf650db4",
+        "start_byte": 23038,
+        "end_byte_exclusive": 23686,
+        "status": "unreviewed"
+      },
+      "text_sha256": "d801489bef7406b982df866101f8c68a763c1bc6207397b6510c48f49f8ab71d",
+      "disposition": "refined",
+      "note": "Public-safety video review and audio-recognition improvement are separate purposes.",
+      "validation_status": "direct_rendered_spot_check_not_independent_or_byte_equated"
+    },
+    {
+      "id": "p261210-incognito-partner-data",
+      "rendered_locator": {
+        "url": "https://policies.google.com/privacy?hl=en-US",
+        "observed_effective_date": "2026-12-10",
+        "line_range": [
+          536,
+          539
+        ],
+        "retrieval_date_utc": "2026-12-11"
+      },
+      "primary_candidate": {
+        "id": "block-342-3bf8d9b0bfecef12a665aefb401add8ca40701c3290ffadc001ed8c2bf2ae6cd",
+        "tag": "p",
+        "ordinal": 342,
+        "sha256": "3bf8d9b0bfecef12a665aefb401add8ca40701c3290ffadc001ed8c2bf2ae6cd",
+        "start_byte": 48637,
+        "end_byte_exclusive": 48950,
+        "status": "unreviewed"
+      },
+      "text_sha256": "d801489bef7406b982df866101f8c68a763c1bc6207397b6510c48f49f8ab71d",
+      "disposition": "retained",
+      "note": "Limited to integrating third-party services.",
+      "validation_status": "direct_rendered_spot_check_not_independent_or_byte_equated"
+    },
+    {
+      "id": "p261210-advertiser-aggregate-reports",
+      "rendered_locator": {
+        "url": "https://policies.google.com/privacy?hl=en-US",
+        "observed_effective_date": "2026-12-10",
+        "line_range": [
+          543,
+          545
+        ],
+        "retrieval_date_utc": "2026-12-11"
+      },
+      "primary_candidate": {
+        "id": "block-347-f4ffd449a0d050d72afce8212919e32225d17d5285ab47d767b627abc7d4551d",
+        "tag": "p",
+        "ordinal": 347,
+        "sha256": "f4ffd449a0d050d72afce8212919e32225d17d5285ab47d767b627abc7d4551d",
+        "start_byte": 49562,
+        "end_byte_exclusive": 49881,
+        "status": "unreviewed"
+      },
+      "text_sha256": "d801489bef7406b982df866101f8c68a763c1bc6207397b6510c48f49f8ab71d",
+      "disposition": "retained",
+      "note": "Context-specific merchant reporting; not universal anonymity assurance.",
+      "validation_status": "direct_rendered_spot_check_not_independent_or_byte_equated"
+    },
+    {
+      "id": "p261210-policy-change",
+      "rendered_locator": {
+        "url": "https://policies.google.com/privacy?hl=en-US",
+        "observed_effective_date": "2026-12-10",
+        "line_range": [
+          433,
+          433
+        ],
+        "retrieval_date_utc": "2026-12-11"
+      },
+      "primary_candidate": {
+        "id": "block-270-b77d03aa3b6fee418a0896439bfa098fda6a52d3406189e23b40779bd6177e62",
+        "tag": "p",
+        "ordinal": 270,
+        "sha256": "b77d03aa3b6fee418a0896439bfa098fda6a52d3406189e23b40779bd6177e62",
+        "start_byte": 39328,
+        "end_byte_exclusive": 39736,
+        "status": "unreviewed"
+      },
+      "text_sha256": "d801489bef7406b982df866101f8c68a763c1bc6207397b6510c48f49f8ab71d",
+      "disposition": "retained",
+      "note": "Separate significant-change notice and explicit consent to rights reduction.",
+      "validation_status": "direct_rendered_spot_check_not_independent_or_byte_equated"
+    }
+  ]
+}

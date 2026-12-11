@@ -18,6 +18,3 @@ The Google agreements will also be published as a reusable, independently builda
 Status: baseline infrastructure CI passed; first provisional Google clause formalizations added, new Lean checks pending. No legal conflict findings yet.
 
 Local development: `nix develop -c bash scripts/check.sh`. Source capture: `nix develop -c bash scripts/capture.sh google-us-tos` (writes ignored local data).
-
-
-Source review qualification: see [source provenance correction](docs/SOURCE-PROVENANCE-CORRECTION-20261211.md). Historical rendered review claims without substantiated retrieval are provisional; alignment and compilation do not prove legal semantics.

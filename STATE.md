@@ -8,5 +8,6 @@ G01 Google only; US federal and California; reusable Lean corpus.
 ## New
 - Historical privacy / incorporated dependency run 48687771703 and CI 48687771690 queued on inspection. Current privacy web page accessible and version observed; November archive inaccessible through web, prior CI archive capture remains valid.
 - Corrected unsubstantiated rendered-review provenance in 12 active registries (649 unverified fields removed), with durable correction and README qualification. Candidate hashes and mappings preserved. Added duplicate-digest, identity and tamper fixtures for historical comparison; CI pending.
+- Directly retrieved current US policy and spot-checked 11 selected representations; 3 refined, 8 retained. Actual rendered line locators and previously verified hash-linked candidates recorded separately. New regression guard; compilation pending. No new corpus count.
 ## Next
-Inspect live historical and dependency results; capture verified dependency; validate substantive privacy annex and independent semantic mappings against retrieved sources. No actual violation established. No human action required.
+Inspect live historical and dependency results; capture verified dependency; continue bounded direct checks of remaining substantive privacy annex and independent semantic mappings against retrieved sources. No actual violation established. No human action required.
