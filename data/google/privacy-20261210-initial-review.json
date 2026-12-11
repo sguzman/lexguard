@@ -2,209 +2,168 @@
   "source_id": "google-us-privacy-20261210",
   "source_url": "https://policies.google.com/privacy?hl=en-US",
   "effective_date": "2026-12-10",
-  "reviewed_utc": "2026-12-10",
-  "status": "initial_rendered_text_review_pending_capture_version_gate_and_alignment",
+  "status": "candidate_interpretation_pending_semantic_validation",
   "records": [
     {
       "id": "p261210-account-input",
-      "locator": "Things you create or provide to us",
-      "web_source_line": 75
+      "locator": "Things you create or provide to us"
     },
     {
       "id": "p261210-received-content",
-      "locator": "Things you create or provide to us",
-      "web_source_line": 76
+      "locator": "Things you create or provide to us"
     },
     {
       "id": "p261210-signed-out",
-      "locator": "Information Google collects",
-      "web_source_line": 69
+      "locator": "Information Google collects"
     },
     {
       "id": "p261210-device",
-      "locator": "Your apps, browsers & devices",
-      "web_source_line": 83
+      "locator": "Your apps, browsers & devices"
     },
     {
       "id": "p261210-android",
-      "locator": "Your apps, browsers & devices",
-      "web_source_line": 84
+      "locator": "Your apps, browsers & devices"
     },
     {
       "id": "p261210-activity",
-      "locator": "Your activity",
-      "web_source_line": 90
+      "locator": "Your activity"
     },
     {
       "id": "p261210-communications",
-      "locator": "Your activity",
-      "web_source_line": 99
+      "locator": "Your activity"
     },
     {
       "id": "p261210-location",
-      "locator": "Your location information",
-      "web_source_line": 111
+      "locator": "Your location information"
     },
     {
       "id": "p261210-external-sources",
-      "locator": "Information Google collects",
-      "web_source_line": 120
+      "locator": "Information Google collects"
     },
     {
       "id": "p261210-age-estimation",
-      "locator": "Information Google collects",
-      "web_source_line": 122
+      "locator": "Information Google collects"
     },
     {
       "id": "p261210-collection-technology",
-      "locator": "Information Google collects",
-      "web_source_line": 123
+      "locator": "Information Google collects"
     },
     {
       "id": "p261210-service-purpose",
-      "locator": "Why Google collects data",
-      "web_source_line": 136
+      "locator": "Why Google collects data"
     },
     {
       "id": "p261210-anonymize-improvement",
-      "locator": "Maintain & improve our services",
-      "web_source_line": 140
+      "locator": "Maintain & improve our services"
     },
     {
       "id": "p261210-cross-service",
-      "locator": "Provide personalized services",
-      "web_source_line": 150
+      "locator": "Provide personalized services"
     },
     {
       "id": "p261210-sensitive-ads",
-      "locator": "Provide personalized services",
-      "web_source_line": 152
+      "locator": "Provide personalized services"
     },
     {
       "id": "p261210-content-ads",
-      "locator": "Provide personalized services",
-      "web_source_line": 153
+      "locator": "Provide personalized services"
     },
     {
       "id": "p261210-advertiser-identification",
-      "locator": "Provide personalized services",
-      "web_source_line": 154
+      "locator": "Provide personalized services"
     },
     {
       "id": "p261210-ad-measurement",
-      "locator": "Measure performance",
-      "web_source_line": 161
+      "locator": "Measure performance"
     },
     {
       "id": "p261210-new-purpose-consent",
-      "locator": "Why Google collects data",
-      "web_source_line": 180
+      "locator": "Why Google collects data"
     },
     {
       "id": "p261210-activity-controls",
-      "locator": "Your privacy controls",
-      "web_source_line": 200
+      "locator": "Your privacy controls"
     },
     {
       "id": "p261210-export-delete",
-      "locator": "Exporting & deleting your information",
-      "web_source_line": 335
+      "locator": "Exporting & deleting your information"
     },
     {
       "id": "p261210-external-consent",
-      "locator": "With your consent",
-      "web_source_line": 298
+      "locator": "With your consent"
     },
     {
       "id": "p261210-managed-account",
-      "locator": "With domain administrators",
-      "web_source_line": 302
+      "locator": "With domain administrators"
     },
     {
       "id": "p261210-processor",
-      "locator": "For external processing",
-      "web_source_line": 310
+      "locator": "For external processing"
     },
     {
       "id": "p261210-legal-disclosure",
-      "locator": "For legal reasons",
-      "web_source_line": 314
+      "locator": "For legal reasons"
     },
     {
       "id": "p261210-partner-tracking",
-      "locator": "When Google shares your information",
-      "web_source_line": 319
+      "locator": "When Google shares your information"
     },
     {
       "id": "p261210-transaction-notice",
-      "locator": "When Google shares your information",
-      "web_source_line": 320
+      "locator": "When Google shares your information"
     },
     {
       "id": "p261210-security",
-      "locator": "Keeping your information secure",
-      "web_source_line": 327
+      "locator": "Keeping your information secure"
     },
     {
       "id": "p261210-retention",
-      "locator": "Retaining your information",
-      "web_source_line": 354
+      "locator": "Retaining your information"
     },
     {
       "id": "p261210-deletion-delay",
-      "locator": "Retaining your information",
-      "web_source_line": 359
+      "locator": "Retaining your information"
     },
     {
       "id": "p261210-international",
-      "locator": "Data transfers",
-      "web_source_line": 368
+      "locator": "Data transfers"
     },
     {
       "id": "p261210-ca-no-sale",
-      "locator": "U.S. state law requirements",
-      "web_source_line": 377
+      "locator": "U.S. state law requirements"
     },
     {
       "id": "p261210-ca-no-sharing",
-      "locator": "U.S. state law requirements",
-      "web_source_line": 377
+      "locator": "U.S. state law requirements"
     },
     {
       "id": "p261210-ca-sensitive",
-      "locator": "U.S. state law requirements",
-      "web_source_line": 380
+      "locator": "U.S. state law requirements"
     },
     {
       "id": "p261210-ca-rights",
-      "locator": "U.S. state law requirements",
-      "web_source_line": 379
+      "locator": "U.S. state law requirements"
     },
     {
       "id": "p261210-ca-anonymization",
-      "locator": "U.S. state law requirements",
-      "web_source_line": 378
+      "locator": "U.S. state law requirements"
     },
     {
       "id": "p261210-state-requests",
-      "locator": "U.S. state law requirements",
-      "web_source_line": 383
+      "locator": "U.S. state law requirements"
     },
     {
       "id": "p261210-policy-scope",
-      "locator": "When this policy applies",
-      "web_source_line": 426
+      "locator": "When this policy applies"
     },
     {
       "id": "p261210-policy-change",
-      "locator": "Changes to this policy",
-      "web_source_line": 433
+      "locator": "Changes to this policy"
     },
     {
       "id": "p261210-signed-in",
       "locator": "Information Google collects",
-      "web_source_line": 70,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         54,
         56
@@ -213,8 +172,7 @@
     {
       "id": "p261210-activity-view-control",
       "locator": "Your activity",
-      "web_source_line": 101,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         76,
         77
@@ -223,8 +181,7 @@
     {
       "id": "p261210-location-retention-settings",
       "locator": "Your location information",
-      "web_source_line": 117,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         86,
         86
@@ -233,8 +190,7 @@
     {
       "id": "p261210-location-history",
       "locator": "Your location information",
-      "web_source_line": 118,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         86,
         87
@@ -243,8 +199,7 @@
     {
       "id": "p261210-public-source",
       "locator": "Information Google collects",
-      "web_source_line": 120,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         87,
         87
@@ -253,8 +208,7 @@
     {
       "id": "p261210-personalization",
       "locator": "Provide personalized services",
-      "web_source_line": 149,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         99,
         100
@@ -263,8 +217,7 @@
     {
       "id": "p261210-ad-settings",
       "locator": "Provide personalized services",
-      "web_source_line": 151,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         100,
         100
@@ -273,8 +226,7 @@
     {
       "id": "p261210-communication-purpose",
       "locator": "Communicate with you",
-      "web_source_line": 167,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         108,
         108
@@ -283,8 +235,7 @@
     {
       "id": "p261210-protection-purpose",
       "locator": "Protect Google, our users, and the public",
-      "web_source_line": 172,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         110,
         110
@@ -293,8 +244,7 @@
     {
       "id": "p261210-automated-analysis",
       "locator": "Why Google collects data",
-      "web_source_line": 175,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         111,
         113
@@ -303,8 +253,7 @@
     {
       "id": "p261210-cross-device",
       "locator": "Why Google collects data",
-      "web_source_line": 177,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         111,
         113
@@ -313,8 +262,7 @@
     {
       "id": "p261210-profile-visibility",
       "locator": "Why Google collects data",
-      "web_source_line": 178,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         112,
         113
@@ -323,8 +271,7 @@
     {
       "id": "p261210-search-history",
       "locator": "Personalization and Activity Controls",
-      "web_source_line": 201,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         125,
         125
@@ -333,8 +280,7 @@
     {
       "id": "p261210-web-app-history",
       "locator": "Personalization and Activity Controls",
-      "web_source_line": 202,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         125,
         128
@@ -343,8 +289,7 @@
     {
       "id": "p261210-partner-history-toggle",
       "locator": "Personalization and Activity Controls",
-      "web_source_line": 203,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         125,
         128
@@ -353,8 +298,7 @@
     {
       "id": "p261210-ad-preferences",
       "locator": "Ad settings",
-      "web_source_line": 209,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         127,
         127
@@ -363,8 +307,7 @@
     {
       "id": "p261210-shared-endorsements",
       "locator": "Shared endorsements",
-      "web_source_line": 224,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         133,
         133
@@ -373,8 +316,7 @@
     {
       "id": "p261210-activity-deletion",
       "locator": "My Activity",
-      "web_source_line": 240,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         140,
         140
@@ -383,8 +325,7 @@
     {
       "id": "p261210-signed-out-controls",
       "locator": "Your privacy controls",
-      "web_source_line": 258,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         148,
         148
@@ -393,8 +334,7 @@
     {
       "id": "p261210-inactive-account",
       "locator": "Exporting, removing & deleting your information",
-      "web_source_line": 279,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         160,
         163
@@ -403,8 +343,7 @@
     {
       "id": "p261210-content-removal-request",
       "locator": "Exporting, removing & deleting your information",
-      "web_source_line": 281,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         160,
         163
@@ -413,8 +352,7 @@
     {
       "id": "p261210-public-sharing",
       "locator": "When you share your information",
-      "web_source_line": 292,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         168,
         168
@@ -423,8 +361,7 @@
     {
       "id": "p261210-external-sharing-limit",
       "locator": "When Google shares your information",
-      "web_source_line": 296,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         171,
         171
@@ -433,8 +370,7 @@
     {
       "id": "p261210-processor-audio",
       "locator": "For external processing",
-      "web_source_line": 311,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         183,
         183
@@ -443,8 +379,7 @@
     {
       "id": "p261210-nonidentifiable-disclosure",
       "locator": "When Google shares your information",
-      "web_source_line": 319,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         190,
         190
@@ -453,8 +388,7 @@
     {
       "id": "p261210-risk-notice",
       "locator": "Keeping your information secure",
-      "web_source_line": 326,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         194,
         195
@@ -463,8 +397,7 @@
     {
       "id": "p261210-retention-user-delete",
       "locator": "Retaining your information",
-      "web_source_line": 355,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         212,
         212
@@ -473,8 +406,7 @@
     {
       "id": "p261210-retention-auto-anonymize",
       "locator": "Retaining your information",
-      "web_source_line": 356,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         213,
         213
@@ -483,8 +415,7 @@
     {
       "id": "p261210-retention-account-lifetime",
       "locator": "Retaining your information",
-      "web_source_line": 357,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         214,
         214
@@ -493,8 +424,7 @@
     {
       "id": "p261210-retention-longer",
       "locator": "Retaining your information",
-      "web_source_line": 358,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         215,
         215
@@ -503,8 +433,7 @@
     {
       "id": "p261210-formal-complaints",
       "locator": "Data transfers",
-      "web_source_line": 369,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         222,
         222
@@ -513,8 +442,7 @@
     {
       "id": "p261210-state-optout",
       "locator": "U.S. state law requirements",
-      "web_source_line": 379,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         230,
         230
@@ -523,8 +451,7 @@
     {
       "id": "p261210-optional-biometric",
       "locator": "Categories of information we collect",
-      "web_source_line": 393,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         237,
         248
@@ -533,8 +460,7 @@
     {
       "id": "p261210-optional-health",
       "locator": "Categories of information we collect",
-      "web_source_line": 400,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         237,
         248
@@ -543,8 +469,7 @@
     {
       "id": "p261210-public-ai-training",
       "locator": "Business purposes for which information may be used or disclosed",
-      "web_source_line": 410,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         250,
         256
@@ -553,8 +478,7 @@
     {
       "id": "p261210-policy-archive",
       "locator": "Changes to this policy",
-      "web_source_line": 433,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         270,
         270
@@ -563,8 +487,7 @@
     {
       "id": "p261210-profile-controls",
       "locator": "About you",
-      "web_source_line": 216,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         129,
         132
@@ -573,8 +496,7 @@
     {
       "id": "p261210-partner-data-controls",
       "locator": "Sites and apps that use Google services",
-      "web_source_line": 231,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         135,
         137
@@ -583,8 +505,7 @@
     {
       "id": "p261210-dashboard",
       "locator": "Google Dashboard",
-      "web_source_line": 247,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         142,
         144
@@ -593,8 +514,7 @@
     {
       "id": "p261210-contact-controls",
       "locator": "Your personal information",
-      "web_source_line": 254,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         145,
         147
@@ -603,8 +523,7 @@
     {
       "id": "p261210-signedout-search",
       "locator": "Your privacy controls",
-      "web_source_line": 259,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         149,
         151
@@ -613,8 +532,7 @@
     {
       "id": "p261210-signedout-youtube",
       "locator": "Your privacy controls",
-      "web_source_line": 260,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         149,
         151
@@ -623,8 +541,7 @@
     {
       "id": "p261210-signedout-ads",
       "locator": "Your privacy controls",
-      "web_source_line": 261,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         149,
         151
@@ -633,8 +550,7 @@
     {
       "id": "p261210-cookie-controls",
       "locator": "Exporting, removing & deleting your information",
-      "web_source_line": 286,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         164,
         165
@@ -643,8 +559,7 @@
     {
       "id": "p261210-device-controls",
       "locator": "Exporting, removing & deleting your information",
-      "web_source_line": 287,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         164,
         165
@@ -653,8 +568,7 @@
     {
       "id": "p261210-sharing-attribution",
       "locator": "When you share your information",
-      "web_source_line": 293,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         168,
         169
@@ -663,8 +577,7 @@
     {
       "id": "p261210-thirdparty-access-review",
       "locator": "With your consent",
-      "web_source_line": 299,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         173,
         173
@@ -673,8 +586,7 @@
     {
       "id": "p261210-location-history-granularity",
       "locator": "Additional Context / Activity on Google Services",
-      "web_source_line": 529,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         280,
         473
@@ -683,8 +595,7 @@
     {
       "id": "p261210-incognito-partner-data",
       "locator": "Additional Context / activity on third-party sites and apps",
-      "web_source_line": 538,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         280,
         473
@@ -693,8 +604,7 @@
     {
       "id": "p261210-advertiser-aggregate-reports",
       "locator": "Additional Context / advertising and research services",
-      "web_source_line": 545,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         280,
         473
@@ -703,8 +613,7 @@
     {
       "id": "p261210-abuse-response",
       "locator": "Additional Context / detect abuse",
-      "web_source_line": 559,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         280,
         473
@@ -713,8 +622,7 @@
     {
       "id": "p261210-state-id-verification",
       "locator": "Categories of information we collect",
-      "web_source_line": 389,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         237,
         248
@@ -724,8 +632,7 @@
     {
       "id": "p261210-state-demographics",
       "locator": "Categories of information we collect",
-      "web_source_line": 390,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         237,
         248
@@ -735,8 +642,7 @@
     {
       "id": "p261210-state-precise-location",
       "locator": "Categories of information we collect",
-      "web_source_line": 396,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         237,
         248
@@ -746,8 +652,7 @@
     {
       "id": "p261210-state-employment",
       "locator": "Categories of information we collect",
-      "web_source_line": 401,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         237,
         248
@@ -757,8 +662,7 @@
     {
       "id": "p261210-state-inferences",
       "locator": "Categories of information we collect",
-      "web_source_line": 404,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         237,
         248
@@ -768,8 +672,7 @@
     {
       "id": "p261210-state-ad-purpose",
       "locator": "Business purposes for which information may be used or disclosed",
-      "web_source_line": 412,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         250,
         256
@@ -779,8 +682,7 @@
     {
       "id": "p261210-policy-periodic-review",
       "locator": "Compliance & cooperation with regulators",
-      "web_source_line": 365,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         218,
         220
@@ -790,8 +692,7 @@
     {
       "id": "p261210-policy-significant-email",
       "locator": "Changes to this policy",
-      "web_source_line": 433,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         270,
         270
@@ -801,8 +702,7 @@
     {
       "id": "p261210-def-affiliate",
       "locator": "Key terms / Affiliates",
-      "web_source_line": 467,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         275,
         335
@@ -812,8 +712,7 @@
     {
       "id": "p261210-def-algorithm",
       "locator": "Key terms / Algorithm",
-      "web_source_line": 471,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         275,
         335
@@ -823,8 +722,7 @@
     {
       "id": "p261210-def-cache",
       "locator": "Key terms / Application data cache",
-      "web_source_line": 474,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         275,
         335
@@ -834,8 +732,7 @@
     {
       "id": "p261210-def-web-storage",
       "locator": "Key terms / Browser web storage",
-      "web_source_line": 477,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         275,
         335
@@ -845,8 +742,7 @@
     {
       "id": "p261210-def-cookie",
       "locator": "Key terms / Cookies",
-      "web_source_line": 479,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         275,
         335
@@ -856,8 +752,7 @@
     {
       "id": "p261210-def-device",
       "locator": "Key terms / Device",
-      "web_source_line": 483,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         275,
         335
@@ -867,8 +762,7 @@
     {
       "id": "p261210-def-ip",
       "locator": "Key terms / IP address",
-      "web_source_line": 489,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         275,
         335
@@ -878,8 +772,7 @@
     {
       "id": "p261210-def-nonidentifiable",
       "locator": "Key terms / Non-personally identifiable information",
-      "web_source_line": 492,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         275,
         335
@@ -889,8 +782,7 @@
     {
       "id": "p261210-def-personal",
       "locator": "Key terms / Personal information",
-      "web_source_line": 496,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         275,
         335
@@ -900,8 +792,7 @@
     {
       "id": "p261210-def-pixel",
       "locator": "Key terms / Pixel tag",
-      "web_source_line": 499,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         275,
         335
@@ -911,8 +802,7 @@
     {
       "id": "p261210-def-referrer",
       "locator": "Key terms / Referrer URL",
-      "web_source_line": 503,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         275,
         335
@@ -922,8 +812,7 @@
     {
       "id": "p261210-def-sensitive",
       "locator": "Key terms / Sensitive personal information",
-      "web_source_line": 506,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         275,
         335
@@ -933,8 +822,7 @@
     {
       "id": "p261210-def-server-log",
       "locator": "Key terms / Server logs",
-      "web_source_line": 509,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         275,
         335
@@ -944,8 +832,7 @@
     {
       "id": "p261210-def-identifier",
       "locator": "Key terms / Unique identifiers",
-      "web_source_line": 523,
-      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_ordinal_range": [
         275,
         335
@@ -954,5 +841,10 @@
     }
   ],
   "historical_source_id": "google-us-privacy",
-  "historical_comparison": "unavailable_this_iteration"
+  "historical_comparison": "unavailable_this_iteration",
+  "review_provenance": {
+    "status": "prior_rendered_review_not_independently_substantiated",
+    "correction": "docs/SOURCE-PROVENANCE-CORRECTION-20261211.md",
+    "qualification": "Keep verified capture hashes and lexical candidate links; source interpretation and ordinal-only context roles remain provisional."
+  }
 }

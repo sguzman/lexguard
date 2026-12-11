@@ -9,7 +9,6 @@
     {
       "id": "privacy-version-date",
       "section": "Effective date",
-      "comparison_line": 28,
       "classification": "version_change",
       "note": "Effective date moved from November 30 to December 10.",
       "provenance_status": "current_marker_verified_archive_marker_pending"
@@ -17,10 +16,6 @@
     {
       "id": "privacy-request-review",
       "section": "Additional Context / legal process",
-      "comparison_line_range": [
-        485,
-        487
-      ],
       "classification": "explicit_statement_removed_and_link_replaced",
       "note": "Earlier specific representation of reviewing every request and challenging overly broad or procedurally defective requests removed; new pointer to disclosure policies. Actual practice not established.",
       "provenance_status": "unverified_comparison_hypothesis"
@@ -28,10 +23,6 @@
     {
       "id": "privacy-users-context",
       "section": "Additional Context / our users",
-      "comparison_line_range": [
-        497,
-        499
-      ],
       "classification": "linked_explanatory_context_review",
       "note": "Lumen example appears in linked context; verify against old standalone version before classifying as substantive addition.",
       "provenance_status": "unverified_comparison_hypothesis"
@@ -39,10 +30,6 @@
     {
       "id": "privacy-violations-context",
       "section": "Additional Context / violations",
-      "comparison_line_range": [
-        624,
-        626
-      ],
       "classification": "linked_explanatory_context_review",
       "note": "Illegal-activity example linked from enforcement purpose; verify old standalone version before classification.",
       "provenance_status": "unverified_comparison_hypothesis"
@@ -50,7 +37,6 @@
     {
       "id": "privacy-health-notice",
       "section": "Related privacy practices",
-      "comparison_line": 352,
       "classification": "dependency_review",
       "note": "Consumer Health Privacy Notice listed; compare standalone versions before asserting new addition.",
       "provenance_status": "unverified_comparison_hypothesis"
@@ -64,5 +50,10 @@
     "comparison_reopened": false,
     "note": "Earlier observations remain provisional; no full diff claim."
   },
-  "qualification": "Earlier rendered comparison observations and line locators are provisional and not independently verified. Do not use as factual version changes until supported by the two independently retrieved pinned snapshots. The current marker and archive retrieval are verified separately."
+  "qualification": "Comparison hypotheses remain unverified. Current version marker verified; archive retrieval verified previously, archive version marker and exact diff pending.",
+  "review_provenance": {
+    "status": "prior_rendered_review_not_independently_substantiated",
+    "correction": "docs/SOURCE-PROVENANCE-CORRECTION-20261211.md",
+    "qualification": "Keep verified capture hashes and lexical candidate links; source interpretation and ordinal-only context roles remain provisional."
+  }
 }

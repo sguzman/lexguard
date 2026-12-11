@@ -5,7 +5,7 @@
   "effective_date": "2026-02-11",
   "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
   "alignment_evidence": "data/google/paid-general-alignment-evidence-v2.json",
-  "review_status": "candidate_evidence_and_first_pass_block_dispositions_not_independent_or_exhaustive",
+  "review_status": "verified_primary_candidate_links_and_provisional_context_roles_semantics_unverified",
   "records": [
     {
       "id": "paid-contract",
@@ -1536,10 +1536,9 @@
         "status": "unreviewed"
       },
       "role": "title",
-      "source_line": 7,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -1552,10 +1551,9 @@
         "status": "unreviewed"
       },
       "role": "version_metadata",
-      "source_line": 9,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -1568,10 +1566,9 @@
         "status": "unreviewed"
       },
       "role": "locale_metadata",
-      "source_line": 10,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -1584,7 +1581,6 @@
         "status": "unreviewed"
       },
       "role": "reading_guidance",
-      "source_line": 12,
       "primary_ids": [],
       "additional_refs": [],
       "note": "Cross-reference to applicable addenda; no independent operative norm inferred."
@@ -1600,10 +1596,9 @@
         "status": "unreviewed"
       },
       "role": "navigation",
-      "source_line": 14,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -1616,10 +1611,9 @@
         "status": "unreviewed"
       },
       "role": "navigation",
-      "source_line": 16,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -1632,10 +1626,9 @@
         "status": "unreviewed"
       },
       "role": "navigation",
-      "source_line": 18,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -1648,10 +1641,9 @@
         "status": "unreviewed"
       },
       "role": "navigation",
-      "source_line": 20,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -1664,10 +1656,9 @@
         "status": "unreviewed"
       },
       "role": "navigation",
-      "source_line": 21,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -1680,10 +1671,9 @@
         "status": "unreviewed"
       },
       "role": "title",
-      "source_line": 23,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -1696,10 +1686,9 @@
         "status": "unreviewed"
       },
       "role": "title",
-      "source_line": 25,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -1712,10 +1701,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 26,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -1728,7 +1716,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-service-definition"
       ],
@@ -1746,10 +1733,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 29,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -1762,7 +1748,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-provider"
       ],
@@ -1785,7 +1770,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-affiliates"
       ],
@@ -1803,10 +1787,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 34,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -1819,7 +1802,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-incorporation"
       ],
@@ -1850,7 +1832,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-contract",
         "paid-accept"
@@ -1869,10 +1850,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 38,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -1885,10 +1865,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 40,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -1901,7 +1880,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-age"
       ],
@@ -1919,10 +1897,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 43,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -1935,7 +1912,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-device"
       ],
@@ -1953,10 +1929,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 46,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -1969,7 +1944,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-geo",
         "paid-geo-misrep"
@@ -1988,10 +1962,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 49,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2004,7 +1977,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-platform"
       ],
@@ -2022,10 +1994,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 52,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2038,7 +2009,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-virtual",
         "paid-virtual-account",
@@ -2060,10 +2030,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 56,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2076,7 +2045,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-privacy"
       ],
@@ -2094,10 +2062,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 60,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2110,10 +2077,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 61,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2126,7 +2092,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-payment",
         "paid-third-party",
@@ -2167,7 +2132,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-renewal",
         "paid-bank-dispute",
@@ -2196,7 +2160,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-revoke-payment",
         "paid-payment-change"
@@ -2228,10 +2191,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 70,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2244,7 +2206,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-trial"
       ],
@@ -2262,10 +2223,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 72,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2278,7 +2238,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-discount"
       ],
@@ -2296,10 +2255,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 75,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2312,7 +2270,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-preorder-charge",
         "paid-preorder-cancel",
@@ -2332,10 +2289,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 77,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2348,7 +2304,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-tax"
       ],
@@ -2366,10 +2321,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 81,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2382,10 +2336,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 82,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2398,7 +2351,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-cancel",
         "paid-cancel-no-refund"
@@ -2430,10 +2382,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 85,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2446,7 +2397,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-refund",
         "paid-defect",
@@ -2466,10 +2416,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 88,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2482,7 +2431,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-extra-refunds"
       ],
@@ -2513,10 +2461,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 91,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2529,7 +2476,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-license",
         "paid-public-presentation"
@@ -2548,10 +2494,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 94,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2564,7 +2509,6 @@
         "status": "unreviewed"
       },
       "role": "shared_scope",
-      "source_line": 96,
       "primary_ids": [],
       "additional_refs": [
         {
@@ -2605,7 +2549,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-illegal"
       ],
@@ -2623,7 +2566,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-password-share"
       ],
@@ -2641,7 +2583,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-copy-resale"
       ],
@@ -2659,7 +2600,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-security"
       ],
@@ -2677,7 +2617,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-access-method"
       ],
@@ -2695,7 +2634,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-label"
       ],
@@ -2713,10 +2651,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 103,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2729,10 +2666,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 105,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2745,7 +2681,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-service-change"
       ],
@@ -2763,10 +2698,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 108,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2779,7 +2713,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-availability"
       ],
@@ -2810,7 +2743,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-rental-remedy"
       ],
@@ -2828,7 +2760,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-purchase-remedy",
         "paid-late-remedy"
@@ -2847,10 +2778,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 113,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2863,7 +2793,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-price",
         "paid-price-reduction",
@@ -2883,10 +2812,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 116,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2899,7 +2827,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-amend",
         "paid-reject",
@@ -2921,10 +2848,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 120,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -2937,7 +2863,6 @@
         "status": "unreviewed"
       },
       "role": "subsection_heading",
-      "source_line": 122,
       "primary_ids": [],
       "additional_refs": [
         {
@@ -2962,7 +2887,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-marketing",
         "paid-marketing-optout"
@@ -2981,7 +2905,6 @@
         "status": "unreviewed"
       },
       "role": "subsection_heading",
-      "source_line": 125,
       "primary_ids": [],
       "additional_refs": [
         {
@@ -3018,7 +2941,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-electronic",
         "paid-required-electronic",
@@ -3040,10 +2962,9 @@
         "status": "unreviewed"
       },
       "role": "section_heading",
-      "source_line": 129,
       "primary_ids": [],
       "additional_refs": [],
-      "note": "Reviewed against rendered heading sequence; not byte-equated."
+      "note": "Provisional interpretation or structural classification; independent source review not established."
     },
     {
       "block": {
@@ -3056,7 +2977,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-report-content"
       ],
@@ -3074,7 +2994,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-support"
       ],
@@ -3092,7 +3011,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-password-security"
       ],
@@ -3110,7 +3028,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-entity"
       ],
@@ -3133,7 +3050,6 @@
         "status": "unreviewed"
       },
       "role": "modeled_text_candidate",
-      "source_line": null,
       "primary_ids": [
         "paid-priority",
         "paid-incorporated-law"
@@ -3179,5 +3095,10 @@
       "issue": "Required Communications is a defined category; modeled in context but no separate definition.",
       "action": "consider explicit definition"
     }
-  ]
+  ],
+  "review_provenance": {
+    "status": "prior_rendered_review_not_independently_substantiated",
+    "correction": "docs/SOURCE-PROVENANCE-CORRECTION-20261211.md",
+    "qualification": "Keep verified capture hashes and lexical candidate links; source interpretation and ordinal-only context roles remain provisional."
+  }
 }

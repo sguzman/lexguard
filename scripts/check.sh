@@ -35,4 +35,5 @@ bash scripts/check-privacy-20261210-triage.sh
 bash -n scripts/compare-privacy-blocks.sh
 bash -n scripts/probe-privacy-version-diff.sh
 bash -n scripts/probe-virtual-items-dependency.sh
+bash scripts/test-compare-privacy-blocks.sh
 lake build
