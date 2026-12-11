@@ -827,6 +827,191 @@
           ],
           "min": 280,
           "max": 473
+        },
+        {
+          "id": "p261210-state-id-verification",
+          "all": [
+            "valid id",
+            "verify your identity"
+          ],
+          "min": 237,
+          "max": 248
+        },
+        {
+          "id": "p261210-state-demographics",
+          "all": [
+            "demographic information",
+            "creator demographics"
+          ],
+          "min": 237,
+          "max": 248
+        },
+        {
+          "id": "p261210-state-precise-location",
+          "all": [
+            "precise location data"
+          ],
+          "min": 237,
+          "max": 248
+        },
+        {
+          "id": "p261210-state-employment",
+          "all": [
+            "employment",
+            "education information"
+          ],
+          "min": 237,
+          "max": 248
+        },
+        {
+          "id": "p261210-state-inferences",
+          "all": [
+            "inferences drawn"
+          ],
+          "min": 237,
+          "max": 248
+        },
+        {
+          "id": "p261210-state-ad-purpose",
+          "all": [
+            "advertising",
+            "online identifiers"
+          ],
+          "min": 250,
+          "max": 256
+        },
+        {
+          "id": "p261210-policy-periodic-review",
+          "all": [
+            "regularly review",
+            "comply with it"
+          ],
+          "min": 218,
+          "max": 220
+        },
+        {
+          "id": "p261210-policy-significant-email",
+          "all": [
+            "email notification"
+          ],
+          "min": 270,
+          "max": 270
+        },
+        {
+          "id": "p261210-def-affiliate",
+          "all": [
+            "entity that belongs"
+          ],
+          "min": 275,
+          "max": 335
+        },
+        {
+          "id": "p261210-def-algorithm",
+          "all": [
+            "problem-solving operations"
+          ],
+          "min": 275,
+          "max": 335
+        },
+        {
+          "id": "p261210-def-cache",
+          "all": [
+            "data repository"
+          ],
+          "min": 275,
+          "max": 335
+        },
+        {
+          "id": "p261210-def-web-storage",
+          "all": [
+            "across sessions"
+          ],
+          "min": 275,
+          "max": 335
+        },
+        {
+          "id": "p261210-def-cookie",
+          "all": [
+            "string of characters",
+            "recognize"
+          ],
+          "min": 275,
+          "max": 335
+        },
+        {
+          "id": "p261210-def-device",
+          "all": [
+            "computer",
+            "access google services"
+          ],
+          "min": 275,
+          "max": 335
+        },
+        {
+          "id": "p261210-def-ip",
+          "all": [
+            "geographic blocks"
+          ],
+          "min": 275,
+          "max": 335
+        },
+        {
+          "id": "p261210-def-nonidentifiable",
+          "all": [
+            "individually-identifiable user"
+          ],
+          "min": 275,
+          "max": 335
+        },
+        {
+          "id": "p261210-def-personal",
+          "all": [
+            "reasonably linked"
+          ],
+          "min": 275,
+          "max": 335
+        },
+        {
+          "id": "p261210-def-pixel",
+          "all": [
+            "pixel tag",
+            "email"
+          ],
+          "min": 275,
+          "max": 335
+        },
+        {
+          "id": "p261210-def-referrer",
+          "all": [
+            "last webpage"
+          ],
+          "min": 275,
+          "max": 335
+        },
+        {
+          "id": "p261210-def-sensitive",
+          "all": [
+            "confidential medical facts"
+          ],
+          "min": 275,
+          "max": 335
+        },
+        {
+          "id": "p261210-def-server-log",
+          "all": [
+            "server logs",
+            "browser language"
+          ],
+          "min": 275,
+          "max": 335
+        },
+        {
+          "id": "p261210-def-identifier",
+          "all": [
+            "whether they can be reset"
+          ],
+          "min": 275,
+          "max": 335
         }
       ]
     },

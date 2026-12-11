@@ -7,6 +7,11 @@ def entry (id locator action : String) (conditions : List String) : ClauseEntry 
   let ref : ClauseRef := { documentId := "google-us-privacy-20261210", versionId := "2026-12-10-us", clauseId := id, sourceUrl := "https://policies.google.com/privacy?hl=en-US", locator := locator }
   { source := ref, status := .unresolved, norms := [{ source := ref, kind := .representation, actor := "Google", action := action, conditions := conditions }] }
 
+-- Policy glossary definitions are not statutory definitions.
+def definitionEntry (id locator action : String) (conditions : List String) : ClauseEntry :=
+  let base := entry id locator action conditions
+  { base with norms := base.norms.map (fun norm => { norm with kind := .definition }) }
+
 def corpus : List ClauseEntry :=
   [ entry "p261210-account-input" "Things you create or provide to us" "Collect user-supplied identifiers and optional contact and payment details" ["Information provided"]
   , entry "p261210-received-content" "Things you create or provide to us" "Collect content created, uploaded or received in services" []
@@ -97,7 +102,29 @@ def corpus : List ClauseEntry :=
   , entry "p261210-location-history-granularity" "Additional Context / Activity on Google Services" "Describe stored activity-history location granularity as at least three square kilometers or expanded to represent at least one thousand people" ["Location information saved in covered activity history"]
   , entry "p261210-incognito-partner-data" "Additional Context / activity on third-party sites and apps" "Describe data sharing by integrated third-party services regardless of browser mode" []
   , entry "p261210-advertiser-aggregate-reports" "Additional Context / advertising and research services" "Describe advertiser reporting in the stated partner-service context as aggregated without identifying individuals" []
-  , entry "p261210-abuse-response" "Additional Context / detect abuse" "Describe possible account disablement, other response or reporting to authorities after detection of policy-violating abuse" [] ]
+  , entry "p261210-abuse-response" "Additional Context / detect abuse" "Describe possible account disablement, other response or reporting to authorities after detection of policy-violating abuse" []
+  , entry "p261210-state-id-verification" "Categories of information we collect" "Optional identity-document submission may be used to verify eligibility for additional product features" ["Optional feature used"]
+  , entry "p261210-state-demographics" "Categories of information we collect" "Collect demographic data and additional volunteered characteristics through optional product features" []
+  , entry "p261210-state-precise-location" "Categories of information we collect" "Collection may include precise location depending on device and account settings" []
+  , entry "p261210-state-employment" "Categories of information we collect" "Collect work and education information supplied by users or maintained through their organization" []
+  , entry "p261210-state-inferences" "Categories of information we collect" "Derive inferred characteristics such as advertising interests from collected categories" []
+  , entry "p261210-state-ad-purpose" "Business purposes for which information may be used or disclosed" "Process identifiers, browsing and search behavior, location and advertising interactions to provide advertising" []
+  , entry "p261210-policy-periodic-review" "Compliance & cooperation with regulators" "Regularly review the policy and check that processing complies with it" []
+  , entry "p261210-policy-significant-email" "Changes to this policy" "Significant revisions receive prominent notice, including email for certain services" []
+  , definitionEntry "p261210-def-affiliate" "Key terms / Affiliates" "Entity belonging to the Google corporate group" []
+  , definitionEntry "p261210-def-algorithm" "Key terms / Algorithm" "Computational procedure for solving problems" []
+  , definitionEntry "p261210-def-cache" "Key terms / Application data cache" "On-device data repository supporting application operation and performance" []
+  , definitionEntry "p261210-def-web-storage" "Key terms / Browser web storage" "Browser-based website storage that can persist across sessions" []
+  , definitionEntry "p261210-def-cookie" "Key terms / Cookies" "Small browser-recognition file that can retain preferences and other data" []
+  , definitionEntry "p261210-def-device" "Key terms / Device" "Computer capable of accessing Google services" []
+  , definitionEntry "p261210-def-ip" "Key terms / IP address" "Internet protocol number assigned to a connected device, often geographically informative" []
+  , definitionEntry "p261210-def-nonidentifiable" "Key terms / Non-personally identifiable information" "Recorded user data no longer referencing an identifiable individual" []
+  , definitionEntry "p261210-def-personal" "Key terms / Personal information" "Identifying information supplied by users or data Google can reasonably associate with it" []
+  , definitionEntry "p261210-def-pixel" "Key terms / Pixel tag" "Web or email technology for measuring interactions" []
+  , definitionEntry "p261210-def-referrer" "Key terms / Referrer URL" "Browser-transmitted address of the previously visited page" []
+  , definitionEntry "p261210-def-sensitive" "Key terms / Sensitive personal information" "Policy category encompassing specified intimate or confidential personal characteristics" []
+  , definitionEntry "p261210-def-server-log" "Key terms / Server logs" "Automatically recorded request metadata, potentially including network, browser and cookie identifiers" []
+  , definitionEntry "p261210-def-identifier" "Key terms / Unique identifiers" "Character sequence identifying a browser, application or device with variable persistence and reset properties" [] ]
 
-example : corpus.length = 90 := by decide
+example : corpus.length = 112 := by decide
 end Lexguard.Google.Privacy20261210

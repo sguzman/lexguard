@@ -4,9 +4,9 @@ cd "$(dirname "$0")/.."
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 reg=data/google/general-expansion-anchors-v1.json
-for spec in 'google-us-tos:TermsExpansion20260730:general-terms-expansion-v1:82' 'google-us-privacy-20261210:Privacy20261210:privacy-20261210-initial-review:90'; do
+for spec in 'google-us-tos:TermsExpansion20260730:general-terms-expansion-v1:82' 'google-us-privacy-20261210:Privacy20261210:privacy-20261210-initial-review:112'; do
   IFS=: read -r id module review count <<< "$spec"
-  sed -nE 's/^[[:space:]]*[\[,]?[[:space:]]*(Content20260730\.)?entry "([^"]+)".*$/\2/p' "Lexguard/Google/$module.lean" | LC_ALL=C sort > "$tmp/model"
+  sed -nE 's/^[[:space:]]*[\[,]?[[:space:]]*((Content20260730\.)?entry|definitionEntry) "([^"]+)".*$/\3/p' "Lexguard/Google/$module.lean" | LC_ALL=C sort > "$tmp/model"
   jq -r --arg id "$id" '.sources[]|select(.source==$id)|.rules[].id' "$reg" | LC_ALL=C sort > "$tmp/anchors"
   jq -r '.records[].id' "data/google/$review.json" | LC_ALL=C sort > "$tmp/review"
   cmp "$tmp/model" "$tmp/anchors"

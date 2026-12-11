@@ -7,9 +7,9 @@
   "stats": {
     "heading_candidate": 119,
     "possible_navigation": 34,
-    "unresolved": 231,
+    "unresolved": 232,
     "prior_candidate_link": 47,
-    "pending_ordinal_candidate": 40
+    "pending_ordinal_candidate": 39
   },
   "records": [
     {
@@ -2056,7 +2056,7 @@
         "status": "unreviewed"
       },
       "region": "main_notice_candidate",
-      "disposition": "pending_ordinal_candidate",
+      "disposition": "unresolved",
       "prior_refs": [],
       "pending_rules": []
     },

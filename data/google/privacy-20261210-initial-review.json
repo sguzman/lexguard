@@ -709,6 +709,248 @@
         280,
         473
       ]
+    },
+    {
+      "id": "p261210-state-id-verification",
+      "locator": "Categories of information we collect",
+      "web_source_line": 389,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        237,
+        248
+      ],
+      "kind": "representation"
+    },
+    {
+      "id": "p261210-state-demographics",
+      "locator": "Categories of information we collect",
+      "web_source_line": 390,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        237,
+        248
+      ],
+      "kind": "representation"
+    },
+    {
+      "id": "p261210-state-precise-location",
+      "locator": "Categories of information we collect",
+      "web_source_line": 396,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        237,
+        248
+      ],
+      "kind": "representation"
+    },
+    {
+      "id": "p261210-state-employment",
+      "locator": "Categories of information we collect",
+      "web_source_line": 401,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        237,
+        248
+      ],
+      "kind": "representation"
+    },
+    {
+      "id": "p261210-state-inferences",
+      "locator": "Categories of information we collect",
+      "web_source_line": 404,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        237,
+        248
+      ],
+      "kind": "representation"
+    },
+    {
+      "id": "p261210-state-ad-purpose",
+      "locator": "Business purposes for which information may be used or disclosed",
+      "web_source_line": 412,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        250,
+        256
+      ],
+      "kind": "representation"
+    },
+    {
+      "id": "p261210-policy-periodic-review",
+      "locator": "Compliance & cooperation with regulators",
+      "web_source_line": 365,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        218,
+        220
+      ],
+      "kind": "representation"
+    },
+    {
+      "id": "p261210-policy-significant-email",
+      "locator": "Changes to this policy",
+      "web_source_line": 433,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        270,
+        270
+      ],
+      "kind": "representation"
+    },
+    {
+      "id": "p261210-def-affiliate",
+      "locator": "Key terms / Affiliates",
+      "web_source_line": 467,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        275,
+        335
+      ],
+      "kind": "definition"
+    },
+    {
+      "id": "p261210-def-algorithm",
+      "locator": "Key terms / Algorithm",
+      "web_source_line": 471,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        275,
+        335
+      ],
+      "kind": "definition"
+    },
+    {
+      "id": "p261210-def-cache",
+      "locator": "Key terms / Application data cache",
+      "web_source_line": 474,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        275,
+        335
+      ],
+      "kind": "definition"
+    },
+    {
+      "id": "p261210-def-web-storage",
+      "locator": "Key terms / Browser web storage",
+      "web_source_line": 477,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        275,
+        335
+      ],
+      "kind": "definition"
+    },
+    {
+      "id": "p261210-def-cookie",
+      "locator": "Key terms / Cookies",
+      "web_source_line": 479,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        275,
+        335
+      ],
+      "kind": "definition"
+    },
+    {
+      "id": "p261210-def-device",
+      "locator": "Key terms / Device",
+      "web_source_line": 483,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        275,
+        335
+      ],
+      "kind": "definition"
+    },
+    {
+      "id": "p261210-def-ip",
+      "locator": "Key terms / IP address",
+      "web_source_line": 489,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        275,
+        335
+      ],
+      "kind": "definition"
+    },
+    {
+      "id": "p261210-def-nonidentifiable",
+      "locator": "Key terms / Non-personally identifiable information",
+      "web_source_line": 492,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        275,
+        335
+      ],
+      "kind": "definition"
+    },
+    {
+      "id": "p261210-def-personal",
+      "locator": "Key terms / Personal information",
+      "web_source_line": 496,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        275,
+        335
+      ],
+      "kind": "definition"
+    },
+    {
+      "id": "p261210-def-pixel",
+      "locator": "Key terms / Pixel tag",
+      "web_source_line": 499,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        275,
+        335
+      ],
+      "kind": "definition"
+    },
+    {
+      "id": "p261210-def-referrer",
+      "locator": "Key terms / Referrer URL",
+      "web_source_line": 503,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        275,
+        335
+      ],
+      "kind": "definition"
+    },
+    {
+      "id": "p261210-def-sensitive",
+      "locator": "Key terms / Sensitive personal information",
+      "web_source_line": 506,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        275,
+        335
+      ],
+      "kind": "definition"
+    },
+    {
+      "id": "p261210-def-server-log",
+      "locator": "Key terms / Server logs",
+      "web_source_line": 509,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        275,
+        335
+      ],
+      "kind": "definition"
+    },
+    {
+      "id": "p261210-def-identifier",
+      "locator": "Key terms / Unique identifiers",
+      "web_source_line": 523,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        275,
+        335
+      ],
+      "kind": "definition"
     }
   ],
   "historical_source_id": "google-us-privacy",
