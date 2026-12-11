@@ -21,7 +21,7 @@ def corpus : List ClauseEntry :=
   , entry "paid-platform" "2.4" .effect "User"
       "Paid-service terms govern access even via another Google product"
   , scopedEntry "paid-virtual" "2.5" .effect "User"
-      "Limited nontransferable item license becomes invalid on account loss" ["Account deleted or terminated"] ["New account does not restore items"]
+      "Limited nontransferable item license becomes invalid on account loss and is not restored by creating another account" ["Account deleted or terminated"] []
   , entry "paid-payment" "3.1" .duty "User"
       "Pay agreed price and applicable charges"
   , scopedEntry "paid-renewal" "3.1" .effect "Google"
@@ -85,7 +85,7 @@ def corpus : List ClauseEntry :=
   , entry "paid-instrument" "3.1" .duty "User"
       "Have accepted valid instrument for purchase or free offer"
   , scopedEntry "paid-recurring-auth" "3.1" .effect "Google"
-      "Authorization to debit designated instrument for recurring scheduled charges" ["Electronic cash payment"] ["Amount may vary with sales tax"]
+      "Authorization to debit designated instrument for scheduled recurring charges, with amounts potentially varying by sales tax" ["Electronic cash payment"] []
   , scopedEntry "paid-fallback" "3.1" .permission "Google or service provider"
       "Collect payment and related failed-payment fees using designated or other saved instrument" ["Designated payment unsuccessful"] []
   , scopedEntry "paid-payment-notice" "3.1" .duty "Google"
@@ -93,7 +93,7 @@ def corpus : List ClauseEntry :=
   , scopedEntry "paid-payment-suspend" "3.1" .power "Google"
       "Cancel or suspend access" ["Instrument not updated within reasonable time after notice"] []
   , scopedEntry "paid-payment-change" "3.1" .right "User"
-      "Change designated instrument to accepted alternative at any time" [] ["For upcoming payment designate at least one day before scheduled billing"]
+      "Change to an accepted instrument at any time; designation at least one day before billing is necessary to use it for the upcoming payment" [] []
   , scopedEntry "paid-trial" "3.2" .effect "User"
       "Trial converts to charged recurring subscription" ["Subscription includes trial", "Trial expired without cancellation"] []
   , scopedEntry "paid-discount" "3.3" .duty "Google"
@@ -177,7 +177,7 @@ def corpus : List ClauseEntry :=
   , scopedEntry "paid-reserved-ip" "5" .effect "Google and licensors"
       "Retain rights, title and interests not expressly licensed to user" [] []
   , scopedEntry "paid-price-power" "7.3" .power "Google"
-      "Change paid-service prices" [] ["Recurring price notice and cancellation provisions apply where relevant"]
+      "Change paid-service prices, subject to separate recurring-price notice and cancellation provisions" [] []
   , scopedEntry "paid-required-definition" "8.2" .definition "Required Communications"
       "Materials and communications that applicable law requires provider to furnish in writing" [] [] ]
 

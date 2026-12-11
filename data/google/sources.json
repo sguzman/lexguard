@@ -240,6 +240,18 @@
       "official_comparison_url": "https://policies.google.com/privacy/archive/20261130-20261210?hl=en-US",
       "expected_version_marker": "Effective December 10, 2026",
       "capture_evidence": "data/google/general-source-capture-20261210-v2.json"
+    },
+    {
+      "id": "youtube-virtual-items-viewers",
+      "url": "https://support.google.com/youtube/answer/15333704",
+      "kind": "incorporated_policy",
+      "locale": "en",
+      "observed_on": "2026-12-11",
+      "version_date": null,
+      "status": "direct_rendered_link_and_target_observed_capture_pending",
+      "parent_source_id": "youtube-paid-us",
+      "parent_clause": "paid-virtual-policy",
+      "notes": "English Android variant rendered; US listed for gifts and hype. Device variants, effective date and capture hash remain unverified."
     }
   ],
   "upstream": [

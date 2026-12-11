@@ -37,4 +37,5 @@ bash -n scripts/probe-privacy-version-diff.sh
 bash -n scripts/probe-virtual-items-dependency.sh
 bash scripts/test-compare-privacy-blocks.sh
 bash scripts/check-privacy-direct-spot-check.sh
+bash -n scripts/probe-virtual-items-target.sh
 lake build

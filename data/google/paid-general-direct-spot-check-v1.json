@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "observed_on": "2026-12-11",
+  "scope": "Four directly checked qualification refinements; independent validation pending",
+  "alignment_evidence": "data/google/paid-general-alignment-evidence-v3.json",
+  "records": [
+    {
+      "id": "paid-virtual",
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "rendered_line_range": [
+        53,
+        55
+      ],
+      "primary_candidate": {
+        "id": "block-30-c125b618755bd8c1ef5b8c8687d477ed420f83b2b0f5f5c75a37911bc38f729b",
+        "tag": "p",
+        "ordinal": 30,
+        "sha256": "c125b618755bd8c1ef5b8c8687d477ed420f83b2b0f5f5c75a37911bc38f729b",
+        "start_byte": 4574,
+        "end_byte_exclusive": 5698,
+        "status": "unreviewed"
+      },
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "disposition": "refined_qualification_not_exception",
+      "status": "direct_rendered_spot_check_not_independent_or_byte_equated"
+    },
+    {
+      "id": "paid-recurring-auth",
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "rendered_line_range": [
+        65,
+        65
+      ],
+      "primary_candidate": {
+        "id": "block-36-f6d22b2ed21adacd39657a2ad815f2c1192d83fcbe78b3f25eecdadb707b71aa",
+        "tag": "p",
+        "ordinal": 36,
+        "sha256": "f6d22b2ed21adacd39657a2ad815f2c1192d83fcbe78b3f25eecdadb707b71aa",
+        "start_byte": 6884,
+        "end_byte_exclusive": 8589,
+        "status": "unreviewed"
+      },
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "disposition": "refined_qualification_not_exception",
+      "status": "direct_rendered_spot_check_not_independent_or_byte_equated"
+    },
+    {
+      "id": "paid-payment-change",
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "rendered_line_range": [
+        68,
+        68
+      ],
+      "primary_candidate": {
+        "id": "block-37-bb4dd240db23514f1278c5841c696a1ce044769db41e6226b8394279c9954360",
+        "tag": "p",
+        "ordinal": 37,
+        "sha256": "bb4dd240db23514f1278c5841c696a1ce044769db41e6226b8394279c9954360",
+        "start_byte": 8590,
+        "end_byte_exclusive": 9191,
+        "status": "unreviewed"
+      },
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "disposition": "refined_qualification_not_exception",
+      "status": "direct_rendered_spot_check_not_independent_or_byte_equated"
+    },
+    {
+      "id": "paid-price-power",
+      "source_url": "https://www.youtube.com/t/terms_paidservice",
+      "effective_date": "2026-02-11",
+      "rendered_line_range": [
+        114,
+        115
+      ],
+      "primary_candidate": {
+        "id": "block-71-dd8ddfd9ee1af496ff18d70fc574bd51705c27c735131c184bd0213f2dc85adc",
+        "tag": "p",
+        "ordinal": 71,
+        "sha256": "dd8ddfd9ee1af496ff18d70fc574bd51705c27c735131c184bd0213f2dc85adc",
+        "start_byte": 15298,
+        "end_byte_exclusive": 16198,
+        "status": "unreviewed"
+      },
+      "text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+      "disposition": "refined_qualification_not_exception",
+      "status": "direct_rendered_spot_check_not_independent_or_byte_equated"
+    }
+  ]
+}

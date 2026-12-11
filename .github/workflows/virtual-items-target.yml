@@ -1,0 +1,26 @@
+name: Virtual items incorporated policy capture
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/virtual-items-target.yml'
+      - 'scripts/probe-virtual-items-target.sh'
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: cachix/install-nix-action@v31
+      - name: Capture incorporated policy
+        run: nix develop --no-write-lock-file -c bash scripts/probe-virtual-items-target.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: virtual-items-target-metadata
+          path: local-data/virtual-items-target/
+          if-no-files-found: warn
+          retention-days: 30

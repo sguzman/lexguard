@@ -25,6 +25,16 @@
       "parent_clause": "paid-virtual-policy"
     }
   ],
-  "status": "candidate_dependency_url_not_verified_from_capture",
-  "qualification": "Resolve actual href in captured parent document before registering or retrieving the dependency."
+  "status": "rendered_parent_link_followed_target_observed_pinned_capture_pending",
+  "qualification": "Rendered link and target confirmed; separately verify pinned parent href and capture target before claiming hash-backed alignment.",
+  "observation": {
+    "parent_url": "https://www.youtube.com/t/terms_paidservice",
+    "parent_effective_date": "2026-02-11",
+    "parent_locator": "2.5",
+    "target_url": "https://support.google.com/youtube/answer/15333704",
+    "target_title": "Virtual items policy for viewers",
+    "target_variant": "Android phone & tablet",
+    "observed_date_utc": "2026-12-11",
+    "qualification": "Direct rendered link followed; not yet matched to pinned HTML href. No effective date observed."
+  }
 }
