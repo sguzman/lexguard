@@ -9,16 +9,14 @@
       "all": [
         "broad range of services",
         "subject to these terms"
-      ],
-      "line": 77
+      ]
     },
     {
       "id": "tos-extra-terms",
       "all": [
         "permission we give",
         "continues as long"
-      ],
-      "line": 97
+      ]
     },
     {
       "id": "tos-abuse",
@@ -26,16 +24,19 @@
         "you must not abuse",
         "disrupt our services or systems"
       ],
-      "line": 117,
       "node_type": "text"
     },
     {
       "id": "tos-software-license",
       "all": [
         "license we give you is"
-      ],
-      "line": 224
+      ]
     }
   ],
-  "scope": "Supplemental minimal matching main DOM elements; distinct from leaf anchors. No raw text retained."
+  "scope": "Selected provisional model interpretations and candidate evidence; not an independently verified text review.",
+  "review_provenance": {
+    "status": "prior_rendered_review_not_independently_substantiated",
+    "correction": "docs/SOURCE-PROVENANCE-CORRECTION-20261211.md",
+    "qualification": "Keep verified capture hashes and lexical candidate links; source interpretation and ordinal-only context roles remain provisional."
+  }
 }

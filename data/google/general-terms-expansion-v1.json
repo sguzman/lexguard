@@ -1,520 +1,442 @@
 {
   "source": "google-us-tos",
   "effective_date": "2026-07-30",
-  "reviewed_utc": "2026-12-10",
   "source_url": "https://policies.google.com/terms?hl=en-US",
   "records": [
     {
       "id": "tos-use-accept",
       "locator": "What's covered",
-      "web_source_line": 31,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-provider",
       "locator": "Service provider",
-      "web_source_line": 38,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-age-permission",
       "locator": "Age requirements",
-      "web_source_line": 47,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-parent",
       "locator": "Age requirements",
-      "web_source_line": 49,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-age-extra",
       "locator": "Age requirements",
-      "web_source_line": 50,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-affiliate-definition",
       "locator": "Your relationship with Google",
-      "web_source_line": 70,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-access-permission",
       "locator": "Your relationship with Google",
-      "web_source_line": 70,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-service-scope",
       "locator": "Provide a broad range of useful services",
-      "web_source_line": 77,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-service-modification",
       "locator": "Develop, improve, and update Google services",
-      "web_source_line": 89,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-auto-updates",
       "locator": "Develop, improve, and update Google services",
-      "web_source_line": 90,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-extra-terms",
       "locator": "Follow these terms and service-specific additional terms",
-      "web_source_line": 97,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-privacy-application",
       "locator": "Follow these terms and service-specific additional terms",
-      "web_source_line": 101,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-service-ip",
       "locator": "Follow these terms and service-specific additional terms",
-      "web_source_line": 103,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-law-compliance",
       "locator": "Respect others",
-      "web_source_line": 109,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-rights-respect",
       "locator": "Respect others",
-      "web_source_line": 110,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-harm",
       "locator": "Respect others",
-      "web_source_line": 111,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-abuse",
       "locator": "Don't abuse our services",
-      "web_source_line": 117,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-malware",
       "locator": "Don't abuse our services",
-      "web_source_line": 118,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-bypass",
       "locator": "Don't abuse our services",
-      "web_source_line": 119,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-ai-safety",
       "locator": "Don't abuse our services",
-      "web_source_line": 120,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-fraud",
       "locator": "Don't abuse our services",
-      "web_source_line": 121,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-origin",
       "locator": "Don't abuse our services",
-      "web_source_line": 125,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-false-google",
       "locator": "Don't abuse our services",
-      "web_source_line": 126,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-rights-violation",
       "locator": "Don't abuse our services",
-      "web_source_line": 127,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-reverse-engineering",
       "locator": "Don't abuse our services",
-      "web_source_line": 128,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-automation",
       "locator": "Don't abuse our services",
-      "web_source_line": 129,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-ai-training",
       "locator": "Don't abuse our services",
-      "web_source_line": 130,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-identity",
       "locator": "Don't abuse our services",
-      "web_source_line": 131,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-encourage-breach",
       "locator": "Don't abuse our services",
-      "web_source_line": 132,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-content-voluntary",
       "locator": "Permission to use your content",
-      "web_source_line": 137,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-upload-rights",
       "locator": "Permission to use your content",
-      "web_source_line": 137,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-account-eligibility",
       "locator": "Your Google Account",
-      "web_source_line": 187,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-account-required",
       "locator": "Your Google Account",
-      "web_source_line": 187,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-account-security",
       "locator": "Your Google Account",
-      "web_source_line": 188,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-org-accept",
       "locator": "Using Google services on behalf of an organization or business",
-      "web_source_line": 193,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-org-admin",
       "locator": "Using Google services on behalf of an organization or business",
-      "web_source_line": 194,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-service-notices",
       "locator": "Service-related communications",
-      "web_source_line": 197,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-feedback",
       "locator": "Service-related communications",
-      "web_source_line": 199,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-network-use",
       "locator": "Cellular, Wi-Fi, and other Network Connection Costs",
-      "web_source_line": 201,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-network-cost",
       "locator": "Cellular, Wi-Fi, and other Network Connection Costs",
-      "web_source_line": 202,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-generated-ownership",
       "locator": "Your content",
-      "web_source_line": 207,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-ip-notice",
       "locator": "Your content",
-      "web_source_line": 212,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-repeat-infringers",
       "locator": "Your content",
-      "web_source_line": 212,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-google-content",
       "locator": "Google content",
-      "web_source_line": 214,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-branding",
       "locator": "Google content",
-      "web_source_line": 214,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-other-content",
       "locator": "Other content",
-      "web_source_line": 217,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-third-party-views",
       "locator": "Other content",
-      "web_source_line": 217,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-software-use",
       "locator": "Software in Google services",
-      "web_source_line": 222,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-software-license",
       "locator": "Software in Google services",
-      "web_source_line": 224,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-open-source-priority",
       "locator": "Software in Google services",
-      "web_source_line": 230,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-software-restrictions",
       "locator": "Software in Google services",
-      "web_source_line": 232,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-professional-reliance",
       "locator": "Warranty disclaimer",
-      "web_source_line": 240,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-stop-use",
       "locator": "Suspending or terminating your access",
-      "web_source_line": 279,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-third-party-beneficiary",
       "locator": "About these terms",
-      "web_source_line": 290,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-product-priority",
       "locator": "About these terms",
-      "web_source_line": 293,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-severability",
       "locator": "About these terms",
-      "web_source_line": 295,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-nonwaiver",
       "locator": "About these terms",
-      "web_source_line": 296,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-amend-power",
       "locator": "About these terms",
-      "web_source_line": 297,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-amend-reject",
       "locator": "About these terms",
-      "web_source_line": 298,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-close-account",
       "locator": "About these terms",
-      "web_source_line": 299,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-post-close",
       "locator": "About these terms",
-      "web_source_line": 299,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-country-version",
       "locator": "Definitions / country version",
-      "web_source_line": 318,
-      "status": "initial_text_review_pending_snapshot_alignment"
+      "status": "candidate_interpretation_pending_semantic_validation"
     },
     {
       "id": "tos-phishing",
       "locator": "Don't abuse our services",
-      "web_source_line": 122,
-      "status": "initial_text_review_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 86
     },
     {
       "id": "tos-fake-content",
       "locator": "Don't abuse our services",
-      "web_source_line": 123,
-      "status": "initial_text_review_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 87
     },
     {
       "id": "tos-ai-provenance",
       "locator": "Don't abuse our services",
-      "web_source_line": 124,
-      "status": "initial_text_review_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 88
     },
     {
       "id": "tos-def-business",
       "locator": "Definitions / business user",
-      "web_source_line": 308,
-      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 212
     },
     {
       "id": "tos-def-consumer",
       "locator": "Definitions / consumer",
-      "web_source_line": 311,
-      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 214
     },
     {
       "id": "tos-def-copyright",
       "locator": "Definitions / copyright",
-      "web_source_line": 315,
-      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 216
     },
     {
       "id": "tos-def-disclaimer",
       "locator": "Definitions / disclaimer",
-      "web_source_line": 325,
-      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 223
     },
     {
       "id": "tos-def-indemnity",
       "locator": "Definitions / indemnify or indemnity",
-      "web_source_line": 329,
-      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 225
     },
     {
       "id": "tos-def-ip",
       "locator": "Definitions / intellectual property rights",
-      "web_source_line": 332,
-      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 227
     },
     {
       "id": "tos-def-liability",
       "locator": "Definitions / liability",
-      "web_source_line": 335,
-      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 229
     },
     {
       "id": "tos-def-organization",
       "locator": "Definitions / organization",
-      "web_source_line": 339,
-      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 231
     },
     {
       "id": "tos-def-trademark",
       "locator": "Definitions / trademark",
-      "web_source_line": 352,
-      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 240
     },
     {
       "id": "tos-def-warranty",
       "locator": "Definitions / warranty",
-      "web_source_line": 356,
-      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 242
     },
     {
       "id": "tos-def-user-content",
       "locator": "Definitions / your content",
-      "web_source_line": 359,
-      "status": "initial_rendered_review_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 244
     },
     {
       "id": "tos-stream-content",
       "locator": "Provide a broad range of useful services",
-      "web_source_line": 84,
-      "status": "rendered_text_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 64
     },
     {
       "id": "tos-interoperability",
       "locator": "Provide a broad range of useful services",
-      "web_source_line": 85,
-      "status": "rendered_text_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 65
     },
     {
       "id": "tos-inservice-instructions",
       "locator": "Follow these terms and service-specific additional terms",
-      "web_source_line": 102,
-      "status": "rendered_text_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 73
     },
     {
       "id": "tos-report-abuse",
       "locator": "Respect others",
-      "web_source_line": 112,
-      "status": "rendered_text_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 79
     },
     {
       "id": "tos-content-suitability",
       "locator": "Your content",
-      "web_source_line": 207,
-      "status": "rendered_text_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 145
     },
     {
       "id": "tos-country-availability",
       "locator": "About these terms",
-      "web_source_line": 291,
-      "status": "rendered_text_reviewed_pending_snapshot_alignment",
+      "status": "candidate_interpretation_pending_semantic_validation",
       "expected_block_ordinal": 202
     }
-  ]
+  ],
+  "review_provenance": {
+    "status": "prior_rendered_review_not_independently_substantiated",
+    "correction": "docs/SOURCE-PROVENANCE-CORRECTION-20261211.md",
+    "qualification": "Keep verified capture hashes and lexical candidate links; source interpretation and ordinal-only context roles remain provisional."
+  }
 }

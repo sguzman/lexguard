@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "detected_utc": "2026-12-11",
+  "regression_commit": "dfcdc00935befdfbd03da0838112cf0b1a7ce00c",
+  "correction_commit": "36aabcb12d0dc7bf0d072fe8dc89edce28ec87e5",
+  "parent": "6b899c9bbfd6f6a43b360164267ffb5a643c31a9",
+  "restored": [
+    {
+      "path": "README.md",
+      "sha": "be6af1dfa58742872ea975acc59de047c0b16f3e",
+      "previous": "aa7598f176a8b4bf1deaeeda43b39054b1278190"
+    },
+    {
+      "path": "data/google/general-terms-expansion-v1.json",
+      "sha": "5c5e06526a93cddbdf60018d6a45c5e0df05c68d",
+      "previous": "d16711129e5e50df0d94a8f4fa5c3c02c7cd1af8"
+    },
+    {
+      "path": "data/google/general-tos-dom-anchors-v1.json",
+      "sha": "81395c74931cdd3f20d7b453c51c9a3bde7f2898",
+      "previous": "a0112366c73a7085e234f1ce371c3e98d7f4d469"
+    },
+    {
+      "path": "data/google/other-addenda-semantic-review-v1.json",
+      "sha": "3e8cbea3a43be4ac80821d8adfa3364ff3554c49",
+      "previous": "18511d5d06ba23b891383d859ee2bf9b03aea733"
+    },
+    {
+      "path": "data/google/paid-general-evidence-graph-v1.json",
+      "sha": "da9003698cc36566b4fac73b86c2204cab39f7fc",
+      "previous": "4c808ba0ee520c9c285e796266787b6c3a7b1dad"
+    },
+    {
+      "path": "data/google/paid-general-evidence-graph-v2.json",
+      "sha": "a165bcf67a7d8815a57d66203abc37a59fe5437e",
+      "previous": "6aed468ff67a9e7a800c170e976448b17c58e28e"
+    },
+    {
+      "path": "data/google/paid-general-residual-review-v1.json",
+      "sha": "5bd2d3fa92a24e8b447f653624d669b9f4d6a858",
+      "previous": "1529b0ec515df6901053f518a966a6d969561ad5"
+    },
+    {
+      "path": "data/google/paid-general-semantic-review-v1.json",
+      "sha": "0380863c25a587556f93432e5d1a11f7e2e44382",
+      "previous": "95e733706f2e5a4aacc4cef4ec1fd8037b06f3e4"
+    },
+    {
+      "path": "data/google/paid-general-semantic-review-v2.json",
+      "sha": "3144cc212cf93302a7eac320ca6e709cf4340827",
+      "previous": "edad24a94de052a3a48819e0e854d1ffa4a5b0de"
+    },
+    {
+      "path": "data/google/privacy-20261210-initial-review.json",
+      "sha": "dabb2b50a6f21fcb55d04c78145af5a85259c533",
+      "previous": "298c128a360b733da3d5018468dfcb02a27af664"
+    },
+    {
+      "path": "data/google/privacy-version-transition-20261210.json",
+      "sha": "83c38a66b3cf02fc821511bdf61b161a8bb2c1fa",
+      "previous": "14ef8882555fa5011e9612bd544b786e322aee40"
+    },
+    {
+      "path": "data/google/source-provenance-correction-20261211.json",
+      "sha": "f22255a622bb69066024abc5b20fa038e8f44e57",
+      "previous": null
+    },
+    {
+      "path": "data/google/sunday-ticket-semantic-review-v1.json",
+      "sha": "c4d521019bafe2ec6528eaa852897a560978f199",
+      "previous": "71bcd90abd3ba4477503442a10619e85cd863523"
+    },
+    {
+      "path": "data/google/sunday-ticket-semantic-review-v2.json",
+      "sha": "276146f92f9d5496ba0767f5732d1d8678b9c056",
+      "previous": "09095a3fe4fd5f77751cd2d3266645248fa9212f"
+    },
+    {
+      "path": "docs/SOURCE-PROVENANCE-CORRECTION-20261211.md",
+      "sha": "f20ab081b17c1dd044b15ab306699c356077bc8c",
+      "previous": null
+    },
+    {
+      "path": "scripts/test-compare-privacy-blocks.sh",
+      "sha": "91fd27fcf8196ce8cc6131c60791ad99e1a3e9e7",
+      "previous": null
+    }
+  ],
+  "preserved_modified": [
+    "STATE.md",
+    "scripts/check.sh"
+  ],
+  "qualification": "Exact blob restoration only where current blob equaled pre-correction blob (including absent files). No semantic verification implied."
+}

@@ -1,13 +1,11 @@
 {
   "schema_version": 1,
-  "reviewed_utc": "2026-12-10",
-  "scope": "45 selected TV, Primetime and Premium groups, first pass, not exhaustive or independent",
+  "scope": "Selected provisional model interpretations and candidate evidence; not an independently verified text review.",
   "records": [
     {
       "id": "tv-fee",
       "product": "YouTubeTV",
       "section": "4",
-      "web_source_line": 163,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -19,14 +17,13 @@
         "end_byte_exclusive": 28662,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Base-plan fee assurance excludes optional extras"
     },
     {
       "id": "tv-instrument",
       "product": "YouTubeTV",
       "section": "4",
-      "web_source_line": 163,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -38,14 +35,13 @@
         "end_byte_exclusive": 28662,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Instrument requirement concerns continued access"
     },
     {
       "id": "tv-promo",
       "product": "YouTubeTV",
       "section": "5",
-      "web_source_line": 166,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -57,14 +53,13 @@
         "end_byte_exclusive": 29062,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Promotion variations and expiry"
     },
     {
       "id": "tv-household",
       "product": "YouTubeTV",
       "section": "6",
-      "web_source_line": 168,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -76,14 +71,13 @@
         "end_byte_exclusive": 29788,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Check-in interval and six-account limit"
     },
     {
       "id": "tv-recording",
       "product": "YouTubeTV",
       "section": "6",
-      "web_source_line": 168,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -95,14 +89,13 @@
         "end_byte_exclusive": 29788,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Prohibition includes fellow subscribers"
     },
     {
       "id": "tv-streams",
       "product": "YouTubeTV",
       "section": "6",
-      "web_source_line": 168,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -114,14 +107,13 @@
         "end_byte_exclusive": 29788,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Read alongside section 8 home-stream qualification"
     },
     {
       "id": "tv-devices",
       "product": "YouTubeTV",
       "section": "6",
-      "web_source_line": 169,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -133,14 +125,13 @@
         "end_byte_exclusive": 29788,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Calendar periods and account-level denominator"
     },
     {
       "id": "tv-ownership",
       "product": "YouTubeTV",
       "section": "7",
-      "web_source_line": 172,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -152,14 +143,13 @@
         "end_byte_exclusive": 30666,
         "status": "unreviewed"
       },
-      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "No proprietary interest from usage"
     },
     {
       "id": "tv-aggregated",
       "product": "YouTubeTV",
       "section": "8",
-      "web_source_line": 175,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -171,14 +161,13 @@
         "end_byte_exclusive": 30919,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Privacy policy controls scope"
     },
     {
       "id": "tv-location",
       "product": "YouTubeTV",
       "section": "8",
-      "web_source_line": 176,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -190,14 +179,13 @@
         "end_byte_exclusive": 31684,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Distinguish mandatory location check from optional auxiliary signals"
     },
     {
       "id": "tv-usage",
       "product": "YouTubeTV",
       "section": "8",
-      "web_source_line": 177,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -209,14 +197,13 @@
         "end_byte_exclusive": 31684,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Reporting includes inactivity and policy condition"
     },
     {
       "id": "tv-accounts",
       "product": "YouTubeTV",
       "section": "8",
-      "web_source_line": 179,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -228,14 +215,13 @@
         "end_byte_exclusive": 32410,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Linked accounts belong to same subscriber"
     },
     {
       "id": "tv-marketing",
       "product": "YouTubeTV",
       "section": "8",
-      "web_source_line": 180,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -247,14 +233,13 @@
         "end_byte_exclusive": 33368,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Metrics distribution subject to privacy policy"
     },
     {
       "id": "pt-accessibility",
       "product": "Primetime",
       "section": "3",
-      "web_source_line": 203,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -266,14 +251,13 @@
         "end_byte_exclusive": 38348,
         "status": "unreviewed"
       },
-      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Legal applicability external"
     },
     {
       "id": "pt-quality",
       "product": "Primetime",
       "section": "3",
-      "web_source_line": 203,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -285,14 +269,13 @@
         "end_byte_exclusive": 38348,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Essential data promise distinct from efforts-based quality standard"
     },
     {
       "id": "pt-suspend",
       "product": "Primetime",
       "section": "3",
-      "web_source_line": 204,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -304,14 +287,13 @@
         "end_byte_exclusive": 38626,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Enumerated examples are nonexclusive"
     },
     {
       "id": "pt-playback",
       "product": "Primetime",
       "section": "3",
-      "web_source_line": 205,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -323,14 +305,13 @@
         "end_byte_exclusive": 38897,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Section also excludes group viewing; legal condition at line 207"
     },
     {
       "id": "pt-separate",
       "product": "Primetime",
       "section": "3",
-      "web_source_line": 208,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -342,14 +323,13 @@
         "end_byte_exclusive": 39404,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Bundle exception"
     },
     {
       "id": "pt-bundle",
       "product": "Primetime",
       "section": "3",
-      "web_source_line": 208,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -361,14 +341,13 @@
         "end_byte_exclusive": 39404,
         "status": "unreviewed"
       },
-      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Bundle-wide cancellation condition"
     },
     {
       "id": "pt-devices",
       "product": "Primetime",
       "section": "4",
-      "web_source_line": 211,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -380,14 +359,13 @@
         "end_byte_exclusive": 39648,
         "status": "unreviewed"
       },
-      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "No numerical cap stated here"
     },
     {
       "id": "pt-renewal",
       "product": "Primetime",
       "section": "5",
-      "web_source_line": 215,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -399,14 +377,13 @@
         "end_byte_exclusive": 39854,
         "status": "unreviewed"
       },
-      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Renewal date anchored to first purchase"
     },
     {
       "id": "pt-ads",
       "product": "Primetime",
       "section": "6",
-      "web_source_line": 218,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -418,14 +395,13 @@
         "end_byte_exclusive": 40182,
         "status": "unreviewed"
       },
-      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Premium does not guarantee ad-free channels"
     },
     {
       "id": "pt-ownership",
       "product": "Primetime",
       "section": "7",
-      "web_source_line": 222,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -437,14 +413,13 @@
         "end_byte_exclusive": 41102,
         "status": "unreviewed"
       },
-      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "No proprietary rights"
     },
     {
       "id": "pt-aggregated",
       "product": "Primetime",
       "section": "8",
-      "web_source_line": 225,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -456,14 +431,13 @@
         "end_byte_exclusive": 41377,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Privacy policy governs"
     },
     {
       "id": "pt-location",
       "product": "Primetime",
       "section": "8",
-      "web_source_line": 226,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -475,14 +449,13 @@
         "end_byte_exclusive": 41907,
         "status": "unreviewed"
       },
-      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Location used for entitlement and delivery"
     },
     {
       "id": "pt-usage",
       "product": "Primetime",
       "section": "8",
-      "web_source_line": 227,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -494,14 +467,13 @@
         "end_byte_exclusive": 41907,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Reporting includes inactivity"
     },
     {
       "id": "pt-selection",
       "product": "Primetime",
       "section": "8",
-      "web_source_line": 231,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -513,14 +485,13 @@
         "end_byte_exclusive": 43449,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Action polarity and subscriber authorization"
     },
     {
       "id": "pt-patch",
       "product": "Primetime",
       "section": "8",
-      "web_source_line": 231,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -532,14 +503,13 @@
         "end_byte_exclusive": 43449,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Notification triggers prompt implementation"
     },
     {
       "id": "pt-measurement",
       "product": "Primetime",
       "section": "9",
-      "web_source_line": 234,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -551,14 +521,13 @@
         "end_byte_exclusive": 44496,
         "status": "unreviewed"
       },
-      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Third-party measurement permission, not mandatory disclosure"
     },
     {
       "id": "premium-priority",
       "product": "Premium",
       "section": "1",
-      "web_source_line": 386,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -570,14 +539,13 @@
         "end_byte_exclusive": 76153,
         "status": "unreviewed"
       },
-      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Priority expressly against paid terms only"
     },
     {
       "id": "premium-account",
       "product": "Premium",
       "section": "2",
-      "web_source_line": 388,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -589,14 +557,13 @@
         "end_byte_exclusive": 76931,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Account needed at signup"
     },
     {
       "id": "premium-location",
       "product": "Premium",
       "section": "3",
-      "web_source_line": 391,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -608,14 +575,13 @@
         "end_byte_exclusive": 77573,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Misrepresentation also prohibited; termination discretionary"
     },
     {
       "id": "premium-individual",
       "product": "Premium",
       "section": "4.1",
-      "web_source_line": 397,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -627,14 +593,13 @@
         "end_byte_exclusive": 77907,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Prohibition action polarity"
     },
     {
       "id": "premium-family",
       "product": "Premium",
       "section": "4.2",
-      "web_source_line": 400,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -646,14 +611,13 @@
         "end_byte_exclusive": 78276,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Family manager's household; offer discretionary"
     },
     {
       "id": "premium-student",
       "product": "Premium",
       "section": "4.3",
-      "web_source_line": 402,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -665,14 +629,13 @@
         "end_byte_exclusive": 78938,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Full-time approved institution and annual checks; regional expiry at 403"
     },
     {
       "id": "premium-prepaid",
       "product": "Premium",
       "section": "4.4",
-      "web_source_line": 405,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -684,14 +647,13 @@
         "end_byte_exclusive": 79568,
         "status": "unreviewed"
       },
-      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Upfront fixed duration and nonrenewal; availability varies"
     },
     {
       "id": "premium-prepaid-refund",
       "product": "Premium",
       "section": "4.4",
-      "web_source_line": 405,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -703,14 +665,13 @@
         "end_byte_exclusive": 79568,
         "status": "unreviewed"
       },
-      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "No partial contractual refund; legal assessment separate"
     },
     {
       "id": "premium-trial",
       "product": "Premium",
       "section": "5",
-      "web_source_line": 409,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -722,14 +683,13 @@
         "end_byte_exclusive": 80036,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "First-time eligibility and Workspace restriction"
     },
     {
       "id": "premium-promo",
       "product": "Premium",
       "section": "6",
-      "web_source_line": 412,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -741,14 +701,13 @@
         "end_byte_exclusive": 80531,
         "status": "unreviewed"
       },
-      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Sequential offers possible, combination restrictions"
     },
     {
       "id": "premium-experimental",
       "product": "Premium",
       "section": "7",
-      "web_source_line": 414,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -760,14 +719,13 @@
         "end_byte_exclusive": 81104,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Power specific to experimental feature changes"
     },
     {
       "id": "premium-live-ads",
       "product": "Premium",
       "section": "7",
-      "web_source_line": 415,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -779,14 +737,13 @@
         "end_byte_exclusive": 81104,
         "status": "unreviewed"
       },
-      "disposition": "selected_paraphrase_supported_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Ads or promotions during live events"
     },
     {
       "id": "premium-method",
       "product": "Premium",
       "section": "8",
-      "web_source_line": 417,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -798,14 +755,13 @@
         "end_byte_exclusive": 81750,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Valid accepted instrument at purchase; issuer geography may be required"
     },
     {
       "id": "premium-renewal",
       "product": "Premium",
       "section": "8",
-      "web_source_line": 418,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -817,14 +773,13 @@
         "end_byte_exclusive": 81750,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Only recurring plans"
     },
     {
       "id": "premium-suspension",
       "product": "Premium",
       "section": "9",
-      "web_source_line": 421,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -836,14 +791,13 @@
         "end_byte_exclusive": 82146,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Includes signup refusal, legal and policy violations"
     },
     {
       "id": "premium-cancel",
       "product": "Premium",
       "section": "9",
-      "web_source_line": 422,
       "source_url": "https://www.youtube.com/t/terms_paidservice",
       "effective_date": "2026-02-11",
       "anchor": {
@@ -855,8 +809,13 @@
         "end_byte_exclusive": 82470,
         "status": "unreviewed"
       },
-      "disposition": "refined_pending_independent_validation",
+      "disposition": "candidate_interpretation_pending_semantic_validation",
       "note": "Immediate option through support in specified territories; refund not assured"
     }
-  ]
+  ],
+  "review_provenance": {
+    "status": "prior_rendered_review_not_independently_substantiated",
+    "correction": "docs/SOURCE-PROVENANCE-CORRECTION-20261211.md",
+    "qualification": "Keep verified capture hashes and lexical candidate links; source interpretation and ordinal-only context roles remain provisional."
+  }
 }
