@@ -1,12 +1,11 @@
-# State — 2026-12-10 UTC
+# State — 2026-12-11 UTC
 
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48671639612 at 9cb8dec passed: 550 version-inclusive groups, 568 norms, 185 named theorems. 381 unique leaf primary candidate mappings; 23 general context matches and three supplemental DOM matches. Full 249/471 leaf inventories.
+- CI 48676986182 passed at f08ecd9: 606 version-inclusive groups, 624 norms, 185 named theorems.
+- Alignment 48676986042: 149/157 unique leaf primaries (78/82 ToS, 71/75 privacy), 102/102 context, all four ToS DOM candidates unique; four privacy primaries missing. 433 unique leaf primary candidates overall. Evidence v5 and both inventories v2 persisted; ToS {"heading_candidate":51,"possible_navigation":30,"possible_explanatory_or_cross_reference":21,"candidate_link_present":147}, privacy {"heading_candidate":119,"possible_navigation":34,"unlinked_requires_review":222,"candidate_link_present":96}.
 ## New
-- Outstanding Terms alignment runs 48673214472, 48675525259, 48676445257 and latest CI 48676445343 queued at inspection; earlier CI cancelled by latest-head concurrency. No new verified counts.
-- 36 additional December privacy representations from official rendered text, 24 additional context rules across six groups, four earlier representations refined. Expected 606 groups/624 norms; 75 current privacy and 82 ToS expansion groups, 102 contextual rules. Model/review/anchor IDs checked.
-- Privacy 471-block first-pass triage persisted: {"heading_candidate":119,"possible_navigation":34,"unresolved":231,"prior_candidate_link":47,"pending_ordinal_candidate":40}. Exact block metadata, explicit unresolved records, candidate region labels. CI guard added. No exhaustive semantic coverage claim.
+- Four privacy primary rules refined against reopened official current policy; 15 further privacy representations modeled and registered. 90 current privacy groups, 82 ToS expansion groups, expected 621 groups/639 norms. CI/live pending; model/review/anchor IDs checked.
 ## Next
-Reconcile CI and alignments when available; inspect remaining substantive privacy controls, state disclosures, glossary and annex. Validate Terms and privacy triage, complete historical comparison, capture virtual-items dependency and independent review. Actual conduct unverified; no actual violation established. No human action required.
+Reconcile newest results; inspect state disclosure table, glossary and annex, historical privacy comparison, incorporated virtual-items dependency, independent validation. Candidate matches are not proof of semantic completeness or actual conduct. No actual violation established. No human action required.

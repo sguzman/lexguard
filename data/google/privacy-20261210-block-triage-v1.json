@@ -2058,12 +2058,7 @@
       "region": "main_notice_candidate",
       "disposition": "pending_ordinal_candidate",
       "prior_refs": [],
-      "pending_rules": [
-        {
-          "id": "p261210-search-history",
-          "role": "primary"
-        }
-      ]
+      "pending_rules": []
     },
     {
       "block": {

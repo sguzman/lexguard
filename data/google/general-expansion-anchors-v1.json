@@ -471,11 +471,12 @@
         {
           "id": "p261210-cross-device",
           "all": [
-            "across our devices",
+            "across your devices",
             "personal information"
           ],
           "min": 111,
-          "max": 113
+          "max": 113,
+          "refinement": "Official December 10 rendered text checked, broadened candidate range for shared paragraph; live matching pending."
         },
         {
           "id": "p261210-profile-visibility",
@@ -491,8 +492,9 @@
             "search services personalization",
             "search services history"
           ],
-          "min": 125,
-          "max": 125
+          "min": 120,
+          "max": 126,
+          "refinement": "Official December 10 rendered text checked, broadened candidate range for shared paragraph; live matching pending."
         },
         {
           "id": "p261210-web-app-history",
@@ -500,8 +502,9 @@
             "web & app activity",
             "personalized experiences"
           ],
-          "min": 125,
-          "max": 128
+          "min": 120,
+          "max": 126,
+          "refinement": "Official December 10 rendered text checked, broadened candidate range for shared paragraph; live matching pending."
         },
         {
           "id": "p261210-partner-history-toggle",
@@ -509,8 +512,9 @@
             "subsetting",
             "web & app activity"
           ],
-          "min": 125,
-          "max": 128
+          "min": 120,
+          "max": 126,
+          "refinement": "Official December 10 rendered text checked, broadened candidate range for shared paragraph; live matching pending."
         },
         {
           "id": "p261210-ad-preferences",
@@ -692,6 +696,137 @@
           ],
           "min": 270,
           "max": 270
+        },
+        {
+          "id": "p261210-profile-controls",
+          "all": [
+            "control who can see"
+          ],
+          "min": 129,
+          "max": 132
+        },
+        {
+          "id": "p261210-partner-data-controls",
+          "all": [
+            "websites and apps",
+            "may share"
+          ],
+          "min": 135,
+          "max": 137
+        },
+        {
+          "id": "p261210-dashboard",
+          "all": [
+            "manage information associated",
+            "specific products"
+          ],
+          "min": 142,
+          "max": 144
+        },
+        {
+          "id": "p261210-contact-controls",
+          "all": [
+            "manage your contact information"
+          ],
+          "min": 145,
+          "max": 147
+        },
+        {
+          "id": "p261210-signedout-search",
+          "all": [
+            "signed-out search customization"
+          ],
+          "min": 149,
+          "max": 151
+        },
+        {
+          "id": "p261210-signedout-youtube",
+          "all": [
+            "pause and delete",
+            "watch history"
+          ],
+          "min": 149,
+          "max": 151
+        },
+        {
+          "id": "p261210-signedout-ads",
+          "all": [
+            "ad settings",
+            "preferences"
+          ],
+          "min": 149,
+          "max": 151
+        },
+        {
+          "id": "p261210-cookie-controls",
+          "all": [
+            "block all cookies",
+            "function properly"
+          ],
+          "min": 164,
+          "max": 165
+        },
+        {
+          "id": "p261210-device-controls",
+          "all": [
+            "device-level settings",
+            "location settings"
+          ],
+          "min": 164,
+          "max": 165
+        },
+        {
+          "id": "p261210-sharing-attribution",
+          "all": [
+            "name and photo",
+            "shared endorsements"
+          ],
+          "min": 168,
+          "max": 169
+        },
+        {
+          "id": "p261210-thirdparty-access-review",
+          "all": [
+            "review and manage third party apps"
+          ],
+          "min": 173,
+          "max": 173
+        },
+        {
+          "id": "p261210-location-history-granularity",
+          "all": [
+            "3 sq km",
+            "1,000 people"
+          ],
+          "min": 280,
+          "max": 473
+        },
+        {
+          "id": "p261210-incognito-partner-data",
+          "all": [
+            "regardless of which browser",
+            "incognito"
+          ],
+          "min": 280,
+          "max": 473
+        },
+        {
+          "id": "p261210-advertiser-aggregate-reports",
+          "all": [
+            "aggregated reports",
+            "individual people"
+          ],
+          "min": 280,
+          "max": 473
+        },
+        {
+          "id": "p261210-abuse-response",
+          "all": [
+            "disable your account",
+            "appropriate authorities"
+          ],
+          "min": 280,
+          "max": 473
         }
       ]
     },

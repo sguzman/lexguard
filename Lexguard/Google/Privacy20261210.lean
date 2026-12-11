@@ -82,7 +82,22 @@ def corpus : List ClauseEntry :=
   , entry "p261210-optional-biometric" "Categories of information we collect" "Identify voluntarily provided biometric data as a collection category" []
   , entry "p261210-optional-health" "Categories of information we collect" "Identify voluntarily provided health data in services offering health-related functions as a collection category" []
   , entry "p261210-public-ai-training" "Business purposes for which information may be used or disclosed" "Describe using publicly available information in AI model development and related product research" []
-  , entry "p261210-policy-archive" "Changes to this policy" "Display the last revision date and make earlier policy versions accessible" [] ]
+  , entry "p261210-policy-archive" "Changes to this policy" "Display the last revision date and make earlier policy versions accessible" []
+  , entry "p261210-profile-controls" "About you" "Provide controls over account personal information and its visibility across services" []
+  , entry "p261210-partner-data-controls" "Sites and apps that use Google services" "Provide controls over information sent by sites and apps using Google services" []
+  , entry "p261210-dashboard" "Google Dashboard" "Provide product-specific account information management" []
+  , entry "p261210-contact-controls" "Your personal information" "Provide account contact-information editing" []
+  , entry "p261210-signedout-search" "Your privacy controls" "Provide signed-out search customization control" ["Signed out"]
+  , entry "p261210-signedout-youtube" "Your privacy controls" "Provide signed-out YouTube history pause and deletion controls" ["Signed out"]
+  , entry "p261210-signedout-ads" "Your privacy controls" "Provide advertising preference controls for signed-out use" ["Signed out"]
+  , entry "p261210-cookie-controls" "Exporting, removing & deleting your information" "Describe browser cookie notification and blocking controls, with possible functional limitations" []
+  , entry "p261210-device-controls" "Exporting, removing & deleting your information" "Describe device-level data collection controls" []
+  , entry "p261210-sharing-attribution" "When you share your information" "Display signed-in user identity alongside certain public interactions and possibly advertisements according to endorsement settings" ["Signed in; relevant activity"]
+  , entry "p261210-thirdparty-access-review" "With your consent" "Offer tools to inspect and manage third-party access to account data" []
+  , entry "p261210-location-history-granularity" "Additional Context / Activity on Google Services" "Describe stored activity-history location granularity as at least three square kilometers or expanded to represent at least one thousand people" ["Location information saved in covered activity history"]
+  , entry "p261210-incognito-partner-data" "Additional Context / activity on third-party sites and apps" "Describe data sharing by integrated third-party services regardless of browser mode" []
+  , entry "p261210-advertiser-aggregate-reports" "Additional Context / advertising and research services" "Describe advertiser reporting in the stated partner-service context as aggregated without identifying individuals" []
+  , entry "p261210-abuse-response" "Additional Context / detect abuse" "Describe possible account disablement, other response or reporting to authorities after detection of policy-violating abuse" [] ]
 
-example : corpus.length = 75 := by decide
+example : corpus.length = 90 := by decide
 end Lexguard.Google.Privacy20261210

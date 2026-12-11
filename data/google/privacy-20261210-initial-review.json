@@ -559,6 +559,156 @@
         270,
         270
       ]
+    },
+    {
+      "id": "p261210-profile-controls",
+      "locator": "About you",
+      "web_source_line": 216,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        129,
+        132
+      ]
+    },
+    {
+      "id": "p261210-partner-data-controls",
+      "locator": "Sites and apps that use Google services",
+      "web_source_line": 231,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        135,
+        137
+      ]
+    },
+    {
+      "id": "p261210-dashboard",
+      "locator": "Google Dashboard",
+      "web_source_line": 247,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        142,
+        144
+      ]
+    },
+    {
+      "id": "p261210-contact-controls",
+      "locator": "Your personal information",
+      "web_source_line": 254,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        145,
+        147
+      ]
+    },
+    {
+      "id": "p261210-signedout-search",
+      "locator": "Your privacy controls",
+      "web_source_line": 259,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        149,
+        151
+      ]
+    },
+    {
+      "id": "p261210-signedout-youtube",
+      "locator": "Your privacy controls",
+      "web_source_line": 260,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        149,
+        151
+      ]
+    },
+    {
+      "id": "p261210-signedout-ads",
+      "locator": "Your privacy controls",
+      "web_source_line": 261,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        149,
+        151
+      ]
+    },
+    {
+      "id": "p261210-cookie-controls",
+      "locator": "Exporting, removing & deleting your information",
+      "web_source_line": 286,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        164,
+        165
+      ]
+    },
+    {
+      "id": "p261210-device-controls",
+      "locator": "Exporting, removing & deleting your information",
+      "web_source_line": 287,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        164,
+        165
+      ]
+    },
+    {
+      "id": "p261210-sharing-attribution",
+      "locator": "When you share your information",
+      "web_source_line": 293,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        168,
+        169
+      ]
+    },
+    {
+      "id": "p261210-thirdparty-access-review",
+      "locator": "With your consent",
+      "web_source_line": 299,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        173,
+        173
+      ]
+    },
+    {
+      "id": "p261210-location-history-granularity",
+      "locator": "Additional Context / Activity on Google Services",
+      "web_source_line": 529,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        280,
+        473
+      ]
+    },
+    {
+      "id": "p261210-incognito-partner-data",
+      "locator": "Additional Context / activity on third-party sites and apps",
+      "web_source_line": 538,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        280,
+        473
+      ]
+    },
+    {
+      "id": "p261210-advertiser-aggregate-reports",
+      "locator": "Additional Context / advertising and research services",
+      "web_source_line": 545,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        280,
+        473
+      ]
+    },
+    {
+      "id": "p261210-abuse-response",
+      "locator": "Additional Context / detect abuse",
+      "web_source_line": 559,
+      "status": "rendered_source_reviewed_pending_snapshot_alignment",
+      "expected_ordinal_range": [
+        280,
+        473
+      ]
     }
   ],
   "historical_source_id": "google-us-privacy",
