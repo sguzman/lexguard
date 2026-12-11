@@ -49,4 +49,5 @@ jq -n --arg raw "$(jq -er .raw_sha256 "$meta")" --arg region "$region_hash" --ar
 [[ ! -e "$dir/segmented" ]]
 mv -T --no-clobber "$tmp" "$dir/segmented"
 [[ ! -d "$tmp" && -f "$dir/segmented/segmentation.json" ]]
+bash scripts/verify-segmentation.sh "$dir" >&2
 jq -c . "$dir/segmented/segmentation.json"

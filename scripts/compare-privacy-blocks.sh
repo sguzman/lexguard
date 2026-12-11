@@ -7,7 +7,7 @@ new=$2
 oldhash=$(jq -er .text_sha256 "$old/segmented/segmentation.json")
 newhash=$(jq -er .text_sha256 "$new/segmented/segmentation.json")
 for dir in "$old" "$new"; do
-  bash scripts/verify-capture.sh "$dir" >&2
+  bash scripts/verify-segmentation.sh "$dir" >&2
   hash=$(jq -er .text_sha256 "$dir/segmented/segmentation.json")
   [[ "$(sha256sum "$dir/segmented/text.txt" | cut -d' ' -f1)" == "$hash" ]]
 done

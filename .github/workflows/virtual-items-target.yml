@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
     paths:
+      - 'scripts/segment.sh'
+      - 'scripts/verify-segmentation.sh'
       - '.github/workflows/virtual-items-target.yml'
       - 'scripts/probe-virtual-items-target.sh'
       - 'data/google/virtual-items-anchors-v1.json'

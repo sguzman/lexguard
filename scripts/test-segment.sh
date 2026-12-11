@@ -18,3 +18,17 @@ while IFS= read -r block; do
   [[ "$actual" == "$(jq -r .sha256 <<<"$block")" ]]
 done < "$tmp/segmented/blocks.jsonl"
 echo 'Segment offsets and hashes verified.'
+
+# Verify full integrity and reject isolated metadata mutations without modifying text.
+bash scripts/verify-segmentation.sh "$tmp"
+cp "$tmp/segmented/blocks.jsonl" "$tmp/original.jsonl"
+for mutation in '.[1].start_byte+=1' '.[1].ordinal=.[0].ordinal' '.[1].id=.[0].id' '.[1].sha256=("0"*64)' '.[1].tag="div"' '.[1].end_byte_exclusive+=1'; do
+  jq -cs "$mutation | .[]" "$tmp/original.jsonl" > "$tmp/segmented/blocks.jsonl"
+  if bash scripts/verify-segmentation.sh "$tmp" >/dev/null 2>&1; then
+    echo "Accepted invalid block metadata: $mutation" >&2
+    exit 1
+  fi
+done
+cp "$tmp/original.jsonl" "$tmp/segmented/blocks.jsonl"
+bash scripts/verify-segmentation.sh "$tmp"
+echo 'Six malformed block metadata fixtures rejected.'

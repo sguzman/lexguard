@@ -10,6 +10,7 @@ bash scripts/test-capture.sh
 bash -n scripts/extract.sh
 bash scripts/test-extract.sh
 bash -n scripts/segment.sh
+bash -n scripts/verify-segmentation.sh
 bash scripts/test-segment.sh
 bash -n scripts/align-pilot.sh
 bash -n scripts/align-expanded.sh

@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
     paths:
+      - 'scripts/segment.sh'
+      - 'scripts/verify-segmentation.sh'
       - '.github/workflows/hype-refund-evidence.yml'
       - 'scripts/probe-hype-refund.sh'
       - 'data/google/youtube-hype-refund-anchors-v1.json'

@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
     paths:
+      - 'scripts/segment.sh'
+      - 'scripts/verify-segmentation.sh'
       - '.github/workflows/general-version-dependencies.yml'
       - 'scripts/probe-privacy-version-diff.sh'
       - 'scripts/compare-privacy-blocks.sh'
