@@ -4,14 +4,15 @@
   "old_archive_url": "https://policies.google.com/privacy/archive/20261130?hl=en-US",
   "comparison_url": "https://policies.google.com/privacy/archive/20261130-20261210?hl=en-US",
   "observed_utc": "2026-12-10",
-  "status": "current_page_reopened_archive_and_comparison_unavailable_this_iteration",
+  "status": "candidate_comparison_claims_pending_pinned_snapshot_test",
   "changes": [
     {
       "id": "privacy-version-date",
       "section": "Effective date",
       "comparison_line": 28,
       "classification": "version_change",
-      "note": "Effective date moved from November 30 to December 10."
+      "note": "Effective date moved from November 30 to December 10.",
+      "provenance_status": "current_marker_verified_archive_marker_pending"
     },
     {
       "id": "privacy-request-review",
@@ -21,7 +22,8 @@
         487
       ],
       "classification": "explicit_statement_removed_and_link_replaced",
-      "note": "Earlier specific representation of reviewing every request and challenging overly broad or procedurally defective requests removed; new pointer to disclosure policies. Actual practice not established."
+      "note": "Earlier specific representation of reviewing every request and challenging overly broad or procedurally defective requests removed; new pointer to disclosure policies. Actual practice not established.",
+      "provenance_status": "unverified_comparison_hypothesis"
     },
     {
       "id": "privacy-users-context",
@@ -31,7 +33,8 @@
         499
       ],
       "classification": "linked_explanatory_context_review",
-      "note": "Lumen example appears in linked context; verify against old standalone version before classifying as substantive addition."
+      "note": "Lumen example appears in linked context; verify against old standalone version before classifying as substantive addition.",
+      "provenance_status": "unverified_comparison_hypothesis"
     },
     {
       "id": "privacy-violations-context",
@@ -41,14 +44,16 @@
         626
       ],
       "classification": "linked_explanatory_context_review",
-      "note": "Illegal-activity example linked from enforcement purpose; verify old standalone version before classification."
+      "note": "Illegal-activity example linked from enforcement purpose; verify old standalone version before classification.",
+      "provenance_status": "unverified_comparison_hypothesis"
     },
     {
       "id": "privacy-health-notice",
       "section": "Related privacy practices",
       "comparison_line": 352,
       "classification": "dependency_review",
-      "note": "Consumer Health Privacy Notice listed; compare standalone versions before asserting new addition."
+      "note": "Consumer Health Privacy Notice listed; compare standalone versions before asserting new addition.",
+      "provenance_status": "unverified_comparison_hypothesis"
     }
   ],
   "old_corpus_preserved": "Lexguard/Google/Privacy20261130.lean",
@@ -58,5 +63,6 @@
     "archive_reopened": false,
     "comparison_reopened": false,
     "note": "Earlier observations remain provisional; no full diff claim."
-  }
+  },
+  "qualification": "Earlier rendered comparison observations and line locators are provisional and not independently verified. Do not use as factual version changes until supported by the two independently retrieved pinned snapshots. The current marker and archive retrieval are verified separately."
 }

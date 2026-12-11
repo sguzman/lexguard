@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "parent_source_id": "youtube-paid-us",
+  "parent_text_sha256": "edd0b9492fd8fe40b579628a9f0a863ca79a49a5e1a3f2343d548aa081d1d039",
+  "expected_label_tokens": [
+    "virtual items policy"
+  ],
+  "prior_dependency_metadata": [
+    {
+      "id": "youtube-virtual-items-viewers",
+      "url": "https://support.google.com/youtube/answer/15333704",
+      "title": "Virtual items policy for viewers",
+      "status": "official_rendered_source_retrieved_capture_and_version_pending",
+      "effective_date": null,
+      "scope": "US consumer viewers; device variants to compare",
+      "topics": [
+        "purchase eligibility and limits",
+        "account loss",
+        "bonus expiry",
+        "refunds and Apple routing",
+        "creator payment prohibition",
+        "program modification",
+        "public display"
+      ],
+      "parent_clause": "paid-virtual-policy"
+    }
+  ],
+  "status": "candidate_dependency_url_not_verified_from_capture",
+  "qualification": "Resolve actual href in captured parent document before registering or retrieving the dependency."
+}

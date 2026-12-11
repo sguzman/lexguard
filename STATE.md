@@ -3,9 +3,9 @@
 G01 Google only; US federal and California; reusable Lean corpus.
 
 ## Verified
-- CI 48676986182 passed at f08ecd9: 606 version-inclusive groups, 624 norms, 185 named theorems. 433 unique primary leaf candidates, 102 context matches, four supplemental DOM matches. Latest verified Terms expansion 82/82 candidate evidence including DOM; privacy 71/75 leaf matches.
+- CI 48682263509 passed at 2852375: 643 version-inclusive groups, 661 norms, 185 named theorems.
+- Alignment 48682263520: 190 unique leaf primaries, 4 unique supplemental DOM primaries, 102 unique context; 194/194 selected general expansion groups have candidate evidence. 474 overall unique leaf primary mappings (284 prior +190). Evidence v6 and inventories v3 persisted. ToS {"heading_candidate":51,"possible_navigation":30,"possible_explanatory_or_cross_reference":21,"candidate_link_present":147}, privacy {"heading_candidate":119,"possible_navigation":34,"unlinked_requires_review":186,"candidate_link_present":132}.
 ## New
-- Prior 621/639 revision e6f28ae CI 48681877302 and alignment 48681877247 queued on inspection.
-- Current official privacy rendered policy directly inspected, eight additional representations and fourteen typed glossary definitions. Expected 643/661; 112 current privacy groups. Registry ID checks passed; live anchors and Lean compilation pending. Fixed stale triage block 125 and added guard; preserved earlier evidence.
+- Dedicated historical privacy digest comparison and virtual-items href discovery workflow added. Prior comparison and dependency claims explicitly provisional until live evidence. No new corpus counts. New scripts/live workflow pending.
 ## Next
-Reconcile newest alignment/CI, inspect remaining annex and disclosure-table context; historical comparison, incorporated virtual-items dependency and independent validation. No actual violation established. No human action required.
+Inspect live historical version markers/diff and dependency href; capture verified dependency; review remaining privacy annex blocks and independently validate semantic mappings. No actual violation established. No human action required.

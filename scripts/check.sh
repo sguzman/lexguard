@@ -32,4 +32,7 @@ bash -n scripts/align-general-context.sh
 bash scripts/test-general-dom.sh
 bash scripts/check-general-tos-triage.sh
 bash scripts/check-privacy-20261210-triage.sh
+bash -n scripts/compare-privacy-blocks.sh
+bash -n scripts/probe-privacy-version-diff.sh
+bash -n scripts/probe-virtual-items-dependency.sh
 lake build

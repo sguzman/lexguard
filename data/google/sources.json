@@ -26,7 +26,8 @@
       "original_capture_url": "https://policies.google.com/privacy?hl=en-US",
       "superseded_on": "2026-12-10",
       "notes": "Prior pinned hash describes December 9 capture of then-current URL. Archive wrapper may change segmentation; never reuse offsets without hash match.",
-      "archive_capture_evidence": "data/google/general-source-capture-20261210-v2.json"
+      "archive_capture_evidence": "data/google/general-source-capture-20261210-v2.json",
+      "expected_version_marker": "Effective November 30, 2026"
     },
     {
       "id": "google-tos-archive",

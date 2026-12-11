@@ -1,0 +1,35 @@
+name: Historical privacy and incorporated dependency evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/general-version-dependencies.yml'
+      - 'scripts/probe-privacy-version-diff.sh'
+      - 'scripts/compare-privacy-blocks.sh'
+      - 'scripts/probe-virtual-items-dependency.sh'
+      - 'data/google/virtual-items-dependency-review-v1.json'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [privacy-version-diff, virtual-items-dependency]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: cachix/install-nix-action@v31
+      - name: Capture and inspect
+        env:
+          TASK: ${{ matrix.task }}
+        run: nix develop --no-write-lock-file -c bash "scripts/probe-$TASK.sh"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.task }}
+          path: local-data/${{ matrix.task }}/
+          if-no-files-found: warn
+          retention-days: 30
